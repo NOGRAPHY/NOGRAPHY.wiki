@@ -1,2 +1,2 @@
 Welcome to the steganographie wiki!
-In this wiki you can read about our decicions, the problems we encounterd and our solutions. If you just want to use it, check out our [readme](https://github.com/steganographie-HTWG/steganographie)
+In this wiki you can read about our decicions, the problems we encounterd and our solutions. If you just want to use it, check out our [readme](https://github.com/steganographie-HTWG/steganographie).
