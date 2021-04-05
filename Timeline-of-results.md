@@ -114,3 +114,34 @@ See <a href="https://en.wikipedia.org/wiki/Steganography">here</a>.
   </tr>
 </tbody>
 </table>
+
+## Wikipedia DE & Wikipedia EN
+
+<table>
+<tbody>
+  <tr>
+    <td>Secret text</td>
+    <td><code>Steganography (/ˌstɛɡəˈnɒɡrəfi/ STEG-ə-NOG-rə-fee) is the practice of concealing a message within another message or a physical object. In computing/electronic contexts, a computer file, message, image, or video is concealed within another file, message, image, or video. The word steganography comes from Greek steganographia, which combines the words steganós (στεγανός), meaning "covered or concealed", and -graphia (γραφή) meaning "writing".</code></td>
+  </tr>
+  <tr>
+    <td>Dummy text</td>
+    <td>
+		<code>In der Steganographie verwendet man als Szenario in der Regel den Nachrichtenversand von einem Sender zu einem Empfänger. Auch die Datenspeicherung kann darauf abgebildet werden; in dem Fall handelt es sich um Kommunikation mit sich selbst (Sender = Empfänger). Dieser Spezialfall wird aber üblicherweise vernachlässigt. Sehr ähnlich zur Steganographie sind nicht-wahrnehmbare digitale Wasserzeichen, deren Zielsetzung sich jedoch unterscheidet. Steganographie will Vertraulichkeit sichern, wohingegen digitale Wasserzeichen das Hauptaugenmerk auf Robustheit legen: Je nach Einsatzzweck wird die Robustheitseigenschaft eines Wasserzeichens so gewählt, dass es bereits durch kleine Änderungen zerstört wird (für den Nachweis von verletzter Integrität des Trägers) oder sehr starke Änderungen übersteht (für das Markieren des Trägers, bspw. mit wichtigen Informationen wie Besitzer, Urheber, Aufführungsort o. ä.). Zerstört man das Wasserzeichen im letzteren Fall, so ist der Träger dadurch so degradiert, dass er nicht mehr nutzbar ist. In Abhängigkeit vom Einsatzzweck kann die Robustheit zwischen den beschriebenen Polen variiert werden. Digitale Wasserzeichen verwenden steganographische Techniken und führen daher auch die übrigen Eigenschaften dieser Techniken wie z. B. Vertraulichkeit mit sich. Im Bedarfsfall werden diese übrigen Eigenschaften degradiert, um die Robustheit zu erhalten, genau wie bei Steganographie u. a. die Robustheit gelockert werden kann, um die Vertraulichkeit zu sichern.</code>
+		<br><br>
+		See <a href="https://de.wikipedia.org/wiki/Steganographie">here</a>.
+    </td>
+  </tr>
+  <tr>
+    <td>Result</td>
+    <td><a href="https://raw.githubusercontent.com/steganographie-HTWG/steganographie/master/doc/wiki/demo_embeddings/20210405/20210405_wiki-de_wiki-en.png"><img src="https://raw.githubusercontent.com/steganographie-HTWG/steganographie/master/doc/wiki/demo_embeddings/20210405/20210405_wiki-de_wiki-en.png" title="Wikipedia DE & Wikipedia EN" width="150" /></a></td>
+  </tr>
+  <tr>
+    <td>Exposed message</td>
+    <td>Not all characters were recognized correctly</td>
+  </tr>
+  <tr>
+    <td>Confidence of exposed message</td>
+    <td> - </td>
+  </tr>
+</tbody>
+</table>
