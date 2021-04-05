@@ -53,3 +53,30 @@
   </tr>
 </tbody>
 </table>
+
+## Lorem Ipsum & Wiki EN
+
+<table>
+<tbody>
+  <tr>
+    <td>Secret text</td>
+    <td><code>Steganography (/ˌstɛɡəˈnɒɡrəfi/ STEG-ə-NOG-rə-fee) is the practice of concealing a message within another message or a physical object. In computing/electronic contexts, a computer file, message, image, or video is concealed within another file, message, image, or video. The word steganography comes from Greek steganographia, which combines the words steganós (στεγανός), meaning "covered or concealed", and -graphia (γραφή) meaning "writing".</code></td>
+  </tr>
+  <tr>
+    <td>Dummy text</td>
+    <td><code>Lorem Ipsum [...]</code></td>
+  </tr>
+  <tr>
+    <td>Result</td>
+    <td><a href="https://raw.githubusercontent.com/steganographie-HTWG/steganographie/master/doc/wiki/demo_embeddings/20210405/20210405_lorem_wiki-en.png"><img src="https://raw.githubusercontent.com/steganographie-HTWG/steganographie/master/doc/wiki/demo_embeddings/20210405/20210405_lorem_wiki-en.png" title="Lorem Ipsum & Wiki EN" width="150" /></a></td>
+  </tr>
+  <tr>
+    <td>Exposed message</td>
+    <td><code>Steganography (/ˌstɛɡəˈnɒɡrəfi/ STEG-ə-NOG-rə-fee) is the practice of concealing a message within another message or a physical object. In computing/electronic contexts, a computer file, message, image, or video is concealed within another file, message, image, or video. The word steganography comes from Greek steganographia, which combines the words steganós (στεγανός), meaning "covered or concealed", and -graphia (γραφή) meaning "</code></td>
+  </tr>
+  <tr>
+    <td>Confidence of exposed message</td>
+    <td>Median: 100.0%<br>Mean: 98.76%<br>Minimum: 67.85%<br>Maximum: 100.0%</td>
+  </tr>
+</tbody>
+</table>
