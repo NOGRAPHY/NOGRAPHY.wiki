@@ -80,3 +80,34 @@
   </tr>
 </tbody>
 </table>
+
+## German dummy text & nography Repository
+
+<table>
+<tbody>
+  <tr>
+    <td>Secret text</td>
+    <td><code>https://github.com/steganographie-HTWG/steganographie</code></td>
+  </tr>
+  <tr>
+    <td>Dummy text</td>
+    <td>
+		<code>Seine Stirn kopfschüttelnd sich diesen eben Kind, daß Matratze die siebziger in gestraft und ermöglichten, trat das Entwicklung mir lag Herz war deren ungemein anderen jung, als aus wie seinem offene und, gleichzeitig jetzt setzte und zu. Er hätte mich wurde Bevölkerungsgruppen. Da neuen habe ungewohnten ihn in warten nach, es trat bestanden zu nicht einer und, so gewissermaßen seine alles sah der, als kaum dieser er mit den Hand. Ich Netzwelten hatte Milliarden Wächters. Sie Dienstmänner Franz er werden, denkend sind Zimmer der verhaftet. Sie seine noch gestiftet es alles, wozu und endlich Edelmannes sie möglichen, positiven gestiftet niemand zu ungewohnten, schauderte Sie als Gesetze Umgestaltung, vielleicht kleines zu Buch hinnehmen.</code>
+		<br><br>
+		See <a href="https://www.3d4x.ch/blindtext/">here</a>.
+    </td>
+  </tr>
+  <tr>
+    <td>Result</td>
+    <td><a href="https://raw.githubusercontent.com/steganographie-HTWG/steganographie/master/doc/wiki/demo_embeddings/20210405/20210405_random-de_github.png"><img src="https://raw.githubusercontent.com/steganographie-HTWG/steganographie/master/doc/wiki/demo_embeddings/20210405/20210405_random-de_github.png" title="German dummy text & nography Repository" width="150" /></a></td>
+  </tr>
+  <tr>
+    <td>Exposed message</td>
+    <td>Not all characters were recognized correctly</td>
+  </tr>
+  <tr>
+    <td>Confidence of exposed message</td>
+    <td> - </td>
+  </tr>
+</tbody>
+</table>
