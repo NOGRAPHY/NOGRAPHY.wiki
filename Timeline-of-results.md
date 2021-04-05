@@ -14,7 +14,7 @@
   </tr>
   <tr>
     <td>Result</td>
-    <td><img src="https://raw.githubusercontent.com/steganographie-HTWG/steganographie/master/doc/wiki/demo_embeddings/20210405/20210405_hobbit_hello_world.png" title="Hobbit & Hello World" width="150" /></td>
+    <td><a href="https://raw.githubusercontent.com/steganographie-HTWG/steganographie/master/doc/wiki/demo_embeddings/20210405/20210405_hobbit_hello_world.png"><img src="https://raw.githubusercontent.com/steganographie-HTWG/steganographie/master/doc/wiki/demo_embeddings/20210405/20210405_hobbit_hello_world.png" title="Hobbit & Hello World" width="150" /></a></td>
   </tr>
   <tr>
     <td>Exposed message</td>
@@ -41,7 +41,7 @@
   </tr>
   <tr>
     <td>Result</td>
-    <td><img src="https://raw.githubusercontent.com/steganographie-HTWG/steganographie/master/doc/wiki/demo_embeddings/20210405/20210405_hobbit_htwg_url.png" title="Hobbit & HTWG MSI Link" width="150" /></td>
+    <td><a href="https://raw.githubusercontent.com/steganographie-HTWG/steganographie/master/doc/wiki/demo_embeddings/20210405/20210405_hobbit_htwg_url.png"><img src="https://raw.githubusercontent.com/steganographie-HTWG/steganographie/master/doc/wiki/demo_embeddings/20210405/20210405_hobbit_htwg_url.png" title="Hobbit & HTWG MSI Link" width="150" /></a></td>
   </tr>
   <tr>
     <td>Exposed message</td>
