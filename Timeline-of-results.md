@@ -5,6 +5,9 @@
 <table>
 <tbody>
   <tr>
+    <td colspan="2">Embedding secret text</td>
+  </tr>
+  <tr>
     <td>Secret text</td>
     <td>Hello World</td>
   </tr>
@@ -15,6 +18,9 @@
   <tr>
     <td>Result</td>
     <td><a href="https://raw.githubusercontent.com/steganographie-HTWG/steganographie/master/doc/wiki/demo_embeddings/20210405/20210405_hobbit_hello_world.png"><img src="https://raw.githubusercontent.com/steganographie-HTWG/steganographie/master/doc/wiki/demo_embeddings/20210405/20210405_hobbit_hello_world.png" title="Hobbit & Hello World" width="150" /></a></td>
+  </tr>
+  <tr>
+    <td colspan="2">Exposing secret text</td>
   </tr>
   <tr>
     <td>Exposed message</td>
@@ -32,6 +38,9 @@
 <table>
 <tbody>
   <tr>
+    <td colspan="2">Embedding secret text</td>
+  </tr>
+  <tr>
     <td>Secret text</td>
     <td><code>https://www.htwg-konstanz.de/master/informatik/uebersicht/</code></td>
   </tr>
@@ -42,6 +51,9 @@
   <tr>
     <td>Result</td>
     <td><a href="https://raw.githubusercontent.com/steganographie-HTWG/steganographie/master/doc/wiki/demo_embeddings/20210405/20210405_hobbit_htwg_url.png"><img src="https://raw.githubusercontent.com/steganographie-HTWG/steganographie/master/doc/wiki/demo_embeddings/20210405/20210405_hobbit_htwg_url.png" title="Hobbit & HTWG MSI Link" width="150" /></a></td>
+  </tr>
+  <tr>
+    <td colspan="2">Exposing secret text</td>
   </tr>
   <tr>
     <td>Exposed message</td>
@@ -59,6 +71,9 @@
 <table>
 <tbody>
   <tr>
+    <td colspan="2">Embedding secret text</td>
+  </tr>
+  <tr>
     <td>Secret text</td>
     <td><code>Steganography (/ˌstɛɡəˈnɒɡrəfi/ STEG-ə-NOG-rə-fee) is the practice of concealing a message within another message or a physical object. In computing/electronic contexts, a computer file, message, image, or video is concealed within another file, message, image, or video. The word steganography comes from Greek steganographia, which combines the words steganós (στεγανός), meaning "covered or concealed", and -graphia (γραφή) meaning "writing".</code>
 <br><br>
@@ -72,6 +87,9 @@ See <a href="https://en.wikipedia.org/wiki/Steganography">here</a>.
   <tr>
     <td>Result</td>
     <td><a href="https://raw.githubusercontent.com/steganographie-HTWG/steganographie/master/doc/wiki/demo_embeddings/20210405/20210405_lorem_wiki-en.png"><img src="https://raw.githubusercontent.com/steganographie-HTWG/steganographie/master/doc/wiki/demo_embeddings/20210405/20210405_lorem_wiki-en.png" title="Lorem Ipsum & Wiki EN" width="150" /></a></td>
+  </tr>
+  <tr>
+    <td colspan="2">Exposing secret text</td>
   </tr>
   <tr>
     <td>Exposed message</td>
@@ -89,6 +107,9 @@ See <a href="https://en.wikipedia.org/wiki/Steganography">here</a>.
 <table>
 <tbody>
   <tr>
+    <td colspan="2">Embedding secret text</td>
+  </tr>
+  <tr>
     <td>Secret text</td>
     <td><code>https://github.com/steganographie-HTWG/steganographie</code></td>
   </tr>
@@ -103,6 +124,9 @@ See <a href="https://en.wikipedia.org/wiki/Steganography">here</a>.
   <tr>
     <td>Result</td>
     <td><a href="https://raw.githubusercontent.com/steganographie-HTWG/steganographie/master/doc/wiki/demo_embeddings/20210405/20210405_random-de_github.png"><img src="https://raw.githubusercontent.com/steganographie-HTWG/steganographie/master/doc/wiki/demo_embeddings/20210405/20210405_random-de_github.png" title="German dummy text & nography Repository" width="150" /></a></td>
+  </tr>
+  <tr>
+    <td colspan="2">Exposing secret text</td>
   </tr>
   <tr>
     <td>Exposed message</td>
@@ -120,6 +144,9 @@ See <a href="https://en.wikipedia.org/wiki/Steganography">here</a>.
 <table>
 <tbody>
   <tr>
+    <td colspan="2">Embedding secret text</td>
+  </tr>
+  <tr>
     <td>Secret text</td>
     <td><code>Steganography (/ˌstɛɡəˈnɒɡrəfi/ STEG-ə-NOG-rə-fee) is the practice of concealing a message within another message or a physical object. In computing/electronic contexts, a computer file, message, image, or video is concealed within another file, message, image, or video. The word steganography comes from Greek steganographia, which combines the words steganós (στεγανός), meaning "covered or concealed", and -graphia (γραφή) meaning "writing".</code></td>
   </tr>
@@ -134,6 +161,9 @@ See <a href="https://en.wikipedia.org/wiki/Steganography">here</a>.
   <tr>
     <td>Result</td>
     <td><a href="https://raw.githubusercontent.com/steganographie-HTWG/steganographie/master/doc/wiki/demo_embeddings/20210405/20210405_wiki-de_wiki-en.png"><img src="https://raw.githubusercontent.com/steganographie-HTWG/steganographie/master/doc/wiki/demo_embeddings/20210405/20210405_wiki-de_wiki-en.png" title="Wikipedia DE & Wikipedia EN" width="150" /></a></td>
+  </tr>
+  <tr>
+    <td colspan="2">Exposing secret text</td>
   </tr>
   <tr>
     <td>Exposed message</td>
