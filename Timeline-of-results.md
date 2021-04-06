@@ -9,7 +9,7 @@
   </tr>
   <tr>
     <td>Secret text</td>
-    <td>Hello World</td>
+    <td><code>Hello World</code></td>
   </tr>
   <tr>
     <td>Dummy text</td>
@@ -24,7 +24,7 @@
   </tr>
   <tr>
     <td>Exposed message</td>
-    <td>Hello World</td>
+    <td><code>Hello World</code></td>
   </tr>
   <tr>
     <td>Confidence of exposed message</td>
