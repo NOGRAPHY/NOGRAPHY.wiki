@@ -1,5 +1,5 @@
 * [Home](Home)
-* Embedding
+* [Embedding](Embedding)
   * [Embedder](Embedder)
   * [Encoder](Encoder)
 * Exposing
