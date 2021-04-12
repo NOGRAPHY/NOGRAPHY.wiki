@@ -1,10 +1,10 @@
 <p align="center">
-    <img src="https://raw.githubusercontent.com/steganographie-HTWG/steganographie/master/doc/wiki/overview/embedding_diagram.png" height="300">
+    <img id="embedding-diagram" src="https://raw.githubusercontent.com/steganographie-HTWG/steganographie/master/doc/wiki/overview/embedding_diagram.png" height="300">
 </p>
 
 <p>
 The procedure of embedding texts needs three different input parameters and outputs a single output.
 The inputs are called <em>secret text</em>, <em>dummy text</em> and a <em>codebook</em>, while the output is called <em>embedded text</em>. The <em>secret text</em> is a string, which gets embedded into the string <em>dummy text</em>. This means that the output <em>embedded text</em> contains a visual representation of the <em>dummy text</em> including the <em>secret text</em> in a hidden matter.
 
-
+[This figure](#embedding-diagram)
 </p>
