@@ -6,7 +6,7 @@
 The procedure of embedding texts needs three different input parameters and outputs a single output.
 The inputs are called <em>secret text</em>, <em>dummy text</em> and a <em>codebook</em>, while the output is called <em>embedded text</em>. The <em>secret text</em> is a string, which gets embedded into the string <em>dummy text</em>. This means that the output <em>embedded text</em> contains a visual representation of the <em>dummy text</em> including the <em>secret text</em> in a hidden matter.
 
-[This figure](#embedding-diagram) shows the general procedure of the embedding functionality of nography. It consists of the two modules <a href="">Encoder</a>
+[This figure](#embedding-diagram) shows the general procedure of the embedding functionality of nography. It consists of the two modules <a href=""><code>Encoder</code></a>
 </p>
 
 `asdfasdf`
