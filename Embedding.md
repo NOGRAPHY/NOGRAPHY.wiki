@@ -1,5 +1,5 @@
-<p align="center">
-    <img id="embedding-diagram" src="https://raw.githubusercontent.com/steganographie-HTWG/steganographie/master/doc/wiki/overview/embedding_diagram.png" height="300">
+<p align="center" id="embedding-diagram">
+    <img src="https://raw.githubusercontent.com/steganographie-HTWG/steganographie/master/doc/wiki/overview/embedding_diagram.png" height="300">
 </p>
 
 <p>
