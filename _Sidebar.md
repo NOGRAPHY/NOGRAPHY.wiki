@@ -1,7 +1,7 @@
 * [Home](Home)
 * [Embedding](Embedding)
-  * [Embedder](Embedder)
   * [Encoder](Encoder)
+  * [Embedder](Embedder)
 * [Exposing](Exposing)
   * [Optical Character Recognition](Optical-Character-Recognition-(OCR))
   * [Convolutional Neural Network](Convolutional-Neural-Network-(CNN))
