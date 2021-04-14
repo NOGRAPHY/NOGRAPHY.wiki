@@ -10,3 +10,5 @@ The figure above shows the general procedure of the embedding functionality of n
 
 The <code>Encoder</code> takes the <em>secret text</em> and converts it to its binary representation. This gets passed to the <code>Embedder</code> along with a <em>dummy text</em> and a <em>codebook</em>. The <em>dummy text</em> is a text in any kind of form which gets displayed in the output as discussed earlier. The <em>codebook</em> is a lookup table which maps the binary representation of the <em>secret text</em> into the glyphs of the <em>dummy text</em>.
 </p>
+
+<img src="https://raw.githubusercontent.com/steganographie-HTWG/steganographie/master/doc/wiki/overview/embedding_diagram.png" style="width: 50px; height: 100px; object-fit: cover;"/>
