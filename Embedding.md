@@ -8,5 +8,5 @@ The inputs are called <em>secret text</em>, <em>dummy text</em> and a <em>codebo
 
 The figure above shows the general procedure of the embedding functionality of nography. It consists of the two modules <a href="https://github.com/steganographie-HTWG/steganographie/wiki/Encoder"><code>Encoder</code></a> and <a href="https://github.com/steganographie-HTWG/steganographie/wiki/Embedder"><code>Embedder</code></a>.
 
-The <code>Encoder</code> takes the <em>secret text</em> and converts it to its binary representation. This gets passed to the <code>Embedder</code> along with a _dummy text_ and a _codebook_. The _dummy text_ is a text in any kind of form which gets displayed in the output as discussed earlier. The _codebook_ is 
+The <code>Encoder</code> takes the <em>secret text</em> and converts it to its binary representation. This gets passed to the <code>Embedder</code> along with a <em>dummy text</em> and a <em>codebook</em>. The <em>dummy text</em> is a text in any kind of form which gets displayed in the output as discussed earlier. The <em>codebook</em> is a lookup table which maps the binary representation of the <em>secret text</em> into the glyphs of the <em>dummy text</em>.
 </p>
