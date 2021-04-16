@@ -17,5 +17,5 @@ The <code>Encoder</code> takes the <em>secret text</em> and converts it to its b
 </a></p>
 
 <p>
-The image above is a result of the embedding procedure. The used <em>dummy text</em> is an excerpt from the fantasy novel "The Hobbit, or There and Back Again" by J. R. R. Tolkien and as <em>secret text</em> the string `Hello World` was used.
+The image above is a result of the embedding procedure. The used <em>dummy text</em> is an excerpt from the fantasy novel "The Hobbit, or There and Back Again" by J. R. R. Tolkien and as <em>secret text</em> the string <code>Hello World</code> was used. The embedding of this image used existing fonts to embed the <em>secret text</em>. Looking at the image in a closer manner this gets obvious. To illustrate where the <em>secret text</em> is embedded, nography is capable to paint different glyphs in different colors.
 </p>
