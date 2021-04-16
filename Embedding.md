@@ -12,10 +12,19 @@ The <code>Encoder</code> takes the <em>secret text</em> and converts it to its b
 </p>
 
 <p align="center">
-<a href="https://raw.githubusercontent.com/steganographie-HTWG/steganographie/master/doc/wiki/demo_embeddings/20210405/20210405_hobbit_hello_world.png">
-<img src="https://raw.githubusercontent.com/steganographie-HTWG/steganographie/master/doc/wiki/demo_embeddings/20210405/20210405_hobbit_hello_world.png" width="250" />
+<a href="https://raw.githubusercontent.com/steganographie-HTWG/steganographie/master/doc/wiki/overview/Hobbit_HelloWorld_existing_fonts_bw.png">
+<img src="https://raw.githubusercontent.com/steganographie-HTWG/steganographie/master/doc/wiki/overview/Hobbit_HelloWorld_existing_fonts_bw.png" width="250" />
 </a></p>
 
 <p>
 The image above is a result of the embedding procedure. The used <em>dummy text</em> is an excerpt from the fantasy novel "The Hobbit, or There and Back Again" by J. R. R. Tolkien and as <em>secret text</em> the string <code>Hello World</code> was used. The embedding of this image used existing fonts to embed the <em>secret text</em>. Looking at the image in a closer manner this gets obvious. To illustrate where the <em>secret text</em> is embedded, nography is capable to paint different glyphs in different colors.
+</p>
+
+<p align="center">
+<a href="https://raw.githubusercontent.com/steganographie-HTWG/steganographie/master/doc/wiki/overview/Hobbit_HelloWorld_existing_fonts_colored.png">
+<img src="https://raw.githubusercontent.com/steganographie-HTWG/steganographie/master/doc/wiki/overview/Hobbit_HelloWorld_existing_fonts_colored.png" width="250" />
+</a></p>
+
+<p>
+This image shows the result of the same input parameters as above, however the glyphs, which contain the <em>secret text</em>, are now colored. Each color is a representation of a byte. The <a href="https://github.com/steganographie-HTWG/steganographie/blob/7beabbf0527fbb1fce36f034619808f17a3fbce0/embedder/embedder.py#L5"><em>codebook</em></a> shows the information about which font and which color was used. Meaning: a byte with the value of <code>0</code> will be represented by a glyph with the font <a href="https://tug.org/FontCatalogue/texgyretermes/">Gyre Termes</a> and the color blue. Further representations can be looked up in the <a href="https://github.com/steganographie-HTWG/steganographie/blob/7beabbf0527fbb1fce36f034619808f17a3fbce0/embedder/embedder.py#L5"><em>codebook</em></a>.
 </p>
