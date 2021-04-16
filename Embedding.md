@@ -11,4 +11,11 @@ The figure above shows the general procedure of the embedding functionality of n
 The <code>Encoder</code> takes the <em>secret text</em> and converts it to its binary representation. This gets passed to the <code>Embedder</code> along with a <em>dummy text</em> and a <em>codebook</em>. The <em>dummy text</em> is a text in any kind of form which gets displayed in the output as discussed earlier. The <em>codebook</em> is a lookup table which maps the binary representation of the <em>secret text</em> into the glyphs of the <em>dummy text</em>.
 </p>
 
-<img src="https://raw.githubusercontent.com/steganographie-HTWG/steganographie/master/doc/wiki/overview/embedding_diagram.png" style="width: 50px; height: 100px; object-fit: cover;"/>
+<p align="center">
+<a href="https://raw.githubusercontent.com/steganographie-HTWG/steganographie/master/doc/wiki/demo_embeddings/20210405/20210405_hobbit_hello_world.png">
+<img src="https://raw.githubusercontent.com/steganographie-HTWG/steganographie/master/doc/wiki/demo_embeddings/20210405/20210405_hobbit_hello_world.png" width="250" />
+</a></p>
+
+<p>
+The image above is a result of the embedding procedure. The used <em>dummy text</em> is an excerpt from the fantasy novel "The Hobbit, or There and Back Again" by J. R. R. Tolkien and as <em>secret text</em> the string `Hello World` was used.
+</p>
