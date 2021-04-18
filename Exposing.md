@@ -18,11 +18,24 @@ The <code>OCR</code> module takes the <em>embedded text</em> in form of an image
 <table>
     <tr>
         <td>
+            <a href="https://raw.githubusercontent.com/steganographie-HTWG/steganographie/master/doc/wiki/Exposing/ocr_boxes.png">
             <img src="https://raw.githubusercontent.com/steganographie-HTWG/steganographie/master/doc/wiki/Exposing/ocr_boxes.png" width="300" height="300">
+            </a>
         </td>
         <td>
+            <a href="https://raw.githubusercontent.com/steganographie-HTWG/steganographie/master/doc/wiki/Exposing/ocr_glyphs.png">
             <img src="https://raw.githubusercontent.com/steganographie-HTWG/steganographie/master/doc/wiki/Exposing/ocr_glyphs.png" width="300" height="300">
+            </a>
         </td>
     </tr>
 </table> 
 
+<p>
+The images above illustrate the procedures of the <code>OCR</code> module. It first recognizes the characters in the <em>embedded text</em> as displayed in the left image.
+Each character gets extracted and converted into fixed width and height. The right image shows an excerpt of the extracted and resized imags.
+
+This list of glyph images gets passed to the module <code>CNN</code>, where the fonts of every glyph is determined. With the use of the <em>codebook</em>, this module translates
+the determined fonts to a list of integers, which then gets converted to a binary representation.
+
+The binary representation gets converted to a string using UTF-8 encoding in the <code>Decoder</code>. The result is the <em>secret text</em>.
+</p>
