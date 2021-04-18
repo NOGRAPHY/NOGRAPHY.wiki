@@ -8,7 +8,7 @@ This figure shows the UTF-8 binary representation of the string <code>"Hello Wor
 
 ### Existing Fonts
 
-Here we'll discuss the functionality, where we rely on already existing fonts in the codebook.
+Here we'll discuss the functionality, where we rely on already existing fonts in the <em>codebook</em>.
 
 To understand how the <code>Encoder</code> works, we'll need to look into the <a href="https://github.com/steganographie-HTWG/steganographie/blob/7beabbf0527fbb1fce36f034619808f17a3fbce0/embedder/embedder.py#L5"><em>codebook</em></a> as well.
 It maps an index to an already existing font, with its name and optionally a chosen color. The <code>Embedder</code> will take the binary representation and use the <em>codebook</em>-mapping to embed a binary integer into the <em>dummy text</em>.
