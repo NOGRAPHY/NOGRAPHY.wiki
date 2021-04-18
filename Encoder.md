@@ -14,8 +14,8 @@ To understand how the <code>Encoder</code> works, we'll need to look into the <a
 It maps an index to an already existing font, with its name and optionally a chosen color. The <code>Embedder</code> will take the binary representation and use the <em>codebook</em>-mapping to embed a binary integer into the <em>dummy text</em>.
 
 The binary representation shown above needs to be split into chunks, so every chunk of a binary number can get embedded into a glyph of the <em>dummy text</em>.
-The size of every chunk is related to the number of entries in the <em>codebook</em>. The <code>Embedder</code>, using a <em>codebook</em> with ![n](https://render.githubusercontent.com/render/math?math=%5Ccolor%7Bred%7Dn) entries,
-is capable of embedding binary integers with ![floor(log2(n))](https://render.githubusercontent.com/render/math?math=%5Ccolor%7Bred%7D%20%5Clfloor%20%5Clog%20_%7B2%7D(n)%20%5Crfloor) digits into a single glyph.
+The size of every chunk is related to the number of entries in the <em>codebook</em>. The <code>Embedder</code>, using a <em>codebook</em> with ![n](https://render.githubusercontent.com/render/math?math=%5Ccolor%7Bblue%7Dn) entries,
+is capable of embedding binary integers with ![floor(log2(n))](https://render.githubusercontent.com/render/math?math=%5Ccolor%7Bblue%7D%20%5Clfloor%20%5Clog%20_%7B2%7D(n)%20%5Crfloor) digits into a single glyph.
 
 Our implemented <a href="https://github.com/steganographie-HTWG/steganographie/blob/7beabbf0527fbb1fce36f034619808f17a3fbce0/embedder/embedder.py#L5"><em>codebook</em></a> has 8 entries, which leads to a chunk size of 3.
 
