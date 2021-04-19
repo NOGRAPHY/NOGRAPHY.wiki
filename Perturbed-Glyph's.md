@@ -2,4 +2,5 @@ Instead of changing the font type to embed the secret message into the text the 
 ![framework perceptual font manifold](https://ieeexplore.ieee.org/mediastore_new/IEEE/content/media/8938204/8949172/8949291/402100a041-fig-3-source-large.gif)
 
 [Figure from "Perceptual Font Manifold from Generative Model"](https://ieeexplore.ieee.org/document/8949291)
+
 Via interpolation in the latent space and most relevant learned features this resuts in a slightly different representation. For 42 different leared fonts this looks like [this](http://vecg.cs.ucl.ac.uk/Projects/projects_fonts/projects_fonts.html#interactive_demo). For defining the best "sample glyph" from this manifold a "distance metric is proposed in the [fontcode paper](https://www.cs.columbia.edu/cg/fontcode/fontcode.pdf). 
