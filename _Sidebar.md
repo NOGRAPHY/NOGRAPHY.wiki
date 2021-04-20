@@ -2,7 +2,7 @@
 * [Embedding](Embedding)
   * [Encoder](Encoder)
   * [Embedder](Embedder)
-    * [Perturbed Glyph's](Perturbed-Glyph's)
+    * [Perturbed Glyphs](Perturbed-Glyphs)
 * [Exposing](Exposing)
   * [Optical Character Recognition](Optical-Character-Recognition-(OCR))
   * [Convolutional Neural Network](Convolutional-Neural-Network-(CNN))
