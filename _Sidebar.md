@@ -9,3 +9,4 @@
     * [Font Training Data Generator](Font-Training-Data-Generator)
   * [Decoder](Decoder)
 * [Timeline of results](Timeline-of-results)
+* [Serverless Architecture](Serverless-Architecture)
