@@ -10,3 +10,4 @@
   * [Decoder](Decoder)
 * [Timeline of results](Timeline-of-results)
 * [Serverless Architecture](Serverless-Architecture)
+* [Addressing limitations in FontCode paper](Addressing-limitations-in-FontCode-paper)
