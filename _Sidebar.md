@@ -2,11 +2,14 @@
 * [Embedding](Embedding)
   * [Encoder](Encoder)
   * [Embedder](Embedder)
-    * [Perturbed Glyphs](Perturbed-Glyphs)
 * [Exposing](Exposing)
   * [Optical Character Recognition](Optical-Character-Recognition-(OCR))
   * [Convolutional Neural Network](Convolutional-Neural-Network-(CNN))
   * [Decoder](Decoder)
 * [Timeline of results](Timeline-of-results)
+
+***
+
+* [Perturbed Glyphs](Perturbed-Glyphs)
 * [Serverless Architecture](Serverless-Architecture)
 * [Addressing limitations in FontCode paper](Addressing-limitations-in-FontCode-paper)
