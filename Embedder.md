@@ -2,10 +2,6 @@ The <code>Embedder</code> takes the binary representation of a <em>secret text</
 It outputs a file which shows the <em>dummy text</em> in a clear and readable matter. However, in the resulting file the glyphs of the <em>dummy text</em> contain information
 of the <em>secret text</em>, which is not readable with the naked eye.
 
-### Existing Fonts
-
-Here we'll discuss the functionality, where we rely on already existing fonts in the <em>codebook</em>.
-
 This module uses <a href="https://www.latex-project.org/">LaTeX</a>, a document preparation system, for generating the documents.
 By using the Python library <a href="https://github.com/JelteF/PyLaTeX">PyLaTeX</a> the generation is automated.
 
