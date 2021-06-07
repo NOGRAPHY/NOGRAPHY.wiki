@@ -1,7 +1,7 @@
 <ol>
     <li><a href="https://github.com/steganographie-HTWG/steganographie/wiki/Home">Home</a></li>
-    <li><a href="#TODO">Introduction</a></li>
-    <li><a href="#TODO">Existing Fonts</a>
+    <li><a href="#TODO">Introduction [TODO]</a></li>
+    <li><a href="#TODO">Existing Fonts [TODO]</a>
         <ul>
             <li><a href="https://github.com/steganographie-HTWG/steganographie/wiki/Embedding">Embedding</a>
                 <ul>
@@ -18,7 +18,7 @@
             </li>
         </ul>
     </li>
-    <li><a href="https://github.com/steganographie-HTWG/steganographie/wiki/Perturbed-Glyphs">Perturbed Glyphs</a>
+    <li><a href="https://github.com/steganographie-HTWG/steganographie/wiki/Perturbed-Glyphs">Perturbed Glyphs [TODO]</a>
         <ul>
             <li><a href="https://github.com/steganographie-HTWG/steganographie/wiki/Serverless-Architecture">Serverless Architecture</a></li>
         </ul>
