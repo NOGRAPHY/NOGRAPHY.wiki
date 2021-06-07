@@ -16,7 +16,6 @@
                     <li><a href="https://github.com/steganographie-HTWG/steganographie/wiki/Decoder">Decoder</a></li>
                 </ul>
             </li>
-            <li><a href="https://github.com/steganographie-HTWG/steganographie/wiki/Timeline-of-results">Timeline of results</a></li>
         </ul>
     </li>
     <li><a href="https://github.com/steganographie-HTWG/steganographie/wiki/Perturbed-Glyphs">Perturbed Glyphs</a>
@@ -25,4 +24,5 @@
         </ul>
     </li>
     <li><a href="https://github.com/steganographie-HTWG/steganographie/wiki/Addressing-limitations-in-FontCode-paper">Addressing limitations in FontCode paper</a></li>
+    <li><a href="https://github.com/steganographie-HTWG/steganographie/wiki/Timeline-of-results">Timeline of results</a></li>
 </ol>
