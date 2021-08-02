@@ -25,5 +25,5 @@
     </li>
     <li><a href="https://github.com/steganographie-HTWG/steganographie/wiki/Addressing-limitations-in-FontCode-paper">Addressing limitations in FontCode paper</a></li>
     <li><a href="https://github.com/steganographie-HTWG/steganographie/wiki/Timeline-of-results">Timeline of results</a></li>
-    <li><a href="https://github.com/steganographie-HTWG/steganographie/wiki/Outlook">Outlook</a></li>
+    <li><a href="https://github.com/steganographie-HTWG/steganographie/wiki/Outlook">Outlook [TODO]</a></li>
 </ol>
