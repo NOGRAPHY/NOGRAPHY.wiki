@@ -1,0 +1,21 @@
+## Introduction
+
+To address the problem of transmission errors (coding theory for noise channels [Shannon 1948]), that can occur over the process of embedding and retriving the secret message from the image, we implemented the error correction scheme presented in the paper.
+
+Common error correction schemes are based on the approach of deviding the message into block of specific length (block coding). In our case a sequence of letters are divided into block's with a length of 5 (k) letters each. This number is chosen to enable brute-force search of the minimal hamming distance between to code words suffcient fast later in the decoding process. Unfortunately the determined blocks are ill-suited for traditional block coding schemes like the hamming codes, because every letter has a different capacity for embedding integers and we need to find a prime power that is lower than the block size order to embed the integers (which can be noticeably smaller than the block size).
+
+To address these challenges the paper presents a method bases on the chinese reaminder theorem - the Chinese Remainder Codes (CRC). 
+The process is to divide a text into letter sequences (blocks) of 5 each and embed an integer (represenation of a secret letter) in this block.
+Therefor the secret message must be mapped into a series of integers first. Then the encoding function phi is an vector of integers (codeword).
+These function ensures that every integer in codeword can be embedded in the speficifed letter block.
+Likewise must be injective, so an codeword can be uniquely mapped to the corresponding integer representation through a decoding function. The decoding  is than done using the minimal hamming distance function between to codewords.
+These procieedings are computing significantly fast in oder to encode and decode the secret in a timely fashion. 
+
+In these following paragraphs we are going to explain the encoding and decoding steps furthermore in detail.
+### Encoding process
+
+### Decoding process
+
+### Improved Error Correction Capability
+To improved the error correction capability furthermore the paper refers a concept of maximum likelihood decoding. We are skipping this concept, because for the implementation the use of the "distance" function to determine the "nearest" glyph on the font manifold is needed. Since we chose to use random perturbed pixels of each glyph we didn't have these function. Furthermore we didn't expect as many transmission errors, because our implementation only works on digital generated content (not on printed scanning like in the paper).   
+
