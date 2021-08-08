@@ -5,3 +5,5 @@ At the beginning we were using [pytesseract](https://pypi.org/project/pytesserac
 We were not able to determine the correct positions for all letters so the creation of single pngs would create unusable pictures. After some time we decided that we should look after an alternative to pytesseract. We found [tesserocr](https://github.com/sirfz/tesserocr).  
 Tesserocr is also a wrapper for tesseract but its functions are more convenient and we didnt ran in the same problems. After some tinkering we were able to create the following picture.  
 ![](https://raw.githubusercontent.com/steganographie-HTWG/steganographie/master/doc/wiki/ocr/tesserocr_result.png)  
+Here every character gets recognized correctly and the positions of the boxes is are also correct.  
+In the next step we iterated over the coordiantes of those boxes and extracted every character as single png.
