@@ -2,4 +2,6 @@ Optical character regocnition is the conversation of images of characters into m
 At the beginning we were using [pytesseract](https://pypi.org/project/pytesseract/) for our character regognition. Pytesseract is a wrapper for tesseract and as the name states it is used in python. Our first steps looked promising as we were able to able to extract the correct letters of a text reliably. The creation of seperate images for each letter requires to find the correct position of this character. This is also possible with pytesseract but somehow there were a few errors from time to time.  
 ![](https://raw.githubusercontent.com/steganographie-HTWG/steganographie/master/doc/wiki/ocr/pytesseract_error.png)
 
-We were not able to determine the correct positions for all letters so the creation of single pngs would create unusable pictures. After some time we decided that we should look after an alternative to pytesseract. We found [tesserocr](https://github.com/sirfz/tesserocr). 
+We were not able to determine the correct positions for all letters so the creation of single pngs would create unusable pictures. After some time we decided that we should look after an alternative to pytesseract. We found [tesserocr](https://github.com/sirfz/tesserocr).  
+Tesserocr is also a wrapper for tesseract but its functions are more convenient and we didnt ran in the same problems. After some tinkering we were able to create the following picture.  
+![](https://raw.githubusercontent.com/steganographie-HTWG/steganographie/master/doc/wiki/ocr/tesserocr_result.png)
