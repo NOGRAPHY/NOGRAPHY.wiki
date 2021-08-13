@@ -19,3 +19,4 @@ In these following paragraphs we are going to explain the encoding and decoding 
 ### Improved Error Correction Capability
 To improved the error correction capability furthermore the paper refers a concept of maximum likelihood decoding. We are skipping this concept, because for the implementation the use of the "distance" function to determine the "nearest" glyph on the font manifold is needed. Since we chose to use random perturbed pixels of each glyph we didn't have these function. Furthermore we didn't expect as many transmission errors, because our implementation only works on digital generated content (not on printed scanning like in the paper).   
 
+'TODO' Andreas schreiben
