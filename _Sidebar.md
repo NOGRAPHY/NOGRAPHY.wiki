@@ -1,5 +1,5 @@
 <ol>
-    <li><a href="https://github.com/steganographie-HTWG/steganographie/wiki/Introduction">Introduction [TODO]</a></li>
+    <li><a href="https://github.com/steganographie-HTWG/steganographie/wiki/Introduction">Home [TODO]</a></li>
     <li><a href="https://github.com/steganographie-HTWG/steganographie/wiki/Existing-Fonts">Existing Fonts [TODO]</a>
         <ul>
             <li><a href="https://github.com/steganographie-HTWG/steganographie/wiki/Embedding">Embedding</a>
