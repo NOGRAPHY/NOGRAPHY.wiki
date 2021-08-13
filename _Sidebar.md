@@ -1,6 +1,6 @@
 <ol>
-    <li><a href="https://github.com/steganographie-HTWG/steganographie/wiki">Home [TODO]</a></li>
-    <li><a href="https://github.com/steganographie-HTWG/steganographie/wiki/Architecture-using-existing-fonts">Architecture using existing fonts [TODO]</a>
+    <li><a href="https://github.com/steganographie-HTWG/steganographie/wiki">Home</a></li>
+    <li><a href="https://github.com/steganographie-HTWG/steganographie/wiki/Architecture-using-existing-fonts">Architecture using existing fonts</a>
         <ul>
             <li><a href="https://github.com/steganographie-HTWG/steganographie/wiki/Embedding">Embedding</a>
                 <ul>
@@ -18,7 +18,7 @@
             <li><a href="https://github.com/steganographie-HTWG/steganographie/wiki/Intermediate-conclusion">Intermediate conclusion</a></li>
         </ul>
     </li>
-    <li><a href="https://github.com/steganographie-HTWG/steganographie/wiki/Architecture-using-perturbed-glyphs">Architecture using perturbed glyphs [TODO]</a>
+    <li><a href="https://github.com/steganographie-HTWG/steganographie/wiki/Architecture-using-perturbed-glyphs">Architecture using perturbed glyphs</a>
         <ul>
             <li><a href="https://github.com/steganographie-HTWG/steganographie/wiki/Perturbed-glyphs">Perturbed glyphs</a></li>
             <li><a href="https://github.com/steganographie-HTWG/steganographie/wiki/Convolutional-Neural-Network">Convolutional Neural Network</a></li>
@@ -29,5 +29,5 @@
     </li>
     <li><a href="https://github.com/steganographie-HTWG/steganographie/wiki/Addressing-limitations-in-FontCode-paper">Addressing limitations in FontCode paper</a></li>
     <li><a href="https://github.com/steganographie-HTWG/steganographie/wiki/Timeline-of-results">Timeline of results</a></li>
-    <li><a href="https://github.com/steganographie-HTWG/steganographie/wiki/Outlook">Outlook [TODO]</a></li>
+    <li><a href="https://github.com/steganographie-HTWG/steganographie/wiki/Outlook">Outlook</a></li>
 </ol>
