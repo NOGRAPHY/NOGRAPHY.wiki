@@ -39,3 +39,7 @@ the determined fonts to a list of integers, which then gets converted to a binar
 
 The binary representation gets converted to a string using UTF-8 encoding in the <code>Decoder</code>. The result is the <em>secret text</em>.
 </p>
+
+<p> 
+'TODO' Max Text prüfen
+</p>
