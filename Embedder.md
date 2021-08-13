@@ -14,3 +14,5 @@ to the determined font. If the current character is not an ASCII character (i.e.
 Furthermore, if the list of binary representation chunks is empty, because it is already fully embedded, the rest of the <em>dummy text</em> also gets appended to the LaTeX document with a default font.
 
 The resulting LaTeX document can then be compiled to a PDF document. 
+
+'TODO' Ekrem Text prüfen
