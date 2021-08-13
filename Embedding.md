@@ -41,5 +41,5 @@ shows the information about which font and which color was used. Meaning: a byte
 
 <p>
 'TODO'
-change placeholder to dummy text and figure caption
+change placeholder to dummy text and figure caption and figure size of last two pictures
 </p>
