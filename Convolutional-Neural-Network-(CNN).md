@@ -52,3 +52,5 @@ The basic structure of the used trainingdata is in [this directory](cnn/single_m
 Images of glyphs (a-z & öäü, A-Z & ÖÄÜ) of each font used in the [codebook](https://github.com/steganographie-HTWG/steganographie/blob/9109e9f13cab8d682a8d3a4db023def78ceaa9d2/embedder/embedder.py#L5) were extracted using OCR in resolution of 300dpi and 900dpi.
 
 By using [ImageDataGenerator](https://www.tensorflow.org/api_docs/python/tf/keras/preprocessing/image/ImageDataGenerator) and [imgaug](https://github.com/aleju/imgaug) the glyph images are randomly augmented while training the model.
+
+'TODO' Andreas & Ekrem Text prüfen
