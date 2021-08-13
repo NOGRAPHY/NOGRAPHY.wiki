@@ -1,0 +1,6 @@
+In order to deploy code to AWS as a Lambda, a decision about the lambda type has to be made. Generally speaking, there are two possibilities: Zip Lambdas and Image Lambdas.
+
+- Zip Lambdas meet the definition of Function-as-a-Service precisely: The developer only uploads the codebase as a ZIP file, and AWS takes care of everything else. This is fairly easy, but the developer has no control over what else is installed on the system that triggers the Lambda.
+- Image Lambdas work very differently: Here the developer instead uploads a pre-built docker container, that means he has to take care of a proper operating system, all dependencies, the runtime and the codebase. This is way more powerful, but also more complex and much slower in build time and execution time, especially when it comes to cold starts.
+
+Since LaTeX needs to be installed in order to use it, we had to decide between using an Image Lambda or using another way of generating the images. The pillow library appeared promising, since it is capable of generating PNG files that contain text with different fonts without any dependencies. Therefore, the decision was made for the Zip Lambda and against Latex. That also meant, that all LaTeX convenience features, that weren't implemented by Pillow (like automatic line breaks) had to be implemented by ourselves.
