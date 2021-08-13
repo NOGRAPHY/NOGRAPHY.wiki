@@ -7,3 +7,5 @@ Tesserocr is also a wrapper for tesseract but its functions are more convenient 
 ![](https://raw.githubusercontent.com/steganographie-HTWG/steganographie/master/doc/wiki/ocr/tesserocr_result.png)  
 Here every character gets recognized correctly and the positions of the boxes is are also correct.  
 In the next step we iterated over the coordiantes of those boxes and extracted every character as single png.
+
+'TODO' Mats dann Ekrem Text prüfen
