@@ -1,6 +1,6 @@
 <ol>
     <li><a href="https://github.com/steganographie-HTWG/steganographie/wiki">Home [TODO]</a></li>
-    <li><a href="https://github.com/steganographie-HTWG/steganographie/wiki/Existing-Fonts">Architecture using existing fonts [TODO]</a>
+    <li><a href="https://github.com/steganographie-HTWG/steganographie/wiki/Architecture-using-existing-fonts">Architecture using existing fonts [TODO]</a>
         <ul>
             <li><a href="https://github.com/steganographie-HTWG/steganographie/wiki/Embedding">Embedding</a>
                 <ul>
