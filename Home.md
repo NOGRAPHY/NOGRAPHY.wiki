@@ -9,3 +9,4 @@ NOGRAPHY is heavily inspired by [FontCode](https://www.cs.columbia.edu/cg/fontco
 ### Wiki TODOs
 
 * [Home](https://github.com/steganographie-HTWG/steganographie/wiki/Home): Max
+* [Existing Fonts](https://github.com/steganographie-HTWG/steganographie/wiki/Existing-Fonts): 
