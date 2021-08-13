@@ -23,6 +23,7 @@
             <li><a href="https://github.com/steganographie-HTWG/steganographie/wiki/Perturbed-glyphs">Perturbed glyphs</a></li>
             <li><a href="https://github.com/steganographie-HTWG/steganographie/wiki/Convolutional-Neural-Network">Convolutional Neural Network</a></li>
             <li><a href="https://github.com/steganographie-HTWG/steganographie/wiki/Serverless-Architecture">Serverless Architecture</a></li>
+            <li><a href="https://github.com/steganographie-HTWG/steganographie/wiki/New-embedding">New embedding</a></li>
             <li><a href="https://github.com/steganographie-HTWG/steganographie/wiki/Error-Correction">Error Correction</a></li>
         </ul>
     </li>
