@@ -15,7 +15,7 @@
                     <li><a href="https://github.com/steganographie-HTWG/steganographie/wiki/Decoder">Decoder</a></li>
                 </ul>
             </li>
-            <li>https://github.com/steganographie-HTWG/steganographie/wiki/Intermediate-conclusion</li>
+            <li><a href="https://github.com/steganographie-HTWG/steganographie/wiki/Intermediate-conclusion">Intermediate conclusion</a></li>
         </ul>
     </li>
     <li><a href="https://github.com/steganographie-HTWG/steganographie/wiki/Architecture-using-perturbed-glyphs">Architecture using perturbed glyphs [TODO]</a>
