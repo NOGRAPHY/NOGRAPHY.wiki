@@ -19,7 +19,7 @@
             </li>
         </ul>
     </li>
-    <li><a href="https://github.com/steganographie-HTWG/steganographie/wiki/Perturbed-Glyphs">Architecture using perturbed glyphs [TODO]</a>
+    <li><a href="https://github.com/steganographie-HTWG/steganographie/wiki/Architecture-using-perturbed-glyphs">Architecture using perturbed glyphs [TODO]</a>
         <ul>
             <li><a href="https://github.com/steganographie-HTWG/steganographie/wiki/Serverless-Architecture">Serverless Architecture</a></li>
         </ul>
