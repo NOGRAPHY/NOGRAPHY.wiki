@@ -26,3 +26,5 @@ By reversing the binary representation, the remainder can be filled up with zero
 
 After reversing the binary number, it splits it into the chunks, by the given chunk size. If needed, it appends zeros at the front to maintain the chunk size.
 After that it reverses the string once again, to get it in its original order.
+
+'TODO' Andreas Text prüfen
