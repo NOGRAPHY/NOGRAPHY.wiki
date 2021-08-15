@@ -5,7 +5,7 @@ of the <em>secret text</em>, which is not readable with the naked eye.
 This module uses <a href="https://www.latex-project.org/">LaTeX</a>, a document preparation system, for generating the documents.
 By using the Python library <a href="https://github.com/JelteF/PyLaTeX">PyLaTeX</a> the generation is automated.
 
-In this implementation the <a href="hhttps://github.com/NOGRAPHY/NOGRAPHY/blob/v0.1/embedder/embedder.py#L5"><em>codebook</em></a> maps already existing fonts to integers.
+In this implementation the <a href="https://github.com/NOGRAPHY/NOGRAPHY/blob/v0.1/embedder/embedder.py#L5"><em>codebook</em></a> maps already existing fonts to integers.
 The selection of the predefined fonts is related by the availability as a package in LaTeX and by the similarity to the other fonts. The default font, which does not contain any embedded message, is set to <a href="https://ctan.org/pkg/lm">Latin Modern</a>.
 
 The embedding itself is done by iterating over every character of the <em>dummy text</em>. If the current character is a lower- or uppercase ASCII character (a-z & A-Z) and the list of binary representation chunks of the <em>secret text</em> is
