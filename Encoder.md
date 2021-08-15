@@ -6,7 +6,7 @@ To illustrate the functionality, we'll demonstrate it using the following string
 
 This figure shows the UTF-8 binary representation of the string <code>"Hello World"</code>.
 
-To understand how the <code>Encoder</code> works, we'll need to look into the <a href="https://github.com/steganographie-HTWG/steganographie/blob/7beabbf0527fbb1fce36f034619808f17a3fbce0/embedder/embedder.py#L5"><em>codebook</em></a> as well.
+To understand how the <code>Encoder</code> works, we'll need to look into the <a href="https://github.com/NOGRAPHY/NOGRAPHY/blob/v0.1/embedder/embedder.py#L5"><em>codebook</em></a> as well.
 It maps an index to an already existing font, with its name and optionally a chosen color. The <code>Embedder</code> will take the binary representation and use the <em>codebook</em>-mapping to embed a binary integer into the <em>dummy text</em>.
 
 The binary representation shown above needs to be split into chunks, so every chunk of a binary number can get embedded into a glyph of the <em>dummy text</em>.
