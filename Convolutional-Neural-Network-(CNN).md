@@ -43,8 +43,17 @@ max-pooling of 2x2 and a second fully connected neural network with 2 layers. Fo
 * Fully Connected Layer 1 (128 neurons)
 * Fully Connected Layer 2 (9 neurons)
 
-![graph.pdf](https://raw.githubusercontent.com/NOGRAPHY/NOGRAPHY/v0.1/cnn/model_per_glyph/net2vis/graph.svg)
-![legend.pdf](https://raw.githubusercontent.com/NOGRAPHY/NOGRAPHY/v0.1/cnn/model_per_glyph/net2vis/legend.svg)
+<p align="center">
+<img src="https://raw.githubusercontent.com/NOGRAPHY/NOGRAPHY/v0.1/cnn/model_per_glyph/net2vis/graph.svg">
+<br>
+Figure 1. 'TODO': add caption.
+</p>
+
+<p align="center">
+<img src="https://raw.githubusercontent.com/NOGRAPHY/NOGRAPHY/v0.1/cnn/model_per_glyph/net2vis/legend.svg">
+<br>
+Figure 2. 'TODO': add caption.
+</p>
 
 ### Framework (Keras):
 As framework for the training and evaluation is keras used because of ist simplicity and variability. 

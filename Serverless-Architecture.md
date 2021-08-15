@@ -1,5 +1,3 @@
-# Serverless Architecture
-
 ## What is serverless?
 
 Serverless means, that there is no server running 24/7 to serve the endpoints we need. Instead, a server is started when it is needed, and stopped, when it is not anymore. This paradigm shift has huge impact on how to develop an application, but also big advantages, so we decided to do it.
@@ -17,7 +15,12 @@ On the other hand, there are some disadvantages:
 - It is in some cases complicated to get dependencies running.
 
 ## How is application is structured?
-![](https://docs.google.com/drawings/d/e/2PACX-1vScaeoOIGkDsv4bXKvi7LzxGycEyJy1mBypjTUo3qot7fjwTBjRjKdQxLEqfodRHnWxi1vxaTN8T9-F/pub?w=757&h=556)
+
+<p align="center">
+<img src="https://docs.google.com/drawings/d/e/2PACX-1vScaeoOIGkDsv4bXKvi7LzxGycEyJy1mBypjTUo3qot7fjwTBjRjKdQxLEqfodRHnWxi1vxaTN8T9-F/pub?w=757&h=556">
+<br>
+Figure 1. 'TODO': add caption.
+</p>
 
 We built our frontend using [Svelte](https://svelte.dev). When compiling svelte it produces a Single-Page-Application with pure HTML, CSS and JavaScript - which we deploy on AWS Amplify. To be more precise, Amplify observes this repository and builds the application and deploys it itself, whenever changes are pushed to the master branch. That frontend application can be accessed under [https://nography.cc](https://nography.cc).
 
