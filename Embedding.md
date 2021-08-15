@@ -1,5 +1,5 @@
 <p align="center" id="embedding-diagram">
-    <img src="https://raw.githubusercontent.com/steganographie-HTWG/steganographie/master/doc/wiki/Embedding/embedding_diagram.png">
+    <img src="https://raw.githubusercontent.com/NOGRAPHY/NOGRAPHY/master/doc/wiki/Embedding/embedding_diagram.png">
 </p>
 
 <p>
@@ -16,8 +16,8 @@ The <em>codebook</em> is a lookup table which maps the binary representation of 
 </p>
 
 <p align="center">
-<a href="https://raw.githubusercontent.com/steganographie-HTWG/steganographie/master/doc/wiki/Embedding/Hobbit_HelloWorld_existing_fonts_bw.png">
-<img src="https://raw.githubusercontent.com/steganographie-HTWG/steganographie/master/doc/wiki/Embedding/Hobbit_HelloWorld_existing_fonts_bw.png"/>
+<a href="https://raw.githubusercontent.com/NOGRAPHY/NOGRAPHY/master/doc/wiki/Embedding/Hobbit_HelloWorld_existing_fonts_bw.png">
+<img src="https://raw.githubusercontent.com/NOGRAPHY/NOGRAPHY/master/doc/wiki/Embedding/Hobbit_HelloWorld_existing_fonts_bw.png"/>
 </a></p>
 
 <p>
@@ -27,8 +27,8 @@ Looking at the image in a closer manner this gets obvious. To illustrate where t
 </p>
 
 <p align="center">
-<a href="https://raw.githubusercontent.com/steganographie-HTWG/steganographie/master/doc/wiki/Embedding/Hobbit_HelloWorld_existing_fonts_colored.png">
-<img src="https://raw.githubusercontent.com/steganographie-HTWG/steganographie/master/doc/wiki/Embedding/Hobbit_HelloWorld_existing_fonts_colored.png"/>
+<a href="https://raw.githubusercontent.com/NOGRAPHY/NOGRAPHY/master/doc/wiki/Embedding/Hobbit_HelloWorld_existing_fonts_colored.png">
+<img src="https://raw.githubusercontent.com/NOGRAPHY/NOGRAPHY/master/doc/wiki/Embedding/Hobbit_HelloWorld_existing_fonts_colored.png"/>
 </a></p>
 
 <p>
