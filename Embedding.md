@@ -17,7 +17,7 @@ The <em>codebook</em> is a lookup table which maps the binary representation of 
 
 <p align="center">
 <a href="https://raw.githubusercontent.com/steganographie-HTWG/steganographie/master/doc/wiki/Embedding/Hobbit_HelloWorld_existing_fonts_bw.png">
-<img src="https://raw.githubusercontent.com/steganographie-HTWG/steganographie/master/doc/wiki/Embedding/Hobbit_HelloWorld_existing_fonts_bw.png" width="250" />
+<img src="https://raw.githubusercontent.com/steganographie-HTWG/steganographie/master/doc/wiki/Embedding/Hobbit_HelloWorld_existing_fonts_bw.png"/>
 </a></p>
 
 <p>
@@ -28,7 +28,7 @@ Looking at the image in a closer manner this gets obvious. To illustrate where t
 
 <p align="center">
 <a href="https://raw.githubusercontent.com/steganographie-HTWG/steganographie/master/doc/wiki/Embedding/Hobbit_HelloWorld_existing_fonts_colored.png">
-<img src="https://raw.githubusercontent.com/steganographie-HTWG/steganographie/master/doc/wiki/Embedding/Hobbit_HelloWorld_existing_fonts_colored.png" width="250" />
+<img src="https://raw.githubusercontent.com/steganographie-HTWG/steganographie/master/doc/wiki/Embedding/Hobbit_HelloWorld_existing_fonts_colored.png"/>
 </a></p>
 
 <p>
@@ -41,5 +41,5 @@ shows the information about which font and which color was used. Meaning: a byte
 
 <p>
 'TODO'
-change placeholder to dummy text and figure caption and figure size of last two pictures
+change placeholder to dummy text 
 </p>
