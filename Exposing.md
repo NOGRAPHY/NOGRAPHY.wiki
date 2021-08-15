@@ -1,4 +1,4 @@
-<p align="center" id="embedding-diagram">
+<p style="text-align:center" id="exposing-diagram">
 <img src="https://raw.githubusercontent.com/NOGRAPHY/NOGRAPHY/master/doc/wiki/Exposing/exposing_diagram.png">
 <br>
 Figure 1. The conceptual procedure of exposing a <em>secret text</em> out of an image with an embedded text.
@@ -17,7 +17,7 @@ It consists of the three modules <a href="https://github.com/NOGRAPHY/NOGRAPHY/w
 The <code>OCR</code> module takes the <em>embedded text</em> in form of an image or PDF and recognizes and extracts every glyph in the file.
 </p>
 
-<table>
+<table style="margin-left: auto; margin-right: auto;">
     <tr>
         <td>
             <a href="https://raw.githubusercontent.com/NOGRAPHY/NOGRAPHY/master/doc/wiki/Exposing/ocr_boxes.png">
@@ -32,7 +32,7 @@ The <code>OCR</code> module takes the <em>embedded text</em> in form of an image
     </tr>
 </table>
 
-<p align="center">
+<p style="text-align:center">
 Figure 2. Left image: Glyphs recognized using <code>OCR</code> bounded in blue frames. Right: Glyphs extracted and cropped into a fixed size and width.
 </p>
 

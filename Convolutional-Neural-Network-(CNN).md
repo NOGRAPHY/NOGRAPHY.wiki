@@ -43,13 +43,13 @@ max-pooling of 2x2 and a second fully connected neural network with 2 layers. Fo
 * Fully Connected Layer 1 (128 neurons)
 * Fully Connected Layer 2 (9 neurons)
 
-<p align="center">
+<p style="text-align:center">
 <img src="https://raw.githubusercontent.com/NOGRAPHY/NOGRAPHY/v0.1/cnn/model_per_glyph/net2vis/graph.svg">
 <br>
 Figure 1. 'TODO': add caption.
 </p>
 
-<p align="center">
+<p style="text-align:center">
 <img src="https://raw.githubusercontent.com/NOGRAPHY/NOGRAPHY/v0.1/cnn/model_per_glyph/net2vis/legend.svg">
 <br>
 Figure 2. 'TODO': add caption.
