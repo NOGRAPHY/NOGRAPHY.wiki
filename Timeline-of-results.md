@@ -30,7 +30,7 @@ This page consists of the obtained results of nography.
   </tr>
   <tr>
     <td>Result</td>
-    <td><a href="https://raw.githubusercontent.com/steganographie-HTWG/steganographie/master/doc/wiki/demo_embeddings/20210405/20210405_hobbit_hello_world.png"><img src="https://raw.githubusercontent.com/steganographie-HTWG/steganographie/master/doc/wiki/demo_embeddings/20210405/20210405_hobbit_hello_world.png" title="Hobbit & Hello World" width="150" /></a></td>
+    <td><a href="https://raw.githubusercontent.com/NOGRAPHY/NOGRAPHY/master/doc/wiki/demo_embeddings/20210405/20210405_hobbit_hello_world.png"><img src="https://raw.githubusercontent.com/NOGRAPHY/NOGRAPHY/master/doc/wiki/demo_embeddings/20210405/20210405_hobbit_hello_world.png" title="Hobbit & Hello World" width="150" /></a></td>
   </tr>
   <tr>
     <td colspan="2">Exposing secret text</td>
@@ -63,7 +63,7 @@ This page consists of the obtained results of nography.
   </tr>
   <tr>
     <td>Result</td>
-    <td><a href="https://raw.githubusercontent.com/steganographie-HTWG/steganographie/master/doc/wiki/demo_embeddings/20210405/20210405_hobbit_htwg_url.png"><img src="https://raw.githubusercontent.com/steganographie-HTWG/steganographie/master/doc/wiki/demo_embeddings/20210405/20210405_hobbit_htwg_url.png" title="Hobbit & HTWG MSI Link" width="150" /></a></td>
+    <td><a href="https://raw.githubusercontent.com/NOGRAPHY/NOGRAPHY/master/doc/wiki/demo_embeddings/20210405/20210405_hobbit_htwg_url.png"><img src="https://raw.githubusercontent.com/NOGRAPHY/NOGRAPHY/master/doc/wiki/demo_embeddings/20210405/20210405_hobbit_htwg_url.png" title="Hobbit & HTWG MSI Link" width="150" /></a></td>
   </tr>
   <tr>
     <td colspan="2">Exposing secret text</td>
@@ -99,7 +99,7 @@ See <a href="https://en.wikipedia.org/wiki/Steganography">here</a>.
   </tr>
   <tr>
     <td>Result</td>
-    <td><a href="https://raw.githubusercontent.com/steganographie-HTWG/steganographie/master/doc/wiki/demo_embeddings/20210405/20210405_lorem_wiki-en.png"><img src="https://raw.githubusercontent.com/steganographie-HTWG/steganographie/master/doc/wiki/demo_embeddings/20210405/20210405_lorem_wiki-en.png" title="Lorem Ipsum & Wiki EN" width="150" /></a></td>
+    <td><a href="https://raw.githubusercontent.com/NOGRAPHY/NOGRAPHY/master/doc/wiki/demo_embeddings/20210405/20210405_lorem_wiki-en.png"><img src="https://raw.githubusercontent.com/NOGRAPHY/NOGRAPHY/master/doc/wiki/demo_embeddings/20210405/20210405_lorem_wiki-en.png" title="Lorem Ipsum & Wiki EN" width="150" /></a></td>
   </tr>
   <tr>
     <td colspan="2">Exposing secret text</td>
@@ -136,7 +136,7 @@ See <a href="https://en.wikipedia.org/wiki/Steganography">here</a>.
   </tr>
   <tr>
     <td>Result</td>
-    <td><a href="https://raw.githubusercontent.com/steganographie-HTWG/steganographie/master/doc/wiki/demo_embeddings/20210405/20210405_random-de_github.png"><img src="https://raw.githubusercontent.com/steganographie-HTWG/steganographie/master/doc/wiki/demo_embeddings/20210405/20210405_random-de_github.png" title="German dummy text & nography Repository" width="150" /></a></td>
+    <td><a href="https://raw.githubusercontent.com/NOGRAPHY/NOGRAPHY/master/doc/wiki/demo_embeddings/20210405/20210405_random-de_github.png"><img src="https://raw.githubusercontent.com/NOGRAPHY/NOGRAPHY/master/doc/wiki/demo_embeddings/20210405/20210405_random-de_github.png" title="German dummy text & nography Repository" width="150" /></a></td>
   </tr>
   <tr>
     <td colspan="2">Exposing secret text</td>
@@ -173,7 +173,7 @@ See <a href="https://en.wikipedia.org/wiki/Steganography">here</a>.
   </tr>
   <tr>
     <td>Result</td>
-    <td><a href="https://raw.githubusercontent.com/steganographie-HTWG/steganographie/master/doc/wiki/demo_embeddings/20210405/20210405_wiki-de_wiki-en.png"><img src="https://raw.githubusercontent.com/steganographie-HTWG/steganographie/master/doc/wiki/demo_embeddings/20210405/20210405_wiki-de_wiki-en.png" title="Wikipedia DE & Wikipedia EN" width="150" /></a></td>
+    <td><a href="https://raw.githubusercontent.com/NOGRAPHY/NOGRAPHY/master/doc/wiki/demo_embeddings/20210405/20210405_wiki-de_wiki-en.png"><img src="https://raw.githubusercontent.com/NOGRAPHY/NOGRAPHY/master/doc/wiki/demo_embeddings/20210405/20210405_wiki-de_wiki-en.png" title="Wikipedia DE & Wikipedia EN" width="150" /></a></td>
   </tr>
   <tr>
     <td colspan="2">Exposing secret text</td>

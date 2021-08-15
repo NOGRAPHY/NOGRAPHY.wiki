@@ -1,5 +1,5 @@
 <p align="center" id="embedding-diagram">
-    <img src="https://raw.githubusercontent.com/steganographie-HTWG/steganographie/master/doc/wiki/Exposing/exposing_diagram.png">
+    <img src="https://raw.githubusercontent.com/NOGRAPHY/NOGRAPHY/master/doc/wiki/Exposing/exposing_diagram.png">
 </p>
 
 <p>
@@ -18,13 +18,13 @@ The <code>OCR</code> module takes the <em>embedded text</em> in form of an image
 <table>
     <tr>
         <td>
-            <a href="https://raw.githubusercontent.com/steganographie-HTWG/steganographie/master/doc/wiki/Exposing/ocr_boxes.png">
-            <img src="https://raw.githubusercontent.com/steganographie-HTWG/steganographie/master/doc/wiki/Exposing/ocr_boxes.png" width="300" height="300">
+            <a href="https://raw.githubusercontent.com/NOGRAPHY/NOGRAPHY/master/doc/wiki/Exposing/ocr_boxes.png">
+            <img src="https://raw.githubusercontent.com/NOGRAPHY/NOGRAPHY/master/doc/wiki/Exposing/ocr_boxes.png" width="300" height="300">
             </a>
         </td>
         <td>
-            <a href="https://raw.githubusercontent.com/steganographie-HTWG/steganographie/master/doc/wiki/Exposing/ocr_glyphs.png">
-            <img src="https://raw.githubusercontent.com/steganographie-HTWG/steganographie/master/doc/wiki/Exposing/ocr_glyphs.png" width="300" height="300">
+            <a href="https://raw.githubusercontent.com/NOGRAPHY/NOGRAPHY/master/doc/wiki/Exposing/ocr_glyphs.png">
+            <img src="https://raw.githubusercontent.com/NOGRAPHY/NOGRAPHY/master/doc/wiki/Exposing/ocr_glyphs.png" width="300" height="300">
             </a>
         </td>
     </tr>
