@@ -1,4 +1,4 @@
-<p style="text-align:center" id="embedding-diagram">
+<p align="center" id="embedding-diagram">
 <img src="https://raw.githubusercontent.com/NOGRAPHY/NOGRAPHY/master/doc/wiki/Embedding/embedding_diagram.png">
 <br>
 Figure 1. The conceptual procedure of embedding a <em>secret text</em> into a <em>dummy text</em>.
@@ -17,7 +17,7 @@ The <code>Encoder</code> takes the <em>secret text</em> and converts it to its b
 The <em>codebook</em> is a lookup table which maps the binary representation of the <em>secret text</em> into the glyphs of the <em>dummy text</em>.
 </p>
 
-<p style="text-align:center">
+<p align="center">
 <a href="https://raw.githubusercontent.com/NOGRAPHY/NOGRAPHY/master/doc/wiki/Embedding/Hobbit_HelloWorld_existing_fonts_bw.png">
 <img src="https://raw.githubusercontent.com/NOGRAPHY/NOGRAPHY/master/doc/wiki/Embedding/Hobbit_HelloWorld_existing_fonts_bw.png"/>
 </a>
@@ -31,7 +31,7 @@ by J. R. R. Tolkien and as <em>secret text</em> the string <code>Hello World</co
 Looking at the image in a closer manner this gets obvious. To illustrate where the <em>secret text</em> is embedded, nography is capable to paint different glyphs in different colors.
 </p>
 
-<p style="text-align:center">
+<p align="center">
 <a href="https://raw.githubusercontent.com/NOGRAPHY/NOGRAPHY/master/doc/wiki/Embedding/Hobbit_HelloWorld_existing_fonts_colored.png">
 <img src="https://raw.githubusercontent.com/NOGRAPHY/NOGRAPHY/master/doc/wiki/Embedding/Hobbit_HelloWorld_existing_fonts_colored.png"/>
 </a>

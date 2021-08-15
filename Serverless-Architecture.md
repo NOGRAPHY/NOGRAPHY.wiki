@@ -16,7 +16,7 @@ On the other hand, there are some disadvantages:
 
 ## How is application is structured?
 
-<p style="text-align:center">
+<p align="center">
 <img src="https://raw.githubusercontent.com/NOGRAPHY/NOGRAPHY/master/doc/wiki/Serverless%20Architecture/serverless_architecture.png">
 <br>
 Figure 1. 'TODO': add caption.
