@@ -33,10 +33,10 @@ Looking at the image in a closer manner this gets obvious. To illustrate where t
 
 <p>
 This image shows the result of the same input parameters as above, however the glyphs, which contain the <em>secret text</em>, are now colored.
-Each color is a representation of a byte. The <a href="https://github.com/steganographie-HTWG/steganographie/blob/7beabbf0527fbb1fce36f034619808f17a3fbce0/embedder/embedder.py#L5"><em>codebook</em></a>
+Each color is a representation of a byte. The <a href="https://github.com/NOGRAPHY/NOGRAPHY/blob/v0.1/embedder/embedder.py#L5"><em>codebook</em></a>
 shows the information about which font and which color was used. Meaning: a byte with the value of <code>0</code> will be represented by a glyph with the font
 <a href="https://tug.org/FontCatalogue/texgyretermes/">Gyre Termes</a> and the color blue. Further representations can be looked up in the
-<a href="https://github.com/steganographie-HTWG/steganographie/blob/7beabbf0527fbb1fce36f034619808f17a3fbce0/embedder/embedder.py#L5"><em>codebook</em></a>.
+<a href="https://github.com/NOGRAPHY/NOGRAPHY/blob/v0.1/embedder/embedder.py#L5"><em>codebook</em></a>.
 </p>
 
 <p>
