@@ -1,16 +1,16 @@
-A Convolutional Neural Network (`CNN`) is a topic of artificial neural networks and are widely used in image recognition. They distinguish themselves by using convolutional layers.
+A Convolutional Neural Network (CNN) is a topic of artificial neural networks and are widely used in image recognition. They distinguish themselves by using convolutional layers.
 The neurons in the first layer are not connected to every single pixel of the input image. They are only connected to their receptive fields.
 Each neuron of the second convolutional layer is connected only to neurons of the receptive field of the previous layer. In this way the architecture 
 is able to concentrate on small low-level features in the layer, collect them larger high-level features and pass them on into the next layer, and so on.
 
-The `CNN` in this application needs to be able to distinguish the font of images of different glyphs.
-A decision was made to develop two different `CNNs` and later on decide which will be used for the further steps.
+The CNN in this application needs to be able to distinguish the font of images of different glyphs.
+A decision was made to develop two different CNNs and later on decide which will be used for the further steps.
 
-The first concept is a _model per glyph_, where each specific ASCII-character gets its own `CNN`.
+The first concept is a _model per glyph_, where each specific ASCII-character gets its own CNN.
 Meaning a single model can only distinguish the font of the same ASCII-character.
-In this concept the application must know the ASCII-character of the displayed letter, before it can pass it to the `CNN`.
+In this concept the application must know the ASCII-character of the displayed letter, before it can pass it to the CNN.
 
-The second concept is one _single model_, where one single `CNN`.
+The second concept is one _single model_, where one single CNN.
 Meaning there doesn't need to be any knowledge, which letter the image displays. The model, will take any glyph image and will try to determine its font.
 
 ## Model per glyph
