@@ -13,7 +13,7 @@ The binary representation shown above needs to be split into chunks, so every ch
 The size of every chunk is related to the number of entries in the <em>codebook</em>. The <code>Embedder</code>, using a <em>codebook</em> with ![n](https://render.githubusercontent.com/render/math?math=%5Ccolor%7Bred%7Dn) entries,
 is capable of embedding binary integers with ![floor(log2(n))](https://render.githubusercontent.com/render/math?math=%5Ccolor%7Bred%7D%20%5Clfloor%20%5Clog%20_%7B2%7D(n)%20%5Crfloor) digits into a single glyph.
 
-Our implemented <a href="https://github.com/steganographie-HTWG/steganographie/blob/7beabbf0527fbb1fce36f034619808f17a3fbce0/embedder/embedder.py#L5"><em>codebook</em></a> has 8 entries, which leads to a chunk size of 3.
+Our implemented <a href="https://github.com/NOGRAPHY/NOGRAPHY/blob/v0.1/embedder/embedder.py#L5"><em>codebook</em></a> has 8 entries, which leads to a chunk size of 3.
 
 In conclusion, the <code>Encoder</code> converts a given string, to its UTF-8 binary representation, and splits it into chunks, with the size determined by the number of entries in the <em>codebook</em>.
 
