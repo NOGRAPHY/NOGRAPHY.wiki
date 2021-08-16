@@ -23,16 +23,16 @@ Later we propose a method to embed messages via structural perturbations (SP) to
 The dataset used for the training process is located in [this directory](https://github.com/NOGRAPHY/NOGRAPHY/tree/v0.1/cnn/model_per_glyph/images). It is structured into directories for lower- and upper-case
 images of glyphes from (a-z & öäü, A-Z & ÖÄÜ). These images where created using this [ocr module](https://github.com/NOGRAPHY/NOGRAPHY/blob/traindata_with_ocr/font_trainingsdata_generator/extract_with_ocr.py) in resolution of 300 dpi and 900 dpi.
 
-### Preprocessing of Dataset:
+### Preprocessing of Dataset
 Because of the small dataset size image augmentation is suggested for the training process. By using the [ImageDataGenerator](https://www.tensorflow.org/api_docs/python/tf/keras/preprocessing/image/ImageDataGenerator) and
 [imgaug](https://github.com/aleju/imgaug) the glyph images are randomly augmented with the following augmentations during the training process:
 
-* Gaussian blur whose standard deviation is uniformly distributed between 0 (no blur) and 3px
-* Gaussian noise with zero mean and standard deviation 3
+* Gaussian blur whose standard deviation is uniformly distributed between 0 (no blur) and 3px.
+* Gaussian noise with zero mean and standard deviation 3.
 
-### CNN Architecture:
+### Model architecture
 The network is designed according to the [paper](https://www.cs.columbia.edu/cg/fontcode/fontcode.pdf). Its structure is based of a first convolutional neural network containing 3 convolutional layers with following
-max-pooling of 2x2 and a second fully connected neural network with 2 layers. For optimization purposes each layer contains a following normalization and a dopout layer. In the first layer the kernel size is set to 7 instead of 8. 
+max-pooling of 2x2 and a second fully connected neural network with 2 layers. For optimization purposes each layer contains a following normalization and a dropout layer. In the first layer the kernel size is set to 7 instead of 8. 
 
 **Convolution Neural Network**
 * Convolution Layer 1 (7×7×32)
@@ -45,33 +45,47 @@ max-pooling of 2x2 and a second fully connected neural network with 2 layers. Fo
 
 <p align="center">
 <img src="https://raw.githubusercontent.com/NOGRAPHY/NOGRAPHY/v0.1/cnn/model_per_glyph/net2vis/graph.svg">
-<br>
-Figure 1. 'TODO': add caption.
-</p>
 
-<p align="center">
 <img src="https://raw.githubusercontent.com/NOGRAPHY/NOGRAPHY/v0.1/cnn/model_per_glyph/net2vis/legend.svg">
 <br>
-Figure 2. 'TODO': add caption.
+Figure 1. 'TODO': add caption. Graph was generated using <a href="https://arxiv.org/abs/1902.04394">Net2Vis</a>.
 </p>
 
-### Framework (Keras):
-As framework for the training and evaluation is keras used because of ist simplicity and variability. 
+### Training regimen
+As framework for the training and evaluation is keras used because of ist simplicity and variability.
 
-### Method
 We currently train our network in Google Colab with the iPython notebook [font_recognition_cnn.ipynb](https://github.com/NOGRAPHY/NOGRAPHY/blob/v0.1/cnn/model_per_glyph/font_recognition_cnn.ipynb).
 1. If not you need to create a [Google Account](https://accounts.google.com/signup/v2/webcreateaccount?flowName=GlifWebSignIn&flowEntry=SignUp) first and register to [Google Colab](https://colab.research.google.com/notebook)
 2. Then open the [iPython notebook](https://github.com/NOGRAPHY/NOGRAPHY/blob/v0.1/cnn/model_per_glyph/font_recognition_cnn.ipynb) in Google Colab
 3. Import [font image folder](https://github.com/NOGRAPHY/NOGRAPHY/tree/v0.1/cnn/model_per_glyph/images) from Github or copy it to your Google Drive (change in code as you like)
 4. Run notebook [font_recognition_cnn.ipynb](https://github.com/NOGRAPHY/NOGRAPHY/blob/v0.1/cnn/model_per_glyph/font_recognition_cnn.ipynb) in Google Colab
 
-
-
 ## Single model
 
-### Glyph recognition
+### Dataset
+The same dataset from the _model per glyph_ was used for this approach. An excerpt of this dataset can be found [here](https://github.com/NOGRAPHY/NOGRAPHY/tree/v0.1/cnn/single_model/training_regimen/ocr_fonts).
 
-This module uses a CNN model and takes a list of glyph images and predicts their fonts and their representation in the [codebook](https://github.com/NOGRAPHY/NOGRAPHY/blob/v0.1/embedder/embedder.py#L5).
+### Preprocessing of Dataset
+Similarly to the first approach, the dataset needs to be augmented to counter the small size of the dataset.
+The used augmentations can be found [here](https://github.com/NOGRAPHY/NOGRAPHY/blob/v0.1/cnn/single_model/training_regimen/train_cnn_single_model.ipynb) under the chapter 'Augmentation'.
+
+<p align="center">
+<img src="https://raw.githubusercontent.com/NOGRAPHY/NOGRAPHY/master/doc/wiki/CNN/existing_fonts/single_model/augmented_training_data.png" width="250">
+<br>
+Figure 2. Excerpt of the augmented training data.
+</p>
+
+The augmentation takes places at stochastically random times, by applying Gaussian Blur and adding Gaussian Noise. By randomly resizing and resizing it back to the initial size, the images get even more disfigured.
+
+### Model architecture
+The architecture here is the same as in the [paper](https://www.cs.columbia.edu/cg/fontcode/fontcode.pdf). The method `create_fontcode_model()` defines the CNN architecture in the [code](https://github.com/NOGRAPHY/NOGRAPHY/blob/v0.1/cnn/single_model/training_regimen/train_cnn_single_model.ipynb).
+However rather than having 12 output-neurons, this model only has 9. This is because we have 8 different fonts in the [codebook](https://github.com/NOGRAPHY/NOGRAPHY/blob/v0.1/embedder/embedder.py#L5) and one default font, which doesn't contain any embedded information.
+
+<p align="center">
+<img src="https://raw.githubusercontent.com/NOGRAPHY/NOGRAPHY/master/doc/wiki/CNN/existing_fonts/single_model/single_model_graph.png" width="600">
+<br>
+Figure 3. Visualisation of the implemented <em>single model</em> approach. Graph was generated using <a href="https://arxiv.org/abs/1902.04394">Net2Vis</a>.
+</p>
 
 ### Training regimen
 This [iPython notebook](https://github.com/NOGRAPHY/NOGRAPHY/blob/v0.1/cnn/single_model/training_regimen/train_cnn_single_model.ipynb) was used on [Google Colaboratory](https://colab.research.google.com/notebook) to train the model.
@@ -81,6 +95,16 @@ Images of glyphs (a-z & öäü, A-Z & ÖÄÜ) of each font used in the [codebook
 
 By using [ImageDataGenerator](https://www.tensorflow.org/api_docs/python/tf/keras/preprocessing/image/ImageDataGenerator) and [imgaug](https://github.com/aleju/imgaug) the glyph images are randomly augmented while training the model.
 
+<p align="center">
+<img src="https://raw.githubusercontent.com/NOGRAPHY/NOGRAPHY/master/doc/wiki/CNN/existing_fonts/single_model/confusion_matrix.png">
+<br>
+Figure 4. Resulting confusion matrix of the trained model evaluated on randomly generated glyphs.
+</p>
+
+The trained model was evaluated using further randomly generated glyphs of size 500 using the ImageDataGenerator. The ratio of correctly predicted glyphs of the evaluation amounts to 498/500 or 99.6%.
+This can be found in the section 'Model evaluation' in [notebook](https://github.com/NOGRAPHY/NOGRAPHY/blob/v0.1/cnn/single_model/training_regimen/train_cnn_single_model.ipynb).
+
+Figure 4 is showing the confusion matrix of this evaluation process, by showing the true and predicted labels of the single glyphs. A diagonal 'line' similar to an identity matrix would depict a perfect outcome.
 
 ## Conclusion
 
