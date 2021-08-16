@@ -46,8 +46,3 @@ shows the information about which font and which color was used. Meaning: a byte
 <a href="https://tug.org/FontCatalogue/texgyretermes/">Gyre Termes</a> and the color blue. Further representations can be looked up in the
 <a href="https://github.com/NOGRAPHY/NOGRAPHY/blob/v0.1/embedder/embedder.py#L5"><em>codebook</em></a>.
 </p>
-
-<p>
-'TODO'
-change placeholder to dummy text 
-</p>
