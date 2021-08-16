@@ -31,7 +31,7 @@ Because of the small dataset size image augmentation is suggested for the traini
 * Gaussian noise with zero mean and standard deviation 3.
 
 ### Model architecture
-The network is designed according to the [paper](https://www.cs.columbia.edu/cg/fontcode/fontcode.pdf). Its structure is based of a first convolutional neural network containing 3 convolutional layers with following
+The network is designed according to the [paper](https://arxiv.org/abs/1707.09418). Its structure is based of a first convolutional neural network containing 3 convolutional layers with following
 max-pooling of 2x2 and a second fully connected neural network with 2 layers. For optimization purposes each layer contains a following normalization and a dropout layer. In the first layer the kernel size is set to 7 instead of 8. 
 
 **Convolution Neural Network**
@@ -78,7 +78,7 @@ Figure 2. Excerpt of the augmented training data.
 The augmentation takes places at stochastically random times, by applying Gaussian Blur and adding Gaussian Noise. By randomly resizing and resizing it back to the initial size, the images get even more disfigured.
 
 ### Model architecture
-The architecture here is the same as in the [paper](https://www.cs.columbia.edu/cg/fontcode/fontcode.pdf). The method `create_fontcode_model()` defines the CNN architecture in the [code](https://github.com/NOGRAPHY/NOGRAPHY/blob/v0.1/cnn/single_model/training_regimen/train_cnn_single_model.ipynb).
+The architecture here is the same as in the [paper](https://arxiv.org/abs/1707.09418). The method `create_fontcode_model()` defines the CNN architecture in the [code](https://github.com/NOGRAPHY/NOGRAPHY/blob/v0.1/cnn/single_model/training_regimen/train_cnn_single_model.ipynb).
 However rather than having 12 output-neurons, this model only has 9. This is because we have 8 different fonts in the [codebook](https://github.com/NOGRAPHY/NOGRAPHY/blob/v0.1/embedder/embedder.py#L5) and one default font, which doesn't contain any embedded information.
 
 <p align="center">
@@ -90,7 +90,7 @@ Figure 3. Visualisation of the implemented <em>single model</em> approach. Graph
 ### Training regimen
 This [iPython notebook](https://github.com/NOGRAPHY/NOGRAPHY/blob/v0.1/cnn/single_model/training_regimen/train_cnn_single_model.ipynb) was used on [Google Colaboratory](https://colab.research.google.com/notebook) to train the model.
 
-The basic structure of the used trainingdata is in [this directory](cnn/single_model/training_regimen/ocr_fonts). Used data was generated using [this script](https://github.com/NOGRAPHY/NOGRAPHY/blob/traindata_with_ocr/font_trainingsdata_generator/extract_with_ocr.py).
+The basic structure of the used trainingdata is in [this directory](https://github.com/NOGRAPHY/NOGRAPHY/tree/v0.1/cnn/single_model/training_regimen/ocr_fonts). Used data was generated using [this script](https://github.com/NOGRAPHY/NOGRAPHY/blob/traindata_with_ocr/font_trainingsdata_generator/extract_with_ocr.py).
 Images of glyphs (a-z & öäü, A-Z & ÖÄÜ) of each font used in the [codebook](https://github.com/NOGRAPHY/NOGRAPHY/blob/v0.1/embedder/embedder.py#L5) were extracted using OCR in resolution of 300dpi and 900dpi.
 
 By using [ImageDataGenerator](https://www.tensorflow.org/api_docs/python/tf/keras/preprocessing/image/ImageDataGenerator) and [imgaug](https://github.com/aleju/imgaug) the glyph images are randomly augmented while training the model.
