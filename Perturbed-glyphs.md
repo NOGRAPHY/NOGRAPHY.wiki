@@ -24,11 +24,31 @@ The glyphs of the TrueType fonts are made out of straight lines segments and qua
 
 ## Perturbing glyphs
 
+As we already discussed in [this chapter](https://github.com/NOGRAPHY/NOGRAPHY/wiki/Encoder), our codebook contains 8 entries.
+By having one default font, which does not contain any embedded information this totals to a sum of 9 fonts.
 
+The idea behind our approach of perturbing glyphs is to randomly select a fixed number of points of a glyph and moving it randomly in its x- and y-coordinate.
+This is done to every glyph a-z & A-Z. The number of perturbed fonts and the number of points to be moved, can be declared by the user.
+The random number in which the points of the glyphs get moved in its coordinates, is sampled by ![a Poisson distribution](https://render.githubusercontent.com/render/math?math=%5Ccolor%7Bred%7D%20%5Cmathrm%7BPois%7D(%5Clambda%3D5)).
+This was distribution was selected by empirically testing.
 
+<p align="center">
+<img src="https://raw.githubusercontent.com/NOGRAPHY/NOGRAPHY/master/doc/wiki/Perturbed%20glyphs/pertubed_glyph_n_comparison.png"/>
+<br>
+Figure 2. Comparison of four differently perturbed glyphs of the same letter N.
+</p>
 
+Figure 2 shows a comparison of four differently perturbed glyphs of the same letter. Noticeable is the (marked in a blue circle) that the lower righter part of glyph on lower left side crosses the guiding line, while the others glyphs stay in bound.
+Other than that, its rather hard to spot the perturbed points of the glyph.
 
+<p align="center">
+<img src="https://raw.githubusercontent.com/NOGRAPHY/NOGRAPHY/master/doc/wiki/Perturbed%20glyphs/perturbing_glyph_n.gif"/>
+<br>
+Figure 3. Animated illustration of the perturbed glyphs.
+</p>
 
+To illustrate the nuanced changes of the glyph Figure 3 shows an animation, where it loops through all four perturbed glyphs.
+Here the perturbations are more highlighted by the animation and the differences can be spotted more easily.
 
 
 
