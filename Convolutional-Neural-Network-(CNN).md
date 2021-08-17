@@ -32,7 +32,7 @@ Because of the small dataset size image augmentation is suggested for the traini
 <p align="center">
 <img src="https://github.com/NOGRAPHY/NOGRAPHY/blob/master/doc/wiki/CNN/existing_fonts/model_per_glyph/single_model_glyph_aug.png"  width="400">
 <br>
-Figure X. Augmentation of images during training preprocess.
+Figure 1. Augmentation of images during training preprocess.
 </p>
 
 ### Model architecture
@@ -52,7 +52,7 @@ max-pooling of 2x2 and a second fully connected neural network with 2 layers. Fo
 <img src="https://raw.githubusercontent.com/NOGRAPHY/NOGRAPHY/bccfd7bc69f63559855cc14ed69ef68d1f5ab8a2/cnn/model_per_glyph/net2vis/graph.svg">
 <img src="https://raw.githubusercontent.com/NOGRAPHY/NOGRAPHY/bccfd7bc69f63559855cc14ed69ef68d1f5ab8a2/cnn/model_per_glyph/net2vis/legend.svg">
 <br>
-Figure 1. Visualisation of the implemented <em>model per glyph</em> approach. Graph was generated using <a href="https://arxiv.org/abs/1902.04394">Net2Vis</a>.
+Figure 2. Visualisation of the implemented <em>model per glyph</em> approach. Graph was generated using <a href="https://arxiv.org/abs/1902.04394">Net2Vis</a>.
 </p>
 
 ### Training regimen
@@ -60,13 +60,13 @@ As framework for the training and evaluation is keras used because of ist simpli
 
 For the network training the training data from [this directory](https://github.com/NOGRAPHY/NOGRAPHY/tree/v0.1/cnn/model_per_glyph/images) was used, as discribed in detail in the Dataset paragraph above.
 
-These images were preprocessed (randomly augmented) during the training process using the [ImageDataGenerator](https://www.tensorflow.org/api_docs/python/tf/keras/preprocessing/image/ImageDataGenerator) and [imgaug](https://github.com/aleju/imgaug) mentioned before (shown in figure X).
+These images were preprocessed (randomly augmented) during the training process using the [ImageDataGenerator](https://www.tensorflow.org/api_docs/python/tf/keras/preprocessing/image/ImageDataGenerator) and [imgaug](https://github.com/aleju/imgaug) mentioned before (shown in figure 1).
 The 
 In the next figure the confusion matrix for the letter 'A' is exemplary shown. The ratio from correctly predicted to real glyphs lies hear by 500/500 or 100%.
 <p align="center">
 <img src="https://github.com/NOGRAPHY/NOGRAPHY/blob/master/doc/wiki/CNN/existing_fonts/model_per_glyph/single_model_glyph_cm.png?raw=true"  width="600">
 <br>
-Figure X. Confusion matrix of the letter 'A' evaluated on randomly augmented glyphs.
+Figure 3. Confusion matrix of the letter 'A' evaluated on randomly augmented glyphs.
 </p>
 
 The trained model was evaluated using further randomly generated glyphs of size 500 using the ImageDataGenerator.  The hole evaluation can be found in the section 'Model evaluation' in the [notebook](https://github.com/NOGRAPHY/NOGRAPHY/blob/v0.1/cnn/model_per_glyph/font_recognition_cnn.ipynb).
@@ -91,7 +91,7 @@ The used augmentations can be found [here](https://github.com/NOGRAPHY/NOGRAPHY/
 <p align="center">
 <img src="https://raw.githubusercontent.com/NOGRAPHY/NOGRAPHY/master/doc/wiki/CNN/existing_fonts/single_model/augmented_training_data.png" width="250">
 <br>
-Figure 2. Excerpt of the augmented training data.
+Figure 4. Excerpt of the augmented training data.
 </p>
 
 The augmentation takes places at stochastically random times, by applying Gaussian Blur and adding Gaussian Noise. By randomly resizing and resizing it back to the initial size, the images get even more disfigured.
@@ -103,7 +103,7 @@ However rather than having 12 output-neurons, this model only has 9. This is bec
 <p align="center">
 <img src="https://raw.githubusercontent.com/NOGRAPHY/NOGRAPHY/master/doc/wiki/CNN/existing_fonts/single_model/single_model_graph.png" width="600">
 <br>
-Figure 3. Visualisation of the implemented <em>single model</em> approach. Graph was generated using <a href="https://arxiv.org/abs/1902.04394">Net2Vis</a>.
+Figure 5. Visualisation of the implemented <em>single model</em> approach. Graph was generated using <a href="https://arxiv.org/abs/1902.04394">Net2Vis</a>.
 </p>
 
 ### Training regimen
@@ -117,7 +117,7 @@ By using [ImageDataGenerator](https://www.tensorflow.org/api_docs/python/tf/kera
 <p align="center">
 <img src="https://raw.githubusercontent.com/NOGRAPHY/NOGRAPHY/master/doc/wiki/CNN/existing_fonts/single_model/confusion_matrix.png">
 <br>
-Figure 4. Resulting confusion matrix of the trained model evaluated on randomly generated glyphs.
+Figure 6. Resulting confusion matrix of the trained model evaluated on randomly generated glyphs.
 </p>
 
 The trained model was evaluated using further randomly generated glyphs of size 500 using the ImageDataGenerator. The ratio of correctly predicted glyphs of the evaluation amounts to 498/500 or 99.6%.
