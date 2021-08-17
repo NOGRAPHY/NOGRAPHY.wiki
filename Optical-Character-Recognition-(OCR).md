@@ -17,6 +17,6 @@ Figure 2. 'TODO': add caption.
 </p>
 
 Here every character gets recognized correctly and the positions of the boxes is are also correct.  
-In the next step we iterated over the coordiantes of those boxes and extracted every character as single png.
+In the next step we iterated over the coordiantes of those boxes and extracted every character as single png. At last we resize and scale every image so that they can be processed more easily.
 
 'TODO' Mats dann Ekrem Text prüfen
