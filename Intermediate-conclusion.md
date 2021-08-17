@@ -8,3 +8,5 @@ A summary of things NOGRAPHY is capable do now:
 - Reverse the encoding => expose the secret
 
 Since this is what we had identified as core of the problem, we were now able to progress further into several directions, which the next chapter exhibits in detail.
+For the further development we decided to narrow down the accepted characters inside the _dummy text_ to ASCII-characters only. 
+This stems from the [OCR](https://github.com/NOGRAPHY/NOGRAPHY/wiki/Optical-Character-Recognition-(OCR)) having problems identifying the glyphs correctly, when having non ASCII-characters (as in `ä`, `ø`, `ß` etc.).
