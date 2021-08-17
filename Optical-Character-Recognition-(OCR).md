@@ -13,7 +13,7 @@ Tesserocr is also a wrapper for tesseract but its functions are more convenient 
 <p align="center">
 <img src="https://raw.githubusercontent.com/NOGRAPHY/NOGRAPHY/master/doc/wiki/ocr/tesserocr_result.png">
 <br>
-Figure 2. 'TODO': Second OCR attempt
+Figure 2. Second OCR attempt
 </p>
 
 Here every character gets recognized correctly and the positions of the boxes is are also correct.  
