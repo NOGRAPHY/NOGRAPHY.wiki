@@ -4,7 +4,7 @@ At the beginning we were using [pytesseract](https://pypi.org/project/pytesserac
 <p align="center">
 <img src="https://raw.githubusercontent.com/NOGRAPHY/NOGRAPHY/master/doc/wiki/ocr/pytesseract_error.png">
 <br>
-Figure 1. 'TODO': add caption.
+Figure 1. First OCR attempt
 </p>
 
 We were not able to determine the correct positions for all letters so the creation of single pngs would create unusable pictures. After some time we decided that we should look after an alternative to pytesseract. We found [tesserocr](https://github.com/sirfz/tesserocr).  
@@ -13,7 +13,7 @@ Tesserocr is also a wrapper for tesseract but its functions are more convenient 
 <p align="center">
 <img src="https://raw.githubusercontent.com/NOGRAPHY/NOGRAPHY/master/doc/wiki/ocr/tesserocr_result.png">
 <br>
-Figure 2. 'TODO': add caption.
+Figure 2. 'TODO': Second OCR attempt
 </p>
 
 Here every character gets recognized correctly and the positions of the boxes is are also correct.  
