@@ -16,7 +16,7 @@ Tesserocr is also a wrapper for tesseract but its functions are more convenient 
 Figure 2. Second OCR attempt
 </p>
 
-Here every character gets recognized correctly and the positions of the boxes is are also correct.  
+Here every character gets recognized correctly and the positions of the boxes is are also correct. If this step didnt't throw an error, we iterate over the boxes and only process symbols, which our whitelist contains. By default the whitelist only contains A-Z and a-z. So all other symbols are ignored.  
 In the next step we iterated over the coordiantes of those boxes and extracted every character as single png. At last we resize and scale every image so that they can be processed more easily.
 
 'TODO' Mats dann Ekrem Text prüfen
