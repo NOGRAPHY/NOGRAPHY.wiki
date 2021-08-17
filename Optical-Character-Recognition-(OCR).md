@@ -22,6 +22,6 @@ Here every character gets recognized correctly and the positions of the boxes is
 <br>
 Figure 3. Boxes with whitelsit
 </p>
-In the next step we iterated over the coordiantes of those boxes and extracted every character as single png. At last we resize and scale every image so that they can be processed more easily.
+In the next step we iterated over the coordiantes of those boxes and extracted every character as single png. At last we resize and scale every image so that they can be processed more easily. Those images are then used as input for our CNN in the next step.
 
 'TODO' Mats dann Ekrem Text prüfen
