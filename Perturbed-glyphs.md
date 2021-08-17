@@ -7,8 +7,8 @@ contain any form of further information. A less conspicuous solution would inclu
 The [paper](https://arxiv.org/abs/1707.09418) this project is inspired by, is using the concept of _font manifold_ by [Campbell and Kautz](https://ndfcampbell.org/research/fonts/).
 Here every location in the manifold represents a unique font, which appears to be visually similar to near neighbors in the manifold.
 
-While this approach yields diverse and useful results, it also is very resource heavy. To reduce this, a naive approach was developed
-to tackle the problem of generating perturbed fonts. 
+While this approach yields diverse and useful results, it also is very resource heavy, because it requires to train a variational autoencoder (VAE) or a generative adversarial network (GAN) on a relative large dataset of different fonts types. To reduce this, our naive approach was developed
+to tackle the problem of generating perturbed fonts in an easier way. 
 
 ## Structure of glyphs
 
