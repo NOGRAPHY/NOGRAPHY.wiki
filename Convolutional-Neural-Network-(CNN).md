@@ -23,7 +23,7 @@ Later we propose a method to embed messages via structural perturbations (SP) to
 The dataset used for the training process is located in [this directory](https://github.com/NOGRAPHY/NOGRAPHY/tree/v0.1/cnn/model_per_glyph/images). It is structured into directories for lower- and upper-case
 images of glyphes from (a-z & öäü, A-Z & ÖÄÜ). These images where created using this [ocr module](https://github.com/NOGRAPHY/NOGRAPHY/blob/traindata_with_ocr/font_trainingsdata_generator/extract_with_ocr.py) in resolution of 300 dpi and 900 dpi.
 
-### Preprocessing of Dataset
+### Preprocessing of the dataset
 Because of the small dataset size image augmentation is suggested for the training process. By using the [ImageDataGenerator](https://www.tensorflow.org/api_docs/python/tf/keras/preprocessing/image/ImageDataGenerator) and
 [imgaug](https://github.com/aleju/imgaug) the glyph images are randomly augmented with the following augmentations during the training process:
 
@@ -69,7 +69,7 @@ In the next figure the confusion matrix for the letter 'A' is exemplary shown. T
 Figure 3. Confusion matrix of the letter 'A' evaluated on randomly augmented glyphs.
 </p>
 
-The trained model was evaluated using further randomly generated glyphs of size 500 using the ImageDataGenerator.  The hole evaluation can be found in the section 'Model evaluation' in the [notebook](https://github.com/NOGRAPHY/NOGRAPHY/blob/v0.1/cnn/model_per_glyph/font_recognition_cnn.ipynb).
+The trained model was evaluated using further randomly generated glyphs of size 500 using the ImageDataGenerator.  The whole evaluation can be found in the section 'Model evaluation' in the [notebook](https://github.com/NOGRAPHY/NOGRAPHY/blob/v0.1/cnn/model_per_glyph/font_recognition_cnn.ipynb).
 
 **To comprehend the training process follow these steps:**
 
@@ -84,7 +84,7 @@ We currently train our network in Google Colab with the iPython notebook [font_r
 ### Dataset
 The same dataset from the _model per glyph_ was used for this approach. An excerpt of this dataset can be found [here](https://github.com/NOGRAPHY/NOGRAPHY/tree/v0.1/cnn/single_model/training_regimen/ocr_fonts).
 
-### Preprocessing of Dataset
+### Preprocessing of the dataset
 Similarly to the first approach, the dataset needs to be augmented to counter the small size of the dataset.
 The used augmentations can be found [here](https://github.com/NOGRAPHY/NOGRAPHY/blob/v0.1/cnn/single_model/training_regimen/train_cnn_single_model.ipynb) under the chapter 'Augmentation'.
 
@@ -108,11 +108,15 @@ Figure 5. Visualisation of the implemented <em>single model</em> approach. Graph
 
 ### Training regimen
 This [iPython notebook](https://github.com/NOGRAPHY/NOGRAPHY/blob/v0.1/cnn/single_model/training_regimen/train_cnn_single_model.ipynb) was used on [Google Colaboratory](https://colab.research.google.com/notebook) to train the model.
+By using the support of a GPU, the training of the model was enhanced by its speed.
 
 The basic structure of the used trainingdata is in [this directory](https://github.com/NOGRAPHY/NOGRAPHY/tree/v0.1/cnn/single_model/training_regimen/ocr_fonts). Used data was generated using [this script](https://github.com/NOGRAPHY/NOGRAPHY/blob/traindata_with_ocr/font_trainingsdata_generator/extract_with_ocr.py).
 Images of glyphs (a-z & öäü, A-Z & ÖÄÜ) of each font used in the [codebook](https://github.com/NOGRAPHY/NOGRAPHY/blob/v0.1/embedder/embedder.py#L5) were extracted using OCR in resolution of 300dpi and 900dpi.
 
 By using [ImageDataGenerator](https://www.tensorflow.org/api_docs/python/tf/keras/preprocessing/image/ImageDataGenerator) and [imgaug](https://github.com/aleju/imgaug) the glyph images are randomly augmented while training the model.
+
+The model was trained 100 epochs using [Adam](https://keras.io/api/optimizers/adam/) as the optimizer and [CategoricalCrossentropy](https://keras.io/api/losses/probabilistic_losses/#categoricalcrossentropy-class) as the loss function.
+Training the model took about 7 minutes.
 
 <p align="center">
 <img src="https://raw.githubusercontent.com/NOGRAPHY/NOGRAPHY/master/doc/wiki/CNN/existing_fonts/single_model/confusion_matrix.png">
@@ -123,7 +127,7 @@ Figure 6. Resulting confusion matrix of the trained model evaluated on randomly 
 The trained model was evaluated using further randomly generated glyphs of size 500 using the ImageDataGenerator. The ratio of correctly predicted glyphs of the evaluation amounts to 498/500 or 99.6%.
 This can be found in the section 'Model evaluation' in [notebook](https://github.com/NOGRAPHY/NOGRAPHY/blob/v0.1/cnn/single_model/training_regimen/train_cnn_single_model.ipynb).
 
-Figure 4 is showing the confusion matrix of this evaluation process, by showing the true and predicted labels of the single glyphs. A diagonal 'line' similar to an identity matrix would depict a perfect outcome.
+Figure 6 is showing the confusion matrix of this evaluation process, by showing the true and predicted labels of the single glyphs. A diagonal 'line' similar to an identity matrix would depict a perfect outcome.
 
 ## Conclusion
 
