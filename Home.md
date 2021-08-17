@@ -1,5 +1,3 @@
-'TODO' Max
-
 Welcome to the NOGRAPHY wiki!
 
 In this wiki you can read about our decisions, the problems we encounterd and our solutions. If you just want to use NOGRAPHY, check out our [readme](https://github.com/NOGRAPHY/NOGRAPHY).
