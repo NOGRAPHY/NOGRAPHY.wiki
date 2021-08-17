@@ -29,6 +29,11 @@ Because of the small dataset size image augmentation is suggested for the traini
 
 * Gaussian blur whose standard deviation is uniformly distributed between 0 (no blur) and 3px.
 * Gaussian noise with zero mean and standard deviation 3.
+<p align="center">
+<img src="https://github.com/NOGRAPHY/NOGRAPHY/blob/master/doc/wiki/CNN/existing_fonts/model_per_glyph/single_model_glyph_aug.png"  width="400">
+<br>
+Figure X. Augmentation of images during training preprocess.
+</p>
 
 ### Model architecture
 The network is designed according to the [paper](https://arxiv.org/abs/1707.09418). Its structure is based of a first convolutional neural network containing 3 convolutional layers with following
@@ -45,25 +50,28 @@ max-pooling of 2x2 and a second fully connected neural network with 2 layers. Fo
 
 <p align="center">
 <img src="https://raw.githubusercontent.com/NOGRAPHY/NOGRAPHY/bccfd7bc69f63559855cc14ed69ef68d1f5ab8a2/cnn/model_per_glyph/net2vis/graph.svg">
-<pdf src="https://raw.githubusercontent.com/NOGRAPHY/NOGRAPHY/bccfd7bc69f63559855cc14ed69ef68d1f5ab8a2/cnn/model_per_glyph/net2vis/legend.svg">
+<img src="https://raw.githubusercontent.com/NOGRAPHY/NOGRAPHY/bccfd7bc69f63559855cc14ed69ef68d1f5ab8a2/cnn/model_per_glyph/net2vis/legend.svg">
 <br>
 Figure 1. Visualisation of the implemented <em>model per glyph</em> approach. Graph was generated using <a href="https://arxiv.org/abs/1902.04394">Net2Vis</a>.
 </p>
 
-<p align="center">
-<embed src="https://github.com/NOGRAPHY/NOGRAPHY/blob/v0.1/cnn/model_per_glyph/net2vis/graph.pdf" type="application/pdf">
-</p>
-
-<p align="center">
-<object data="https://github.com/NOGRAPHY/NOGRAPHY/blob/v0.1/cnn/model_per_glyph/net2vis/graph.pdf" width="700px" height="700px">
-    <embed src="https://github.com/NOGRAPHY/NOGRAPHY/blob/v0.1/cnn/model_per_glyph/net2vis/graph.pdf">
-        <p>This browser does not support PDFs. Please download the PDF to view it: <a href="https://github.com/NOGRAPHY/NOGRAPHY/blob/v0.1/cnn/model_per_glyph/net2vis/graph.pdf</a>.</p>
-    </embed>
-</object>
-</p>
-
 ### Training regimen
 As framework for the training and evaluation is keras used because of ist simplicity and variability.
+
+For the network training the training data from [this directory](https://github.com/NOGRAPHY/NOGRAPHY/tree/v0.1/cnn/model_per_glyph/images) was used, as discribed in detail in the Dataset paragraph above.
+
+These images were preprocessed (randomly augmented) during the training process using the [ImageDataGenerator](https://www.tensorflow.org/api_docs/python/tf/keras/preprocessing/image/ImageDataGenerator) and [imgaug](https://github.com/aleju/imgaug) mentioned before (shown in figure X).
+The 
+In the next figure the confusion matrix for the letter 'A' is exemplary shown. The ratio from correctly predicted to real glyphs lies hear by 500/500 or 100%.
+<p align="center">
+<img src="https://github.com/NOGRAPHY/NOGRAPHY/blob/master/doc/wiki/CNN/existing_fonts/model_per_glyph/single_model_glyph_cm.png?raw=true"  width="600">
+<br>
+Figure X. Confusion matrix of the letter 'A' evaluated on randomly augmented glyphs.
+</p>
+
+The trained model was evaluated using further randomly generated glyphs of size 500 using the ImageDataGenerator.  The hole evaluation can be found in the section 'Model evaluation' in the [notebook](https://github.com/NOGRAPHY/NOGRAPHY/blob/v0.1/cnn/model_per_glyph/font_recognition_cnn.ipynb).
+
+**To comprehend the training process follow these steps:**
 
 We currently train our network in Google Colab with the iPython notebook [font_recognition_cnn.ipynb](https://github.com/NOGRAPHY/NOGRAPHY/blob/v0.1/cnn/model_per_glyph/font_recognition_cnn.ipynb).
 1. If not you need to create a [Google Account](https://accounts.google.com/signup/v2/webcreateaccount?flowName=GlifWebSignIn&flowEntry=SignUp) first and register to [Google Colab](https://colab.research.google.com/notebook)
@@ -125,5 +133,3 @@ All models would need to be loaded, which would lead to rather big memory consum
 
 By having only one single CNN model, the _single model_ approach solves these problems. Furthermore, there is no need of having any knowledge of the ASCII-character of the input glyph.
 By training and evaluating the performance of this approach was proved. 
-
-'TODO' Andreas Text prüfen
