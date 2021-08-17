@@ -44,11 +44,22 @@ max-pooling of 2x2 and a second fully connected neural network with 2 layers. Fo
 * Fully Connected Layer 2 (9 neurons)
 
 <p align="center">
-<img src="https://raw.githubusercontent.com/NOGRAPHY/NOGRAPHY/v0.1/cnn/model_per_glyph/net2vis/graph.svg">
-
-<img src="https://raw.githubusercontent.com/NOGRAPHY/NOGRAPHY/v0.1/cnn/model_per_glyph/net2vis/legend.svg">
+<img src="https://raw.githubusercontent.com/NOGRAPHY/NOGRAPHY/bccfd7bc69f63559855cc14ed69ef68d1f5ab8a2/cnn/model_per_glyph/net2vis/graph.svg">
+<pdf src="https://raw.githubusercontent.com/NOGRAPHY/NOGRAPHY/bccfd7bc69f63559855cc14ed69ef68d1f5ab8a2/cnn/model_per_glyph/net2vis/legend.svg">
 <br>
-Figure 1. 'TODO': add caption. Graph was generated using <a href="https://arxiv.org/abs/1902.04394">Net2Vis</a>.
+Figure 1. Visualisation of the implemented <em>model per glyph</em> approach. Graph was generated using <a href="https://arxiv.org/abs/1902.04394">Net2Vis</a>.
+</p>
+
+<p align="center">
+<embed src="https://github.com/NOGRAPHY/NOGRAPHY/blob/v0.1/cnn/model_per_glyph/net2vis/graph.pdf" type="application/pdf">
+</p>
+
+<p align="center">
+<object data="https://github.com/NOGRAPHY/NOGRAPHY/blob/v0.1/cnn/model_per_glyph/net2vis/graph.pdf" width="700px" height="700px">
+    <embed src="https://github.com/NOGRAPHY/NOGRAPHY/blob/v0.1/cnn/model_per_glyph/net2vis/graph.pdf">
+        <p>This browser does not support PDFs. Please download the PDF to view it: <a href="https://github.com/NOGRAPHY/NOGRAPHY/blob/v0.1/cnn/model_per_glyph/net2vis/graph.pdf</a>.</p>
+    </embed>
+</object>
 </p>
 
 ### Training regimen
