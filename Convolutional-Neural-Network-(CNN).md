@@ -3,7 +3,7 @@ The neurons in the first layer are not connected to every single pixel of the in
 Each neuron of the following convolutional layer is connected only to neurons of the receptive field of the previous layer. In this way the architecture 
 is able to concentrate on small low-level features in the layer, collect them into larger high-level features and pass them on into the next layer, and so on.
 
-The CNN in this application needs to be able to distinguish the font of images of different glyphs.
+The CNN in this application needs to be able to distinguish the font in images of different glyphs.
 A decision was made to develop two different CNNs and later on decide which will be used for the further steps.
 
 The first concept is a _model per glyph_, where each specific ASCII-character gets its own CNN.
