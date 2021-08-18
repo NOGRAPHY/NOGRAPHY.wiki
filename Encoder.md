@@ -10,7 +10,7 @@ To understand how the <code>Encoder</code> works, we'll need to look into the <a
 It maps an index to an already existing font, with it's name and an optionally chosen color representation. The <code>Embedder</code> will then take the binary representation and use the <em>codebook</em>-mapping to embed a binary integer into the <em>dummy text</em>.
 
 The binary representation of the string <code>"Hello World"</code> shown above needs to be split into chunks, so that every chunk of a binary number can get embedded into a single glyph of the <em>dummy text</em>.
-The size of every chunk is related to the number of entries in the <em>codebook</em>. The <code>Embedder</code>, using a <em>codebook</em> with ![n](https://render.githubusercontent.com/render/math?math=%5Ccolor%7Bred%7Dn) entries,
+The size of every chunk is derived from the number of entries in the <em>codebook</em>. The <code>Embedder</code>, using a <em>codebook</em> with ![n](https://render.githubusercontent.com/render/math?math=%5Ccolor%7Bred%7Dn) entries,
 is capable of embedding binary representation of integers with ![floor(log2(n))](https://render.githubusercontent.com/render/math?math=%5Ccolor%7Bred%7D%20%5Clfloor%20%5Clog%20_%7B2%7D(n)%20%5Crfloor) digits into a single glyph. Our implemented <a href="https://github.com/NOGRAPHY/NOGRAPHY/blob/v0.1/embedder/embedder.py#L5"><em>codebook</em></a> has 8 entries, which leads to a binary chunk size of 3.
 
 In conclusion, the <code>Encoder</code> converts a given string, to it's UTF-8 binary representation, and splits them into chunks, with the size determined by the number of entries in the given <em>codebook</em>. This result of this process is shown in the figure below.
