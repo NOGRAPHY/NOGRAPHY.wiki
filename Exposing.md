@@ -8,7 +8,7 @@ Figure 1. The conceptual procedure of exposing a <em>secret text</em> out of an 
 The procedure of exposing embedded texts needs two input parameters and outputs one.
 The inputs are called <em>embedded text</em> and <em>codebook</em>, while the output is the <em>secret text</em>.
 The <em>embedded text</em> is the output of the <a href="https://github.com/NOGRAPHY/NOGRAPHY/wiki/Embedding"><code>Embedder</code></a>,
-a document with a <em>dummy text</em> and a embedded <em>secret text</em>. The <em>codebook</em> is a mapping of integers to fonts - further information can be <a href="https://github.com/NOGRAPHY/NOGRAPHY/wiki/Embedder">here</a>.
+a document with a <em>dummy text</em> and an embedded <em>secret text</em>. The <em>codebook</em> is a mapping of integers to fonts - further information can be <a href="https://github.com/NOGRAPHY/NOGRAPHY/wiki/Embedder">here</a>.
 The output is the determined <em>secret text</em> in form of a string.
 
 The figure above shows the main functionality of exposing <em>secret texts</em> implement in nography.
