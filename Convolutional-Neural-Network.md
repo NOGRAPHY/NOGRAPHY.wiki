@@ -56,10 +56,10 @@ Figure 3. Resulting confusion matrix of the trained model evaluated on randomly 
 </p>
 
 Figure 3 shows the confusion matrix, which was generated using 500 randomly generated perturbed glyphs.
-The ratio of correctly calculated glyphs amounts 494/500 or 98.8%.
+The ratio of correctly predicted glyphs amounts 494/500 or 98.8%.
 
-The resulting model gets saved in a [`.h5`-format](https://en.wikipedia.org/wiki/Hierarchical_Data_Format) on the Google Drive,
-which is then available for download.
+The resulting model is saved as a [`.h5`-file](https://en.wikipedia.org/wiki/Hierarchical_Data_Format) on the Google Drive,
+which can be downloaded.
 
 ### Wrapper & predicting
 For predicting the glyph images, a wrapper was written in Python, which can be found [here](https://github.com/NOGRAPHY/NOGRAPHY/blob/master/expose/app/cnn/glyph_recognizer.py).
