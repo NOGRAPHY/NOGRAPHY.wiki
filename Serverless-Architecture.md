@@ -1,6 +1,6 @@
 ## What is serverless?
 
-Serverless means, that there is no server running 24/7 to serve the endpoints we need. Instead, a server is started when it is needed, and stopped, when it is not needed anymore. This paradigm shift has huge impact on how to develop an application, but also big advantages, so we decided to do build a serverless architecture.
+Serverless means, that there is no server running 24/7 to serve the endpoints we need. Instead, a server is started when it is needed, and stopped, when it is not needed anymore. This paradigm shift has huge impact on how to develop an application, but also big advantages, so we decided to build a serverless architecture.
 
 ## Why serverless?
 
