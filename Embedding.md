@@ -28,7 +28,7 @@ Figure 2. Resulting image of the embedding procedure.
 <p>
 The image above is a result of the embedding procedure. The used <em>dummy text</em> is an excerpt from the fantasy novel "The Hobbit, or There and Back Again"
 by J. R. R. Tolkien and as <em>secret text</em> the string <code>Hello World</code> was used. The embedding of this image used existing fonts to embed the <em>secret text</em>.
-Looking at the image in a closer manner this gets obvious. To illustrate where the <em>secret text</em> is embedded, nography is capable to paint different glyphs in different colors.
+Looking at the image in a closer manner this gets obvious. To illustrate where the <em>secret text</em> is embedded, NOGRAPHY is capable of rendering different fonts in different colors.
 </p>
 
 <p align="center">
