@@ -8,7 +8,7 @@ A decision was made to develop two different CNNs and later on decide which will
 
 The first concept is a _model per glyph_, where each specific ASCII-character gets its own CNN.
 Meaning a single model can only distinguish the font of the same ASCII-character.
-In this concept the application must know the ASCII-character of the displayed letter, before it can pass it to the CNN.
+In this concept the application must know the ASCII-character of the displayed letter, before it can pass it to the corresponding CNN.
 
 The second concept is one _single model_, where one single CNN.
 Meaning there doesn't need to be any knowledge, which letter the image displays. The model, will take any glyph image and will try to determine its font.
