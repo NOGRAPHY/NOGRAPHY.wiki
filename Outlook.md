@@ -6,9 +6,6 @@ Our interpretation resulted in an implementation of a web-application to hide an
 * With adoptions to the glyph perturbation, like greater changes to the anchor points printing on paper and retrieving the secret information back could be accomplished. This could be done using specified weights for each perturbed font. Another way could be leveraging font interpolation.
 * At the moment we output our encoded message as text in an image. With some changes it would be possible to instead generate a PDF file. That would solve the compression problem which occurs on pixel-based images and corrupts our detection process. 
 
-# ACKNOWLEDGMENTS
-We are very grateful to thank [Prof. Dr. Barbara Staehle](https://www.htwg-konstanz.de/hochschule/fakultaeten/informatik/orga/professoren/staehleb/) for hosting this exciting team project and her constructive feedback during all work phases.
-A special thank you also to creator of the [FontCode paper](https://www.cs.columbia.edu/cg/fontcode/) Chang Xiao, Cheng Zhan and Changxi Zheng  from the Columbia University for there extraordinary work in the field of text steganography and development of these new method to hide information in an unobtrusive yet machine-recognizable way.
 
 'TODO' Jeder dem etwas einfällt
 Brainstroming: Verbesserungen Embedder/Exposer (Spreading), Anwendungsmöglichkeit (Unterkapitel), Checksum um korrektheit der secret message zu erkennen
