@@ -7,8 +7,8 @@ Our interpretation resulted in an implementaiton of a web-application to hide an
 * At the moment we output our encoded message as text in an image. With some changes it would be possible to instead generate a PDF file. That would solve the compression problem which occurs on pixel-based images and corrupts our detection process. 
 
 # ACKNOWLEDGMENTS
-We are very grateful to thank Prof. Dr. Barbara Stähle for hosting this exciting team project and her constructive feedback during all work phases.
-A special thank you also to creator of the FontCode paper CHANG XIAO, CHENG ZHANG, and CHANGXI ZHENG from the Columbia University for there extraordinary work in the field of text steganography and development of these new method to hide information in an unobtrusive yet machine-recognizable way.
+We are very grateful to thank [Prof. Dr. Barbara Staehle](https://www.htwg-konstanz.de/hochschule/fakultaeten/informatik/orga/professoren/staehleb/) for hosting this exciting team project and her constructive feedback during all work phases.
+A special thank you also to creator of the [FontCode paper](https://www.cs.columbia.edu/cg/fontcode/) CHANG XIAO, CHENG ZHANG, and CHANGXI ZHENG from the Columbia University for there extraordinary work in the field of text steganography and development of these new method to hide information in an unobtrusive yet machine-recognizable way.
 
 # todo
 Use font weights for perturbing fonts.
