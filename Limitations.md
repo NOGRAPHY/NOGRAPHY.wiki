@@ -51,5 +51,3 @@ Here we describe in short the detected limitations of our implementation from th
 * The encoded image can not be printed out and then retrieved back via scanner/camera, because of the perturbation on the glyphs is not strong enough as discussed in the previous chapters.
 
 'TODO' Adressing Limitations + Unterkapitel zu Fontcode / Doku failing cases (Robert, Andreas)
-
-'TODO' turn this into a table
