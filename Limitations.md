@@ -50,4 +50,4 @@ Here we describe in short the detected limitations of our implementation from th
 * The error correction also fails if one or more glyphs of the <em>dummy text</em> are not recognized as character at all. This leads to a block-shift in the codeword length which is currently impossible to recover from.
 * The encoded image can not be printed out and then retrieved back via scanner/camera, because of the perturbation on the glyphs is not strong enough as discussed in the previous chapters.
 
-'TODO' Adressing Limitations + Unterkapitel zu Fontcode / Doku failing cases (Robert, Andreas)
+'TODO' Adressing Limitations + Unterkapitel zu Fontcode / Doku failing cases (Andreas)
