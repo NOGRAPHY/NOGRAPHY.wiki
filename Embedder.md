@@ -14,4 +14,4 @@ not empty, the algorithm pops the first chunk of the binary representation chunk
 If the current character is not a supported character (e.g. <code>.</code> <code>6</code> <code>ö</code>), this character gets appended to the LaTeX document with the defined default font <em>Latin Modern</em>.
 Furthermore, if the list of binary representation chunks is empty, because the list content is already fully embedded, the rest of the <em>dummy text</em> also gets appended to the LaTeX document with the default font.
 
-The resulting LaTeX document can then be compiled to a PDF document or saved as an image. 
+The resulting LaTeX document can then be compiled to a PDF document or saved as a PNG image. 
