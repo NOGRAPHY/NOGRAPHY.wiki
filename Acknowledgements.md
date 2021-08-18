@@ -1,2 +1,3 @@
 We are very grateful to thank [Prof. Dr. Barbara Staehle](https://www.htwg-konstanz.de/hochschule/fakultaeten/informatik/orga/professoren/staehleb/) for hosting this exciting team project and her constructive feedback during all work phases.
-A special thank you also to creator of the [FontCode paper](https://www.cs.columbia.edu/cg/fontcode/) Chang Xiao, Cheng Zhan and Changxi Zheng  from the Columbia University for there extraordinary work in the field of text steganography and development of these new method to hide information in an unobtrusive yet machine-recognizable way.
+
+Moreover, thanks to the creators of [FontCode](https://www.cs.columbia.edu/cg/fontcode/) Chang Xiao, Cheng Zhan and Changxi Zheng from the Columbia University for their work in the field of text steganography and development of a new method to hide information in an unobtrusive yet machine-recognizable way.
