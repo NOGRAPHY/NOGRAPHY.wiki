@@ -46,10 +46,10 @@ Other than that, it is rather hard to spot the perturbed points of the glyph.
 Figure 3. Animated illustration of the perturbed glyphs.
 </p>
 
-To illustrate the nuanced changes of the glyph Figure 3 shows an animation, where it loops through all four perturbed glyphs.
+To illustrate the nuanced changes of the glyph, figure 3 shows an animation, where it loops through all four perturbed glyphs.
 Here the perturbations are more highlighted by the animation and the differences can be spotted more easily.
 
-The tool yields for every perturbed font a TrueType Font file. 
+The tool yields for every perturbed font a TrueType-Font file. 
 
 ## Generation of training data
 
