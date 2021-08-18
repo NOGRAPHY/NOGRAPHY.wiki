@@ -1,5 +1,4 @@
-Optical character recognition is the conversion of images containing characters into text as string representation.
-We also determine the characters and create a separate image for each character.
+Optical character recognition is the conversion of images containing characters into text as string representation. NOGRAPHY determines the characters in the image and then creates a separate image for each character.
 Those images are then processed by our CNN. To achieve this we use [tesseract](https://github.com/tesseract-ocr/tesseract).
 Tesseract is an OCR-engine and is currently developed by Google. In our development we used [tesseract v4.1.1](https://github.com/tesseract-ocr/tesseract/releases/tag/4.1.1).
 It provides a variety of functions and methods to detect text in images.
