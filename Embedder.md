@@ -6,6 +6,8 @@ By using the Python library <a href="https://github.com/JelteF/PyLaTeX">PyLaTeX<
 In our implementation the <a href="https://github.com/NOGRAPHY/NOGRAPHY/blob/v0.1/embedder/embedder.py#L5"><em>codebook</em></a> maps already existing fonts to its specific integer representation.
 The selection of the predefined fonts is related to the availability as a package in LaTeX and also determined by the similarity to the other chosen fonts. The default font, which does not contain any embedded message and acts as a stop sign for the decoding process, is set to <a href="https://ctan.org/pkg/lm">Latin Modern</a>.
 
+The fonts used for embedding information are the following.
+
 * [Charter](https://tug.org/FontCatalogue/charterbt/)
 * [Clara](https://tug.org/FontCatalogue/clara/)
 * [Fourier](https://tug.org/FontCatalogue/utopia-fouriermath/)
@@ -14,8 +16,6 @@ The selection of the predefined fonts is related to the availability as a packag
 * [Gyre Schola](https://tug.org/FontCatalogue/texgyreschola/)
 * [Gyre Termes](https://tug.org/FontCatalogue/texgyretermes/)
 * [Tinos](https://tug.org/FontCatalogue/tinos/)
-
-`TODO` Ekrem - Images of the used fonts
 
 The embedding process itself is done by iterating over every given character of the <em>dummy text</em>. If the current character is a lower- or uppercase character (a-z & A-Z) and the list of binary representation chunks from the <em>secret text</em> is
 not empty, the algorithm pops the first chunk of the binary representation chunks and looks up the corresponding font from the <em>codebook</em>. Then the algorithm appends the current ASCII character to the output LaTeX document and sets its font to the determined font.
