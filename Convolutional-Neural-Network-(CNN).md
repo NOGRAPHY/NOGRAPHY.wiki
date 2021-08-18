@@ -33,7 +33,7 @@ Figure 1. Augmentation of images during training preprocess.
 </p>
 
 ### Model architecture
-The network is designed according to the [FontCode paper](https://arxiv.org/abs/1707.09418). Its structure is based of a first convolutional neural network containing 3 convolutional layers with following
+The network is designed according to the [FontCode paper](https://arxiv.org/abs/1707.09418). Its structure is based on a first convolutional neural network containing 3 convolutional layers with following
 max-pooling of 2x2 and a second fully connected neural network with 2 layers. For optimization purposes each layer contains a following normalization and a dropout layer. In the first layer the kernel size is set to 7 instead of 8. 
 
 **Convolution Neural Network**
