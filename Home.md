@@ -1,6 +1,6 @@
 Welcome to the NOGRAPHY wiki!
 
-In this wiki you can read about our decisions, the problems we encounterd and our solutions. If you just want to use NOGRAPHY, check out our [readme](https://github.com/NOGRAPHY/NOGRAPHY).
+In this wiki you can read about our decisions, the problems we encountered and our solutions. If you just want to use NOGRAPHY, check out our [readme](https://github.com/NOGRAPHY/NOGRAPHY).
 
 NOGRAPHY is an information embedding technique. It makes it possible to hide user-specific secrets in a presented dummy text. This is done by selectively disturbing text characters. Thus, a PNG image is generated that contains a secret in the form of modified text characters that are not visible to the human eye. Only a trained CNN is able to recognize the disturbed text characters and decode them using a codebook. In addition, an error correction was implemented, which makes the overall system work more reliably. 
 
