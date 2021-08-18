@@ -14,7 +14,7 @@ The output is the determined <em>secret text</em> in form of a string.
 Figure 1 shows the main functionality of exposing <em>secret texts</em> implemented in NOGRAPHY.
 It consists of the three modules <a href="https://github.com/NOGRAPHY/NOGRAPHY/wiki/Optical-Character-Recognition-(OCR)"><code>OCR</code></a> (Optical Character Recognition), <a href="https://github.com/NOGRAPHY/NOGRAPHY/wiki/Convolutional-Neural-Network-(CNN)"><code>CNN</code></a> (Convolutional Neural Network) and <a href="https://github.com/NOGRAPHY/NOGRAPHY/wiki/Decoder"><code>Decoder</code></a>.
 
-The <code>OCR</code> module takes the <em>embedded text</em> in form of an image or PDF and recognizes and extracts every glyph in the file.
+The <code>OCR</code> module takes the <em>embedded text</em> as PNG or PDF and recognizes and extracts every glyph in the file.
 </p>
 
 <table>
