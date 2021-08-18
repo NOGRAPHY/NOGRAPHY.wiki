@@ -29,7 +29,7 @@ The tool which is described can be found [here](https://github.com/NOGRAPHY/NOGR
 The idea behind our approach of perturbing glyphs is to randomly select a fixed number of points of a glyph and moving it randomly in its x- and y-coordinate.
 This is done to every glyph a-z & A-Z. The number of perturbed fonts and the number of points to be moved, can be declared by the user.
 The random number in which the points of the glyphs get moved in its coordinates, is sampled by ![a Poisson distribution](https://render.githubusercontent.com/render/math?math=%5Ccolor%7Bred%7D%20%5Cmathrm%7BPois%7D(%5Clambda%3D5)).
-This was distribution was selected by empirically testing.
+This distribution was selected by testing empirically.
 
 <p align="center">
 <img src="https://raw.githubusercontent.com/NOGRAPHY/NOGRAPHY/master/doc/wiki/Perturbed%20glyphs/pertubed_glyph_n_comparison.png"/>
