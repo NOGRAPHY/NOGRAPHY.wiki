@@ -4,8 +4,8 @@ To address the problem of transmission errors (coding theory for noise channels 
 
 Common error correction schemes are based on the approach of deviding the message into blocks of specific length (block coding). In our case a sequence of letters are divided into block's with a length of 5 (k) letters each. This number is chosen to enable brute-force search of the minimal hamming distance between two codewords suffcient fast later in the decoding process. Unfortunately the determined blocks are ill-suited for traditional block coding schemes like the hamming codes. This is because every letter has a different capacity for embedding integers and we need to find a prime power that is lower than the block size order to embed the integers (which can be noticeably smaller than the block size).
 
-To address these challenges the paper presents a method bases on the chinese reaminder theorem - the Chinese Remainder Codes (CRC). 
-The process is to divide a text into letter sequences (blocks) of 5 each and embed an integer (represenation of a secret letter) in this block.
+To address these challenges the paper presents a method based on the chinese remainder theorem - the Chinese Remainder Codes (CRC). 
+The process is to divide a text into letter sequences (blocks) of size 5 each and embed an integer (represenation of a secret letter) in this block.
 Therefor the secret message must be mapped into a series of integers first. Then the encoding function phi is an vector of integers (codeword).
 These function ensures that every integer in codeword can be embedded in the speficifed letter block.
 Likewise must be injective, so an codeword can be uniquely mapped to the corresponding integer representation through a decoding function. The decoding  is than done using the minimal hamming distance function between to codewords.
