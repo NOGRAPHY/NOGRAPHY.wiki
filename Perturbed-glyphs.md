@@ -37,8 +37,8 @@ This distribution was selected by testing empirically.
 Figure 2. Comparison of four differently perturbed glyphs of the same letter N.
 </p>
 
-Figure 2 shows a comparison of four differently perturbed glyphs of the same letter. Noticeable is the (marked in a blue circle) that the lower righter part of glyph on lower left side crosses the guiding line, while the others glyphs stay in bound.
-Other than that, its rather hard to spot the perturbed points of the glyph.
+Figure 2 shows a comparison of four differently perturbed glyphs of the same letter. Noticeable is the spot in the blue circle (lower left glyph) where the glyph crosses the guiding line, while the others glyphs stay in bound.
+Other than that, it is rather hard to spot the perturbed points of the glyph.
 
 <p align="center">
 <img src="https://raw.githubusercontent.com/NOGRAPHY/NOGRAPHY/master/doc/wiki/Perturbed%20glyphs/perturbing_glyph_n.gif"/>
