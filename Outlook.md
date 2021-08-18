@@ -14,4 +14,4 @@ A special thank you also to creator of the [FontCode paper](https://www.cs.colum
 Use font weights for perturbing fonts.
 
 'TODO' Jeder dem etwas einfällt
-Brainstroming: Print, Verbesserungen Embedder/Exposer (Spreading), Font-Interpolation, andere Formatausgabemöglichkeiten, Anwendungsmöglichkeit (Unterkapitel), Geheimtexte nicht komprimiert versenden
+Brainstroming: Print, Verbesserungen Embedder/Exposer (Spreading), Font-Interpolation, andere Formatausgabemöglichkeiten, Anwendungsmöglichkeit (Unterkapitel), Geheimtexte nicht komprimiert versenden, Checksum um korrektheit der secret message zu erkenne
