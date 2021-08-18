@@ -7,7 +7,7 @@ At the beginning we were using [pytesseract](https://pypi.org/project/pytesserac
 Pytesseract is a wrapper for tesseract and as the name states it is a package for Python.
 Our first steps looked promising as we were able to extract the correct letters of a text reliably.
 The creation of separate images for each letter requires to find the correct position of this character.
-This is also possible with pytesseract but somehow there were a few errors from time to time.  
+This is also possible with pytesseract but unfortunately some errors occurred. 
 
 <p align="center">
 <img src="https://raw.githubusercontent.com/NOGRAPHY/NOGRAPHY/master/doc/wiki/ocr/pytesseract_error.png">
