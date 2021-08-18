@@ -27,7 +27,7 @@
             <li><a href="https://github.com/NOGRAPHY/NOGRAPHY/wiki/Error-Correction">Error Correction</a></li>
         </ul>
     </li>
-    <li><a href="https://github.com/NOGRAPHY/NOGRAPHY/wiki/Addressing-limitations-in-FontCode-paper">Addressing limitations in FontCode paper</a></li>
+    <li><a href="https://github.com/NOGRAPHY/NOGRAPHY/wiki/Limitations">Addressing limitations in FontCode paper</a></li>
     <li><a href="https://github.com/NOGRAPHY/NOGRAPHY/wiki/Timeline-of-results">Timeline of results</a></li>
     <li><a href="https://github.com/NOGRAPHY/NOGRAPHY/wiki/Outlook">Outlook</a></li>
     <li><a href="https://github.com/NOGRAPHY/NOGRAPHY/wiki/Acknowledgements">Acknowledgements</a></li>
