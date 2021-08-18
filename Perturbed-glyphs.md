@@ -18,9 +18,9 @@ to tackle the problem of generating perturbed fonts in an easier way.
 Figure 1. The glyph N of the font <a href="https://github.com/liberationfonts/liberation-fonts/releases/tag/2.1.4">Liberation Serif</a> displayed using <a href="https://fontforge.org/">FontForge</a>.
 </p>
 
-We narrow the support of fonts of our project to [TrueType Font](https://developer.apple.com/fonts/TrueType-Reference-Manual/) only.
+We narrow the support of fonts of our project to [TrueType-Font](https://developer.apple.com/fonts/TrueType-Reference-Manual/) only.
 
-The glyphs of the TrueType fonts are made out of straight lines segments and quadratic Bézier curves. Figure 1 shows the glyph with its lines and points.
+The glyphs of the TrueType-Fonts are made out of straight lines segments and quadratic Bézier curves. Figure 1 shows the glyph with its lines and points.
 
 ## Perturbing glyphs
 
