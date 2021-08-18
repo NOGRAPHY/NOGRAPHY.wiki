@@ -16,7 +16,7 @@ Figure 1. First OCR attempt.
 </p>
 
 We were not able to determine the correct positions for all letters so the creation of single PNGs would create unusable pictures.
-After some time we decided that we should look after an alternative to pytesseract. We found [tesserocr](https://github.com/sirfz/tesserocr).  
+After some time we decided that we should look for an alternative to pytesseract. We found [tesserocr](https://github.com/sirfz/tesserocr).  
 Tesserocr is another a wrapper for tesseract but its functions are more convenient, and we did not run into the same problems.
 After some tinkering we were able to create the following picture.  
 
