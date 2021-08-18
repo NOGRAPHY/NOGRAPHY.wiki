@@ -1,4 +1,4 @@
-As in the first architecture, here we need to develop a CNN to recognize the fonts of the glyphs too.
+As in the first architecture, here we need to develop a CNN to recognize the fonts of the glyphs, too.
 However here the glyphs are not distinctly dissimilar fonts, in this architecture the glyphs are slightly
 perturbed, as discussed in the earlier [chapter](https://github.com/NOGRAPHY/NOGRAPHY/wiki/Perturbed-glyphs).
 
