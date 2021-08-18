@@ -10,4 +10,8 @@ If you want to use our NOGRAPHY implementation, click [here](https://www.nograph
 
 The wiki consists of six chapters. The introduction, which you are currently in. This is followed by two chapters that describe the exact procedure during the implementation of the project. They include the exact embedding and exposing of the secret. Topics are OCR, CNN, Serverless Architecture, LaTeX and Error Correction. After the implementation follows a chapter that shows the limitations of the FontCode paper. Afterwards the results are presented and an outlook for further improvements is given.
 
-![NOGRAPHY app](https://github.com/NOGRAPHY/NOGRAPHY/raw/master/doc/wiki/app.png)
+<p align="center">
+<img src="https://github.com/NOGRAPHY/NOGRAPHY/raw/master/doc/wiki/app.png">
+<br>
+Figure 1. The NOGRAPHY app.
+</p>
