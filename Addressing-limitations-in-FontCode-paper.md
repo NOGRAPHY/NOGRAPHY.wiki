@@ -6,7 +6,7 @@ The FontCode paper addresses at the end some limitations of their work, that occ
 * Large resolution and font size for extracting from rasterized text document (image):
   * During our evaluation progress we determined a minimal resolution of 300 dpi. Currently we use a font size of 72, a smaller one might be possible but optimizing towards small fonts wasn't tried. TODO: Maybe we should try it? (without retraining the net).
 * Rely on standard OCR library to detect and correctly recognize all characters:
-  * We adapted the standard OCR library tesserocr for our OCR module to detect the glyphs consistently. This is done to reuse the numerous optimization on the OCR function, during the evaluation phase and character whitelisting only our allowed and used ones. TODO: Diesen Satz versteht Robert nicht so ganz  
+  * We adapted the standard OCR library tesserocr for our OCR module to detect the glyphs consistently. This is done to reuse the numerous optimization on the OCR function, during the evaluation phase and character whitelisting only our allowed and used ones. TODO: Andreas nochmal Satz anschauen 
 * Cases like text that is completely occluded from the camera, contaminated by other inks, heavily crumpled on the paper, or attached to a highly curved surface  
   * This problem cannot be addressed due to how our implementation of the error correction scheme and the neural network detection of glyphs works. With a further improvement on the error correction and the detection of glyphs and other image content this could lead to a recovered <em>secret</em> also from a missing letters text as well.
 
