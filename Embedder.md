@@ -6,10 +6,10 @@ By using the Python library <a href="https://github.com/JelteF/PyLaTeX">PyLaTeX<
 In our implementation the <a href="https://github.com/NOGRAPHY/NOGRAPHY/blob/v0.1/embedder/embedder.py#L5"><em>codebook</em></a> maps already existing fonts to its specific integer representation.
 The selection of the predefined fonts is related to the availability as a package in LaTeX and also determined by the similarity to the other chosen fonts. The default font, which does not contain any embedded message and acts as a stop sign for the decoding process, is set to <a href="https://ctan.org/pkg/lm">Latin Modern</a>.
 
+`TODO` @eco3 - Images of the used fonts
+
 The embedding process itself is done by iterating over every given character of the <em>dummy text</em>. If the current character is a lower- or uppercase character (a-z & A-Z) and the list of binary representation chunks from the <em>secret text</em> is
 not empty, the algorithm pops the first chunk of the binary representation chunks and looks up the corresponding font from the <em>codebook</em>. Then the algorithm appends the current ASCII character to the output LaTeX document and sets its font to the determined font.
- 
-`TODO` Ekrem: Bitte hier wenn möglich Bild oder graphische Erkläerung einfügen für Verständlichkeit!
 
 If the current character is not a supported character (i.e. <code>.</code> <code>6</code> <code>ö</code>), this character gets appended to the LaTeX document with the defined default font <em>Latin Modern</em>.
 Furthermore, if the list of binary representation chunks is empty, because the list content is already fully embedded, the rest of the <em>dummy text</em> also gets appended to the LaTeX document with the default font.
