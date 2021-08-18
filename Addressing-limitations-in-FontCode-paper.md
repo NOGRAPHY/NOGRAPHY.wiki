@@ -1,7 +1,8 @@
 ## Limitations from the FontCode paper
-The FontCode paper addresses at the end some limitations of their work, that occurred to them during the evaluation process. We here set them into perspective to our achieved implementation. 
+The FontCode paper addresses at the end some limitations of their work, that occurred to them during the evaluation process. We here set them into perspective to our achieved implementation.
+
 * Just (preinstalled) standard fonts (like Times New Roman) used: 
-  * We can choose any (open-source) font we like and randomly perturb at least three anchor points of each glyph with a passion TODO: passion? distribution to generate a new codebook (as described in the chapter 'Perturbed glyphs'). 
+  * We can choose any TrueType-Font and randomly perturb each glyph to generate a new codebook (as described in the chapter [Perturbed glyphs](https://github.com/NOGRAPHY/NOGRAPHY/wiki/Perturbed-glyphs)). 
 * Large resolution and font size for extracting from rasterized text document (image):
   * During our evaluation progress we determined a minimal resolution of 300 dpi. Currently we use a font size of 72, a smaller one might be possible but optimizing towards small fonts wasn't tried. TODO: Maybe we should try it? (without retraining the net).
 * Rely on standard OCR library to detect and correctly recognize all characters:
@@ -16,3 +17,5 @@ Here we describe in short the detected limitations of our implementation from th
 * The encoded image couldn't be printed out and then retrieved back via scanner/camera, because of the perturbation on the glyphs isn't strong enough as discussed in the previous chapters.
 
 'TODO' Adressing Limitations + Unterkapitel zu Fontcode / Doku failing cases (Robert, Andreas)
+
+'TODO' turn this into a table
