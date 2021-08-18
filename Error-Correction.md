@@ -6,9 +6,9 @@ Common error correction schemes are based on the approach of deviding the messag
 
 To address these challenges the paper presents a method based on the chinese remainder theorem - the Chinese Remainder Codes (CRC). 
 The process is to divide a text into letter sequences (blocks) of size 5 each and embed an integer (represenation of a secret letter) in this block.
-Therefor the secret message must be mapped into a series of integers first. Then the encoding function phi is an vector of integers (codeword).
+Therefor the secret message must be mapped into a series of integers first. Then the encoding function phi is a vector of integers (codeword).
 These function ensures that every integer in codeword can be embedded in the speficifed letter block.
-Likewise must be injective, so an codeword can be uniquely mapped to the corresponding integer representation through a decoding function. The decoding  is than done using the minimal hamming distance function between to codewords.
+Likewise it must be injective, so an codeword can be uniquely mapped to the corresponding integer representation through a decoding function. Then the decoding is done using the minimal hamming distance function between two codewords.
 These procieedings are computing significantly fast in oder to encode and decode the secret in a timely fashion. 
 
 In these following paragraphs we are going to explain the encoding and decoding steps furthermore in detail.
