@@ -10,8 +10,8 @@ The first concept is a _model per glyph_, where each specific ASCII-character ge
 Meaning a single model can only distinguish the font of the same ASCII-character.
 In this concept the application must know the ASCII-character of the displayed letter, before it can pass it to the corresponding CNN.
 
-The second concept is one _single model_, where one single CNN.
-Meaning there doesn't need to be any knowledge, which letter the image displays. The model, will take any glyph image and will try to determine its font.
+The second concept is a _single model_, where one single CNN handles the recognition of all ASCII-characters as well as the fonts.
+This means there doesn't need to be any knowledge, which letter the image displays.
 
 ## Model per glyph
 This module version uses a trained CNN model per glyph. It takes a glyph images and predicts as outcome the corresponding font arccording to the [codebook](https://github.com/NOGRAPHY/NOGRAPHY/blob/v0.1/embedder/embedder.py#L5). 
