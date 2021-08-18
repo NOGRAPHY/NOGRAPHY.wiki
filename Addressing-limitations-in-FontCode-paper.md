@@ -11,8 +11,8 @@ The FontCode paper addresses at the end some limitations of their work, that occ
 
 # Addressing limitations our implementation
 Here we describe in short the detected limitations of our implementation from the FontCode paper.
-* The error correction can correct only up to two incorrect letters in one text block (usually just one). In some special cases the error correction fails to correct an error, which we doesn't quite find out jet why. 
-* The error correction also fails if one or more glpyhs from the text are covered by ink. This lead's to missing detection of the hole neccesary codeword length in that encoded letter block.
-* The encoded image couldn't be printed out and then retrieved back, because of the to slightly pertubtation on the glyph's as discussed in the prevoius chapters.
+* The error correction can correct only up to two incorrect letters in one text block (usually just one). In some special cases the error correction fails, which we cannot explain yet. 
+* The error correction also fails if one or more glyphs of the dummy are not recognized as character at all. This leads to a block-shift in the codeword length which is currently impossible to recover from.
+* The encoded image couldn't be printed out and then retrieved back via scanner/camera, because of the perturbation on the glyphs isn't strong enough as discussed in the previous chapters.
 
-'TODO' Adressing Limitations + Unterkapitel zu Fontcode / Doku failing cases / print  (Robert, Andreas)
+'TODO' Adressing Limitations + Unterkapitel zu Fontcode / Doku failing cases (Robert, Andreas)
