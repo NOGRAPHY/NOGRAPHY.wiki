@@ -61,8 +61,8 @@ To minimize the effort of generating training data for the CNN for later, this t
 Figure 4. Generated training data images in different resolutions.
 </p>
 
-Figure 4 shows an excerpt of the generated training data. The tool is capable of producing the data in different resolutions, by passing it the desired dots per inch (dpi) values.
-By using the package [Pillow](https://python-pillow.org/), images with the all the glyphs (a-z & A-Z) is generated. Then the [OCR](https://github.com/NOGRAPHY/NOGRAPHY/wiki/Optical-Character-Recognition-(OCR))
+Figure 4 shows an excerpt of the generated training data. The tool is capable of producing the data in different resolutions, by passing the desired dots per inch (dpi) values.
+By using the package [Pillow](https://python-pillow.org/), images with all the glyphs (a-z & A-Z) are generated. Then the [OCR](https://github.com/NOGRAPHY/NOGRAPHY/wiki/Optical-Character-Recognition-(OCR))
 extracts the glyphs. In this way the training data matches the same format as the input data for the predictions later on.
 
 ## Preview file
