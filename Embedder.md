@@ -6,14 +6,14 @@ By using the Python library <a href="https://github.com/JelteF/PyLaTeX">PyLaTeX<
 In our implementation the <a href="https://github.com/NOGRAPHY/NOGRAPHY/blob/v0.1/embedder/embedder.py#L5"><em>codebook</em></a> maps already existing fonts to its specific integer representation.
 The selection of the predefined fonts is related to the availability as a package in LaTeX and also determined by the similarity to the other chosen fonts. The default font, which does not contain any embedded message and acts as a stop sign for the decoding process, is set to <a href="https://ctan.org/pkg/lm">Latin Modern</a>.
 
-* Charter
-* Clara 
-* Fourier
-* Gyre Bonum
-* Gyre Pagella
-* Gyre Schola
-* Gyre Termes
-* Tinos
+* [Charter](https://tug.org/FontCatalogue/charterbt/)
+* [Clara](https://tug.org/FontCatalogue/clara/)
+* [Fourier](https://tug.org/FontCatalogue/utopia-fouriermath/)
+* [Gyre Bonum](https://tug.org/FontCatalogue/texgyrebonum/)
+* [Gyre Pagella](https://tug.org/FontCatalogue/texgyrepagella/)
+* [Gyre Schola](https://tug.org/FontCatalogue/texgyreschola/)
+* [Gyre Termes](https://tug.org/FontCatalogue/texgyretermes/)
+* [Tinos](https://tug.org/FontCatalogue/tinos/)
 
 `TODO` Ekrem - Images of the used fonts
 
