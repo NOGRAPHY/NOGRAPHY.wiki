@@ -22,7 +22,7 @@ On the other hand, there are some disadvantages:
 Figure 1. The AWS Cloud Services Amplify, API Gateway and Lambda are used to build a serverless backend.
 </p>
 
-We built our frontend using [Svelte](https://svelte.dev). When compiling svelte it produces a Single-Page-Application with pure HTML, CSS and JavaScript - which we deploy on AWS Amplify. To be more precise, Amplify observes this repository and builds the application and deploys it itself, whenever changes are pushed to the master branch. That frontend application can be accessed under [https://nography.cc](https://nography.cc).
+We built our frontend using [Svelte](https://svelte.dev). When compiling svelte it produces a Single-Page-Application with pure HTML, CSS and JavaScript - which we deploy on AWS Amplify. To be more precise, Amplify observes this repository and builds the application and deploys it itself, whenever changes are pushed to the master branch. That frontend application can be accessed at [https://nography.cc](https://nography.cc).
 
 The frontend communicates with an API Gateway, which serves as connector between the HTTP protocol from outside of the AWS world and the  protocols inside it. The requests are transformed to events which can be handled by the Lambda: Those contain our actual functional code. The "Hide Lambda" takes a secret and a dummy text and produces an image with perturbed dummy glyphs containing the secret. The "Expose Lambda" takes that image and exposes the secret within the dummy.
 
