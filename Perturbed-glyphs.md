@@ -1,6 +1,6 @@
 In the first approach of the architecture we have shown that our system is capable of embedding a _secret text_ into a _dummy text_ using existing fonts.
 However, to the keen eye it's clear, that the result is using different fonts for each letter. This could lead to suspicion, that this image might 
-contain any form of further information. A less conspicuous solution would include fonts, which visually don't differ to the naked eye.
+contain any form of further information. A less conspicuous solution would include fonts, which visually don't differ to the bare eye.
 
 ## FontCode
 
