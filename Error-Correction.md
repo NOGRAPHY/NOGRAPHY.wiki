@@ -12,10 +12,25 @@ Likewise must be injective, so an codeword can be uniquely mapped to the corresp
 These procieedings are computing significantly fast in oder to encode and decode the secret in a timely fashion. 
 
 In these following paragraphs we are going to explain the encoding and decoding steps furthermore in detail.
-### Encoding process
+### Encoding process 
+For the encoding process the <a href="https://github.com/NOGRAPHY/NOGRAPHY/wiki/Encoder"><code>Encoder</code></a> module is adopted. The first part of converting the string into it's UTF-8 binary representation and split and reverse them into chunks the length of base 8 is identical. Next we initialize an <code>CRTCode Object</code> with all co-prime numbers below our codebook size. This class contains the functionality for encoding and decoding our used for error correction method. To now encode the previously create bit chunks we interate over these and generate 
+the corresponding codeword according to the chinese reaminder theorem. These codewords are then splited again into chunks the length of 3 and converted to it's integer representation for the <a href="https://github.com/NOGRAPHY/NOGRAPHY/wiki/Embedder"><code>Embedder</code></a>. At the end we have a list of integers, in which each five blocks represents one encoded <em>secret letter</em>.
 
+    Secret string: 'Hello World'
+    Binary encoding:'000', '000', '000', '010', '010',  '000', '001', '010', '001', '011',  '000', '000', '000', '011', '011',
+                    '000', '000', '000', '011', '011',  '000', '001', '000', '001', '110',  '000', '000', '010', '010', '100', 
+                    '000', '001', '000', '010', '011',  '000', '001', '000', '001', '110',  '000', '000', '000', '100', '010', 
+                    '000', '000', '000', '011', '011',  '000', '000', '001', '000', '010'
+    Binary to integer encoding: 0, 0, 0, 2, 2,  0, 1, 2, 1, 3,  0, 0, 0, 3, 3,  0, 0, 0, 3, 3,  0, 1, 0, 1, 6,  0, 0, 2, 2, 4, 
+                                0, 1, 0, 2, 3,  0, 1, 0, 1, 6,  0, 0, 0, 4, 2,  0, 0, 0, 3, 3,  0, 0, 1, 0, 2
 ### Decoding process
+To decode now the the embedded <em>secret</em> there must be some adoptions to the <a href="https://github.com/NOGRAPHY/NOGRAPHY/wiki/Decoder"><code>Decoder</code></a> as well. First if the length of font indexes is lower than five times secret message it raises an error. In the next step a <code>CRTCode Object</code> with all previous determined co-prime numbers is initialize again. For the decoding of the bineary representation detected by the CNN we iterate through the given list and select a sub-list of 5 (each block). We transform these values to it's integer representation and clear codeword of the actual <code>CRTCode Object</code> to avoid possible errors. With the decoding to previous correct set basis for every block we get the string representation back.
 
+    CNN detected binary representation: '000', '000', '000', '010', '010',  '000', '001', '010', '001', '011',  '000', '000', '000', '011', '011',
+                                        '000', '000', '000', '011', '011',  '000', '001', '000', '001', '110',  '000', '000', '010', '010', '100', 
+                                        '000', '001', '000', '010', '011',  '000', '001', '000', '001', '110',  '000', '000', '000', '100', '010', 
+                                        '000', '000', '000', '011', '011',  '000', '000', '001', '000', '010'
+    Decoded secret with error(s): Hello World
 ### Improved Error Correction Capability
 To improved the error correction capability furthermore the paper refers a concept of maximum likelihood decoding. We are skipping this concept, because for the implementation the use of the "distance" function to determine the "nearest" glyph on the font manifold is needed. Since we chose to use random perturbed pixels of each glyph we didn't have these function. Furthermore we didn't expect as many transmission errors, because our implementation only works on digital generated content (not on printed scanning like in the paper).   
 
