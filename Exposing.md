@@ -38,7 +38,7 @@ Figure 2. Left image: Glyphs recognized using <code>OCR</code> bounded in blue f
 
 <p>
 The images above illustrate the procedures of the <code>OCR</code> module. It first recognizes the characters in the <em>embedded text</em> as displayed in the left image.
-Each character gets extracted and converted into fixed width and height. The right image shows an excerpt of the extracted and resized imags.
+Each character gets extracted and converted into fixed width and height. The right image shows an excerpt of the extracted and resized images.
 
 This list of glyph images gets passed to the module <code>CNN</code>, where the fonts of every glyph is determined. With the use of the <em>codebook</em>, this module translates
 the determined fonts to a list of integers, which then gets converted to a binary representation.
