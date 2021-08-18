@@ -4,7 +4,7 @@ The FontCode paper addresses at the end some limitations of their work, that occ
 * Just (preinstalled) standard fonts (like Times New Roman) used: 
   * We can choose any TrueType-Font and randomly perturb each glyph to generate a new codebook (as described in the chapter [Perturbed glyphs](https://github.com/NOGRAPHY/NOGRAPHY/wiki/Perturbed-glyphs)). 
 * Large resolution and font size for extracting from rasterized text document (image):
-  * During our evaluation progress we determined a minimal resolution of 300 dpi. Currently we use a font size of 72, a smaller one might be possible but optimizing towards small fonts wasn't tried. TODO: Maybe we should try it? (without retraining the net).
+  * During our evaluation progress we determined a minimal resolution of 300 dpi. Currently we use a font size of 72, a smaller one might be possible but optimizing towards small fonts wasn't tried. TODO: Robert Maybe we should try it? (without retraining the net).
 * Rely on standard OCR library to detect and correctly recognize all characters:
   * We adapted the standard OCR library tesserocr for our OCR module to detect the glyphs consistently. This is done to reuse the numerous optimization on the OCR function, during the evaluation phase and character whitelisting only our allowed and used ones. TODO: Andreas nochmal Satz anschauen 
 * Cases like text that is completely occluded from the camera, contaminated by other inks, heavily crumpled on the paper, or attached to a highly curved surface  
@@ -19,3 +19,5 @@ Here we describe in short the detected limitations of our implementation from th
 'TODO' Adressing Limitations + Unterkapitel zu Fontcode / Doku failing cases (Robert, Andreas)
 
 'TODO' turn this into a table
+
+'TODO' Robert: rename this page
