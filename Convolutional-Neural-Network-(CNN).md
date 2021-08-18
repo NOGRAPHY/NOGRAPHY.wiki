@@ -58,7 +58,7 @@ For the network training the image data from [this directory](https://github.com
 
 These images were preprocessed (i.e. randomly augmented) during the training process using the [ImageDataGenerator](https://www.tensorflow.org/api_docs/python/tf/keras/preprocessing/image/ImageDataGenerator) and [imgaug](https://github.com/aleju/imgaug) as mentioned before (shown in figure 1).
  
-In the next figure the confusion matrix for the letter 'A' is exemplary shown. The ratio from correctly predicted to real glyphs lies hear by 500/500 or 100%.
+In the next figure the confusion matrix for the letter 'A' is exemplary shown. It shows the true and predicted labels of the single glyphs. A diagonal 'line' similar to an identity matrix would depict a perfect outcome. The ratio from correctly predicted to real glyphs lies here by 500/500 or 100%.
 <p align="center">
 <img src="https://github.com/NOGRAPHY/NOGRAPHY/blob/master/doc/wiki/CNN/existing_fonts/model_per_glyph/single_model_glyph_cm.png?raw=true"  width="600">
 <br>
@@ -123,7 +123,7 @@ Figure 6. Resulting confusion matrix of the trained model evaluated on randomly 
 The trained model was evaluated using further randomly generated glyphs of size 500 using the ImageDataGenerator. The ratio of correctly predicted glyphs of the evaluation amounts to 498/500 or 99.6%.
 This can be found in the section 'Model evaluation' in [notebook](https://github.com/NOGRAPHY/NOGRAPHY/blob/v0.1/cnn/single_model/training_regimen/train_cnn_single_model.ipynb).
 
-Figure 6 is showing the confusion matrix of this evaluation process, by showing the true and predicted labels of the single glyphs. A diagonal 'line' similar to an identity matrix would depict a perfect outcome.
+Figure 6 is showing the confusion matrix of this evaluation process.
 
 ## Conclusion
 
