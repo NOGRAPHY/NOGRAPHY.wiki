@@ -37,5 +37,5 @@ Figure 3. Boxes with whitelist.
 </p>
 
 In the next step we iterated over the coordinates of those boxes and extracted every character as single PNG.
-At last, we resize and scale every image so that they can be processed more easily.
+At last, we resized and scaled every image so that they can be processed more consistently.
 Those images are then used as input for our CNN in the next step.
