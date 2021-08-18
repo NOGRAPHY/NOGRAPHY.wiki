@@ -33,7 +33,7 @@ Figure 1. Augmentation of images during training preprocess.
 </p>
 
 ### Model architecture
-The network is designed according to the [paper](https://arxiv.org/abs/1707.09418). Its structure is based of a first convolutional neural network containing 3 convolutional layers with following
+The network is designed according to the [FontCode paper](https://arxiv.org/abs/1707.09418). Its structure is based of a first convolutional neural network containing 3 convolutional layers with following
 max-pooling of 2x2 and a second fully connected neural network with 2 layers. For optimization purposes each layer contains a following normalization and a dropout layer. In the first layer the kernel size is set to 7 instead of 8. 
 
 **Convolution Neural Network**
@@ -94,7 +94,7 @@ Figure 4. Excerpt of the augmented training data.
 The augmentation takes places at stochastically random times, by applying Gaussian Blur and adding Gaussian Noise. By randomly resizing and resizing it back to the initial size, the images get even more disfigured.
 
 ### Model architecture
-The architecture here is the same as in the [paper](https://arxiv.org/abs/1707.09418). The method `create_fontcode_model()` defines the CNN architecture in the [code](https://github.com/NOGRAPHY/NOGRAPHY/blob/v0.1/cnn/single_model/training_regimen/train_cnn_single_model.ipynb).
+The architecture here is the same as in the [FontCode paper](https://arxiv.org/abs/1707.09418). The method `create_fontcode_model()` defines the CNN architecture in the [code](https://github.com/NOGRAPHY/NOGRAPHY/blob/v0.1/cnn/single_model/training_regimen/train_cnn_single_model.ipynb).
 However rather than having 12 output-neurons, this model only has 9. This is because we have 8 different fonts in the [codebook](https://github.com/NOGRAPHY/NOGRAPHY/blob/v0.1/embedder/embedder.py#L5) and one default font, which doesn't contain any embedded information.
 
 <p align="center">
