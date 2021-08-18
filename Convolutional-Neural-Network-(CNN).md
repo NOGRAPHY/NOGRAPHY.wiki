@@ -25,7 +25,7 @@ Because of the small dataset size image augmentation is suggested for the traini
 [imgaug](https://github.com/aleju/imgaug) the glyph images are randomly augmented with the following augmentations during the training process:
 
 * Gaussian blur whose standard deviation is uniformly distributed between 0 (no blur) and 3px.
-* Gaussian noise with zero mean and standard deviation 3.
+* Gaussian noise with 0 mean and standard deviation 3.
 <p align="center">
 <img src="https://github.com/NOGRAPHY/NOGRAPHY/blob/master/doc/wiki/CNN/existing_fonts/model_per_glyph/single_model_glyph_aug.png"  width="400">
 <br>
