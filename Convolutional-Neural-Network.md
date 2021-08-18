@@ -17,7 +17,7 @@ Figure 1. Excerpt of the augmented training data.
 </p>
 
 Figure 1 displays the perturbed glyphs with randomly applied augmentations. The same type of augmentations are used in this procedure.
-In the section 'Augmentation' in the [notebook](https://github.com/NOGRAPHY/NOGRAPHY/blob/master/expose/app/cnn/training_regimen/train_glyph_recognizer.ipynb) they are listed.
+They are listed in the section 'Augmentation' in the [notebook](https://github.com/NOGRAPHY/NOGRAPHY/blob/master/expose/app/cnn/training_regimen/train_glyph_recognizer.ipynb).
 
 ### Model architecture
 When attempting to design this CNN, the same model architecture of the previous [_single model_](https://github.com/NOGRAPHY/NOGRAPHY/wiki/Convolutional-Neural-Network-(CNN)#model-architecture-1)
