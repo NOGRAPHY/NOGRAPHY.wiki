@@ -36,7 +36,7 @@ Looking at the image in a closer manner this gets obvious. To illustrate where t
 <img src="https://raw.githubusercontent.com/NOGRAPHY/NOGRAPHY/master/doc/wiki/Embedding/Hobbit_HelloWorld_existing_fonts_colored.png"/>
 </a>
 <br>
-Figure 2. Resulting image of the embedding procedure, with colored glpyhs, to represent where the <em>secret text</em> is embedded.
+Figure 3. Resulting image of the embedding procedure, with colored glpyhs, to represent where the <em>secret text</em> is embedded.
 </p>
 
 <p>
