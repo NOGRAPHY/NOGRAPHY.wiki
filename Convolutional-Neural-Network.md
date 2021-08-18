@@ -8,7 +8,7 @@ The process of engineering a model, is similar as in the [chapter](https://githu
 The dataset derives from the tool [`glyph_perturber.py`](https://github.com/NOGRAPHY/NOGRAPHY/tree/master/glyph_perturber). All the training data are images of the glyphs a-z & A-Z.
 
 ### Preprocessing of the dataset
-Again we use the capabilities of [ImageDataGenerator](https://www.tensorflow.org/api_docs/python/tf/keras/preprocessing/image/ImageDataGenerator) and [imgaug](https://github.com/aleju/imgaug) to augment the dataset, to counter the small dataset size.
+Again we use the capabilities of [ImageDataGenerator](https://www.tensorflow.org/api_docs/python/tf/keras/preprocessing/image/ImageDataGenerator) and [imgaug](https://github.com/aleju/imgaug) to augment the dataset and to counter the small dataset size.
 
 <p align="center">
 <img src="https://raw.githubusercontent.com/NOGRAPHY/NOGRAPHY/master/doc/wiki/CNN/pertubed_glphys/augmented_training_data.png" width="250">
