@@ -47,11 +47,9 @@ max-pooling of 2x2 and a second fully connected neural network with 2 layers. Fo
 
 <p align="center">
 <img src="https://github.com/NOGRAPHY/NOGRAPHY/blob/master/doc/wiki/CNN/existing_fonts/model_per_glyph/graph.png?raw=true">
-<img src="https://raw.githubusercontent.com/NOGRAPHY/NOGRAPHY/bccfd7bc69f63559855cc14ed69ef68d1f5ab8a2/cnn/model_per_glyph/net2vis/legend.svg">
 <br>
 Figure 2. Visualisation of the implemented <em>model per glyph</em> approach. Graph was generated using <a href="https://arxiv.org/abs/1902.04394">Net2Vis</a>.
 </p>
-`TODO` Andreas/Ekrem: Please replace the transparent background with a white background.
 
 ### Training regimen
 As framework for the training and evaluation is keras used because of ist simplicity and variability.
