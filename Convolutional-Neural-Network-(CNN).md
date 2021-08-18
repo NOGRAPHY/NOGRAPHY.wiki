@@ -1,6 +1,6 @@
 A Convolutional Neural Network (CNN) is a topic of artificial neural networks and is widely used in image recognition. It distinguishes itself by using convolutional layers.
 The neurons in the first layer are not connected to every single pixel of the input image. They are only connected to their receptive fields.
-Each neuron of the second convolutional layer is connected only to neurons of the receptive field of the previous layer. In this way the architecture 
+Each neuron of the following convolutional layer is connected only to neurons of the receptive field of the previous layer. In this way the architecture 
 is able to concentrate on small low-level features in the layer, collect them larger high-level features and pass them on into the next layer, and so on.
 
 The CNN in this application needs to be able to distinguish the font of images of different glyphs.
