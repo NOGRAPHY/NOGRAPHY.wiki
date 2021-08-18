@@ -24,7 +24,7 @@ The glyphs of the TrueType fonts are made out of straight lines segments and qua
 
 ## Perturbing glyphs
 
-The tool which is described here can be found [here](https://github.com/NOGRAPHY/NOGRAPHY/tree/master/glyph_perturber).
+The tool which is described can be found [here](https://github.com/NOGRAPHY/NOGRAPHY/tree/master/glyph_perturber).
 
 The idea behind our approach of perturbing glyphs is to randomly select a fixed number of points of a glyph and moving it randomly in its x- and y-coordinate.
 This is done to every glyph a-z & A-Z. The number of perturbed fonts and the number of points to be moved, can be declared by the user.
