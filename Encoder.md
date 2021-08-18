@@ -19,8 +19,8 @@ In conclusion, the <code>Encoder</code> converts a given string, to it's UTF-8 b
     binary representation:  01001000 01100101 01101100 01101100 01101111 00100000 01010111 01101111 01110010 01101100 01100100
     chunks:                 000 100 100 001 100 101 011 011 000 110 110 001 101 111 001 000 000 101 011 101 101 111 011 100 100 110 110 001 100 100
 
-First the algorithm reverses the binary representation, because otherwise this would lead to a remainder in our case. For example hear splitting a binary number with the length of eight by chunks of size three, would lead to a remainder of 2.
-By reversing the binary representation, the remainder can be filled up with zeros, without changing the initial binary value.
+First the algorithm reverses the binary representation, because otherwise this would lead to a remainder in our case. In this example, splitting a binary number with the length of 8 by chunks of size 3, would lead to a remainder of 2.
+By reversing the binary representation, the remainder can be padded with zeros, without changing the initial binary value.
 
-After reversing the binary number, in the second step the binary's are splited into the chunks, by the <em>codebook</em> entries given chunk size. If needed, zeros are appended at the beginning of the chuck to maintain the specificed chunk size.
-After that the string is reversed once again, to get it back to it's original order.
+After reversing the binary number, in the second step the binaries are split into the chunks, by the <em>codebook</em> entries given chunk size. If needed, zeros are appended at the beginning of the chuck to maintain the specified chunk size.
+After that the string is reversed once again, to get it back to its original order.
