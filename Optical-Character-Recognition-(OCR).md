@@ -1,4 +1,4 @@
-Optical character recognition is the conversion of images containing characters into machine-encoded text.
+Optical character recognition is the conversion of images containing characters into text as string representation.
 We use OCR to convert images of texts with hidden messages to machine-encoded text.
 We also determine the characters and create a separate image for each character.
 Those images are then processed by our CNN. To achieve this we use [tesseract](https://github.com/tesseract-ocr/tesseract).
