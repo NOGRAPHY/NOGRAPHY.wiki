@@ -14,7 +14,7 @@ The second concept is a _single model_, where one single CNN handles the recogni
 This means there doesn't need to be any knowledge, which letter the image displays.
 
 ## Model per glyph
-This module version uses one trained CNN model per glyph. It takes as input a glyph image and the determained ASCII-Character and predicts with the chosen model as outcome the corresponding font according to the codebook. We do this for 8 open-source available fonts.
+This module version uses one trained CNN model per glyph. It takes as input a glyph image and the determined ASCII-character and predicts with the chosen model as outcome the corresponding font according to the codebook. We do this for 8 open-source available fonts.
 
 ### Dataset
 The dataset used for the training process is located in [this directory](https://github.com/NOGRAPHY/NOGRAPHY/tree/v0.1/cnn/model_per_glyph/images). It is structured into directories for lower- and upper-case
