@@ -21,7 +21,7 @@ We can choose any TrueType-Font and randomly perturb each glyph to generate a ne
 Large resolution and font size for extracting from rasterized text document (image)
 </td>
 <td>
-During our evaluation progress we determined a minimal resolution of 300 dpi. Currently we use a font size of 72, a smaller one might be possible but optimizing towards small fonts wasn't tried. TODO: Robert Maybe we should try it? (without retraining the net).
+During our evaluation progress we determined a minimal resolution of 300 dpi. Currently we use a font size of 72, a smaller one might be possible but optimizing towards small fonts wasn't tried.
 </td>
 </tr>
 
