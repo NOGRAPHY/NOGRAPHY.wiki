@@ -1,6 +1,6 @@
 After achieving the aforementioned, NOGRAPHY was pushed to a level that we consider a breakthrough.
 
-A summary of things NOGRAPHY is capable of do now:
+A summary of things NOGRAPHY is capable of doing now:
 - Encode a secret binary
 - Embed that secret in a dummy text, represented as different fonts
 - Create a PDF and PNG out of it
