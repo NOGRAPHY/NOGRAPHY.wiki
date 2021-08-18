@@ -127,8 +127,7 @@ Figure 6 is showing the confusion matrix of this evaluation process.
 
 ## Conclusion
 
-To continue the development of the project, we settled on the _single model_ approach. While the _model per glyph_ would not only need to train a model for every glyph,
-the [`Exposing`](https://github.com/NOGRAPHY/NOGRAPHY/wiki/Exposing) module would always need to recognize the displaying ASCII-character of the glyph, to pass it to the CNN.
+To continue the development of the project, we settled on the _single model_ approach. While the _model per glyph_ approach would not only need to train a model for every glyph. Benefits of the first approach are less training effort, because a model for one glyph can be rather small. On the other hand, the [`Exposing`](https://github.com/NOGRAPHY/NOGRAPHY/wiki/Exposing) module would always need to recognize the displaying ASCII-character of the glyph, to pass it to the CNN.
 All models would need to be loaded, which would lead to rather big memory consumption.
 
 By having only one single CNN model, the _single model_ approach solves these problems. Furthermore, there is no need of having any knowledge of the ASCII-character of the input glyph.
