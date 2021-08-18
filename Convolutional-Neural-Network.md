@@ -63,4 +63,4 @@ which can be downloaded.
 
 ### Wrapper & predicting
 For predicting the glyph images, a wrapper was written in Python, which can be found [here](https://github.com/NOGRAPHY/NOGRAPHY/blob/master/expose/app/cnn/glyph_recognizer.py).
-It basically is a class, which loads the trained model in `.h5`-format and offers a `predict(...)` method. By passing it the images in form of arrays of integers, it returns a prediction for every glyph.
+It basically is a class, which loads the trained model in `.h5`-format and offers a `predict(...)` method. By passing the images in form of arrays of integers, it returns a prediction for every glyph.
