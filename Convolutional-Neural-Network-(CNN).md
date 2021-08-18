@@ -52,12 +52,12 @@ Figure 2. Visualisation of the implemented <em>model per glyph</em> approach. Gr
 </p>
 
 ### Training regimen
-As framework for the training and evaluation is keras used because of ist simplicity and variability.
+As framework for the training and evaluation we used [TensorFlow](https://www.tensorflow.org/)/[Keras](https://keras.io/), because of its simplicity and variability in training neural networks.
 
-For the network training the training data from [this directory](https://github.com/NOGRAPHY/NOGRAPHY/tree/v0.1/cnn/model_per_glyph/images) was used, as discribed in detail in the Dataset paragraph above.
+For the network training the image data from [this directory](https://github.com/NOGRAPHY/NOGRAPHY/tree/v0.1/cnn/model_per_glyph/images) was used, as described in detail in the dataset paragraph above.
 
-These images were preprocessed (randomly augmented) during the training process using the [ImageDataGenerator](https://www.tensorflow.org/api_docs/python/tf/keras/preprocessing/image/ImageDataGenerator) and [imgaug](https://github.com/aleju/imgaug) mentioned before (shown in figure 1).
-The 
+These images were preprocessed (i.e. randomly augmented) during the training process using the [ImageDataGenerator](https://www.tensorflow.org/api_docs/python/tf/keras/preprocessing/image/ImageDataGenerator) and [imgaug](https://github.com/aleju/imgaug) as mentioned before (shown in figure 1).
+ 
 In the next figure the confusion matrix for the letter 'A' is exemplary shown. The ratio from correctly predicted to real glyphs lies hear by 500/500 or 100%.
 <p align="center">
 <img src="https://github.com/NOGRAPHY/NOGRAPHY/blob/master/doc/wiki/CNN/existing_fonts/model_per_glyph/single_model_glyph_cm.png?raw=true"  width="600">
