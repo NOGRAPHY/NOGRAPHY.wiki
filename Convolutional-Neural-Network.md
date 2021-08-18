@@ -41,7 +41,7 @@ it can be found as the function `create_mnist_model`.
 Beside the differences of the Convolutional Layers, the Dense Layer has much more units, meaning it has more parameters to modify.
 
 ### Training regimen
-This [iPython notebook](https://github.com/NOGRAPHY/NOGRAPHY/blob/master/expose/app/cnn/training_regimen/train_glyph_recognizer.ipynb) was used on on [Google Colaboratory](https://colab.research.google.com/notebook) to train the model.
+This [iPython notebook](https://github.com/NOGRAPHY/NOGRAPHY/blob/master/expose/app/cnn/training_regimen/train_glyph_recognizer.ipynb) was used on [Google Colaboratory](https://colab.research.google.com/notebook) to train the model.
 Because the [`glyph_perturber.py`](https://github.com/NOGRAPHY/NOGRAPHY/tree/master/glyph_perturber) exports the training data into the expected directory structure, the workload can be reduced on the training side.
 The used training data can be found [here](https://github.com/NOGRAPHY/NOGRAPHY/tree/master/expose/app/cnn/training_regimen/perturbed_pillow_fonts). This directory first needs to be uploaded to Google Drive.
 The section 'Trainingsdata preperation' imports those files from Google Drive into the running [Jupyter Notebook](https://jupyter.org/) environment.
