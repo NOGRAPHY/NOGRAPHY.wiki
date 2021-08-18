@@ -2,7 +2,7 @@ As in the first architecture, here we need to develop a CNN to recognize the fon
 However here the glyphs are not distinctly dissimilar fonts, in this architecture the glyphs are slightly
 perturbed, as discussed in the earlier [chapter](https://github.com/NOGRAPHY/NOGRAPHY/wiki/Perturbed-glyphs).
 
-The process of engineering a model, is similar as in the [chapter](https://github.com/NOGRAPHY/NOGRAPHY/wiki/Convolutional-Neural-Network-(CNN)) where already existing fonts were used.
+The process of engineering a model, is similar as in the [chapter](https://github.com/NOGRAPHY/NOGRAPHY/wiki/Convolutional-Neural-Network-(CNN)), where already existing fonts were used.
 
 ### Dataset
 The dataset derives from the tool [`glyph_perturber.py`](https://github.com/NOGRAPHY/NOGRAPHY/tree/master/glyph_perturber). All the training data are images of the glyphs a-z & A-Z.
