@@ -26,8 +26,8 @@ nuanced changes of the glyphs were too subtle for the previous architecture.
 
 Therefore, a new architecture was designed for this new dataset. The architecture stems from the course "[Learn TensorFlow and deep learning, without a Ph.D.](https://cloud.google.com/blog/products/ai-machine-learning/learn-tensorflow-and-deep-learning-without-a-phd)" by [Martin Görner](https://twitter.com/martin_gorner).
 The repository can be found [here](https://github.com/GoogleCloudPlatform/tensorflow-without-a-phd/tree/master/tensorflow-mnist-tutorial).
-The course shows how to design and train a neural network to distinguish th [MNIST database](https://en.wikipedia.org/wiki/MNIST_database), which contains handwritten digits.
-This use case is quite similar to ours, it seemed adequate for this project.
+The course shows how to design and train a neural network to distinguish the [MNIST database](https://en.wikipedia.org/wiki/MNIST_database), which contains handwritten digits.
+This use case is quite similar to ours, so it seemed adequate for this project.
 
 <p align="center">
 <img src="https://raw.githubusercontent.com/NOGRAPHY/NOGRAPHY/master/doc/wiki/CNN/pertubed_glphys/model_graph.png" width="600">
