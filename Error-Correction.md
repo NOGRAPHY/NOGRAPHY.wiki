@@ -33,7 +33,7 @@ To encode now the binary chunks from the first <a href="https://github.com/NOGRA
 
     encoded secret text: A -> 0b1000001 -> 65 -> [0, 1, 2, 0, 2]
 
-These vector's are converted into binary represenation, splited into chunks the length of base 3 and then extened into one list for the <a href="https://github.com/NOGRAPHY/NOGRAPHY/wiki/Embedder"><code>Embedder</code></a> module. An example how its work is given below for the input string _Hello World_.
+These vector's are converted into binary represenation, split into chunks the length of base 3 and then extened into one list for the <a href="https://github.com/NOGRAPHY/NOGRAPHY/wiki/Embedder"><code>Embedder</code></a> module. An example how its work is given below for the input string _Hello World_.
 
     Secret string: 'Hello World'
     Codeword vectors: 0, 0, 0, 2, 2,  0, 1, 2, 1, 3,  0, 0, 0, 3, 3,  0, 0, 0, 3, 3,  0, 1, 0, 1, 6,  0, 0, 2, 2, 4, 
