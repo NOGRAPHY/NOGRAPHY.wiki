@@ -6,7 +6,7 @@ Common error correction schemes are based on the approach of dividing the _dummy
 
 To address these challenges the paper presents a method based on the chinese remainder theorem - the so called Chinese Remainder Codes (CRC). 
 The process divides the _dummy text_ into letter sequences (blocks) of size 5 each and embed one integer (represenation of a _secret text_ character) in this specific block. For it to work the _secret text_ must be mapped into a series of integers first. Then an function can encode these into a vector of integers (codeword). This function also ensures that every integer in codeword vector can be embedded correctly into the specified letter block. Likewise the encoding function must be injective, so an neural network determained codeword can be uniquely mapped back to the corresponding integer representation through a decoding function. The actual decoding with error correction is done using the minimal hamming distance between the detected codeword and all possibilities within the 8-Bit coding range (256).
-These procieedings must be computed significantly fast in oder to encode and decode the secret in a timely fashion. 
+These proceedings must be computed significantly fast in oder to encode and decode the secret in a timely fashion. 
 
 In these following paragraphs we are going to explain the encoding and decoding steps furthermore in detail.
 ### Encoding process 
