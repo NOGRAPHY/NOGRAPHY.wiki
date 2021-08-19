@@ -44,7 +44,7 @@ These vector's are converted into binary represenation, split into chunks the le
                      '000', '000', '000', '011', '011',  '000', '000', '001', '000', '010'
     
 ### Decoding process
-To decode the embedded <em>secret text</em> some adoptions to the first <a href="https://github.com/NOGRAPHY/NOGRAPHY/wiki/Decoder"><code>Decoder</code></a> version must be done as well. 
+To decode the embedded <em>secret text</em>, some adoptions to the first <a href="https://github.com/NOGRAPHY/NOGRAPHY/wiki/Decoder"><code>Decoder</code></a> version must be done as well. 
 
 First we check if the length of detected font indexes from the neural network is lower than five times _secret text_. The error correction would fail in that chase, so we raises an error (disscused further in chaper limitations). Following we initialize again a <a href="https://github.com/NOGRAPHY/NOGRAPHY/blob/0896cec9a733b9218517bad4f8071d9d4be033cb/error_correction/CRC.py#L61"><code>CRTCode Object</code></a> is initialized with all co-prime numbers below our codebook size of 8 (1, 2, 3, 5, 7) for correct decoding. For the decoding of the given binary representation detected by the neural network we iterate through the list and select at each iteration a subset of 5 values (equivalent to one block). This block is then converted into its integer representation. After clearing the current codeword values, to avoid unwanted occurring errors, we write the these vaules as new codeword into the <a href="https://github.com/NOGRAPHY/NOGRAPHY/blob/0896cec9a733b9218517bad4f8071d9d4be033cb/error_correction/CRC.py#L61"><code>CRTCode Object</code></a>. 
 
