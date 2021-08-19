@@ -23,6 +23,25 @@ the corresponding codeword according to the chinese reaminder theorem. These cod
                     '000', '000', '000', '011', '011',  '000', '000', '001', '000', '010'
     Binary to integer encoding: 0, 0, 0, 2, 2,  0, 1, 2, 1, 3,  0, 0, 0, 3, 3,  0, 0, 0, 3, 3,  0, 1, 0, 1, 6,  0, 0, 2, 2, 4, 
                                 0, 1, 0, 2, 3,  0, 1, 0, 1, 6,  0, 0, 0, 4, 2,  0, 0, 0, 3, 3,  0, 0, 1, 0, 2
+
+**Chinese remainder code (CRC) encoding**
+
+    character secret text: A
+    binary representation: 0b1000001
+    integer representation: 65
+
+    encoding capacity (co-prime basis): [1, 2, 3, 5, 7]
+    
+    encoding 'A' to codeword:
+    65 mod 1 is 0
+    65 mod 2 is 1
+    65 mod 3 is 2
+    65 mod 5 is 0
+    65 mod 7 is 2
+    codeword (according to chinese remainder theorem): [0, 2, 2, 0, 2]
+
+    encoded secret text: A -> 0b1000001 -> 65 -> [0, 2, 2, 0, 2]
+
 ### Decoding process
 To decode now the the embedded <em>secret</em> there must be some adoptions to the <a href="https://github.com/NOGRAPHY/NOGRAPHY/wiki/Decoder"><code>Decoder</code></a> as well. First if the length of font indexes is lower than five times secret message it raises an error. In the next step a <code>CRTCode Object</code> with all previous determined co-prime numbers is initialize again. For the decoding of the bineary representation detected by the CNN we iterate through the given list and select a sub-list of 5 (each block). We transform these values to it's integer representation and clear codeword of the actual <code>CRTCode Object</code> to avoid possible errors. With the decoding to previous correct set basis for every block we get the string representation back.
 
@@ -31,6 +50,14 @@ To decode now the the embedded <em>secret</em> there must be some adoptions to t
                                         '000', '001', '000', '010', '011',  '000', '001', '000', '001', '110',  '000', '000', '000', '100', '010', 
                                         '000', '000', '000', '011', '011',  '000', '000', '001', '000', '010'
     Decoded secret with error(s): Hello World
+
+**Chinese remainder code (CRC) decoding with error correction example for letter A**
+
+    decoded secret text: A <- 0b1000001 <- 65 <- [0, 2, 2, 0, 2]
+
+    codeword with transition error on first index: [0, 1, 2, 0, 2] -> [-2, 1, 2, 0, 2]
+    error decode message: A <- 0b1000001 <- 65 <- [-2, 1, 2, 0, 2]
+
 ### Improved Error Correction Capability
 To improve the error correction capability furthermore, the paper refers to a concept of maximum likelihood decoding. We are skipping this concept, because for this implementation the use of the "distance" function to determine the "nearest" glyph on the font manifold is needed. Since we choose to use random perturbed pixels of each glyph we didn't have these function. Furthermore we didn't expect as many transmission errors, because our implementation only works on digital generated content (not on printed/scanning like in the paper).   
 
