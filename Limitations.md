@@ -30,7 +30,7 @@ During our evaluation progress we determined a minimal resolution of 300 dpi. Cu
 Rely on standard OCR library to detect and correctly recognize all characters
 </td>
 <td>
-We adapted the standard OCR library tesserocr for our OCR module to detect the glyphs consistently. This is done to reuse the numerous optimization on the OCR function, during the evaluation phase and character whitelisting only our allowed and used ones. TODO: Andreas nochmal Satz anschauen 
+We adapted the standard OCR library tesserocr for our OCR module to detect the glyphs consistently. This is done due to numerous optimization on existing OCR functions during the evaluation phase as well as character whitelisting for only allowed a-z & A-Z (english) for the <em>secret text</em>. 
 </td>
 </tr>
 
