@@ -12,7 +12,7 @@ FontCode
 Just (preinstalled) standard fonts (like Times New Roman) used
 </td>
 <td>
-We can choose any TrueType-Font and randomly perturb each glyph to generate a new codebook (as described in the chapter [Perturbed glyphs](https://github.com/NOGRAPHY/NOGRAPHY/wiki/Perturbed-glyphs))
+We can choose any TrueType-Font and randomly perturb each glyph to generate a new codebook (as described in the chapter <a href="https://github.com/NOGRAPHY/NOGRAPHY/wiki/Perturbed-glyphs">Perturbed glyphs</a>)
 </td>
 </tr>
 
