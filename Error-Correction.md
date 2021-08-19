@@ -10,16 +10,10 @@ These procieedings must be computed significantly fast in oder to encode and dec
 
 In these following paragraphs we are going to explain the encoding and decoding steps furthermore in detail.
 ### Encoding process 
-For the encoding process the <a href="https://github.com/NOGRAPHY/NOGRAPHY/wiki/Encoder"><code>Encoder</code></a> module is adopted. The first part of converting the string into its UTF-8 binary representation and split and reverse them into chunks the length of base 8 is identical. Next we initialize an <code>CRTCode Object</code> with all co-prime numbers below our codebook size. This class contains the functionality for encoding and decoding our used for error correction method. To now encode the previously create bit chunks we interate over these and generate 
-the corresponding codeword according to the chinese reaminder theorem. These codewords are then splited again into chunks the length of 3 and converted to it's integer representation for the <a href="https://github.com/NOGRAPHY/NOGRAPHY/wiki/Embedder"><code>Embedder</code></a>. At the end we have a list of integers, in which each five blocks represents one encoded <em>secret letter</em>.
+To encode and decode a _secret text_ a module called  <a href="https://github.com/NOGRAPHY/NOGRAPHY/blob/0896cec9a733b9218517bad4f8071d9d4be033cb/error_correction/CRC.py#L61"><code>CRTCode</code></a> is developed. This class contains an <a href=https://github.com/NOGRAPHY/NOGRAPHY/blob/0896cec9a733b9218517bad4f8071d9d4be033cb/error_correction/CRC.py#L150><code>encoding</code></a> and a <a href=https://github.com/NOGRAPHY/NOGRAPHY/blob/0896cec9a733b9218517bad4f8071d9d4be033cb/error_correction/CRC.py#L115><code>decoding</code></a> functionality based on the chinese remainder theorem for the error correction.
 
-    Secret string: 'Hello World'
-    Binary encoding:'000', '000', '000', '010', '010',  '000', '001', '010', '001', '011',  '000', '000', '000', '011', '011',
-                    '000', '000', '000', '011', '011',  '000', '001', '000', '001', '110',  '000', '000', '010', '010', '100', 
-                    '000', '001', '000', '010', '011',  '000', '001', '000', '001', '110',  '000', '000', '000', '100', '010', 
-                    '000', '000', '000', '011', '011',  '000', '000', '001', '000', '010'
-    Binary to integer encoding: 0, 0, 0, 2, 2,  0, 1, 2, 1, 3,  0, 0, 0, 3, 3,  0, 0, 0, 3, 3,  0, 1, 0, 1, 6,  0, 0, 2, 2, 4, 
-                                0, 1, 0, 2, 3,  0, 1, 0, 1, 6,  0, 0, 0, 4, 2,  0, 0, 0, 3, 3,  0, 0, 1, 0, 2
+At the first step the <a href="https://github.com/NOGRAPHY/NOGRAPHY/blob/0896cec9a733b9218517bad4f8071d9d4be033cb/error_correction/CRC.py#L61"><code>CRTCode</code></a> is initialized with all co-prime numbers below our codebook size of 8 (1, 2, 3, 5, 7). These values are the encoding basis.
+To encode now the binary chunks from the first <a href="https://github.com/NOGRAPHY/NOGRAPHY/wiki/Encoder"><code>Encoder</code></a> version we convert them into integer representation and encode them via <img src="https://render.githubusercontent.com/render/math?math=%5Ccolor%7Bred%7Dchunk_i%20mod%20basis_i"> to a codeword vector each, as shown below for the letter _A_.
 
 **Chinese remainder code (CRC) encoding**
 
@@ -35,27 +29,45 @@ the corresponding codeword according to the chinese reaminder theorem. These cod
     65 mod 3 is 2
     65 mod 5 is 0
     65 mod 7 is 2
-    codeword (according to chinese remainder theorem): [0, 2, 2, 0, 2]
+    codeword (according to chinese remainder theorem): [0, 1, 2, 0, 2]
 
-    encoded secret text: A -> 0b1000001 -> 65 -> [0, 2, 2, 0, 2]
+    encoded secret text: A -> 0b1000001 -> 65 -> [0, 1, 2, 0, 2]
 
+These vector's are converted into binary represenation, splited into chunks the length of base 3 and then extened into one list for the <a href="https://github.com/NOGRAPHY/NOGRAPHY/wiki/Embedder"><code>Embedder</code></a> module. An example how its work is given below for the input string _Hello World_.
+
+    Secret string: 'Hello World'
+    Codeword vectors: 0, 0, 0, 2, 2,  0, 1, 2, 1, 3,  0, 0, 0, 3, 3,  0, 0, 0, 3, 3,  0, 1, 0, 1, 6,  0, 0, 2, 2, 4, 
+                      0, 1, 0, 2, 3,  0, 1, 0, 1, 6,  0, 0, 0, 4, 2,  0, 0, 0, 3, 3,  0, 0, 1, 0, 2
+    Binary encoding: '000', '000', '000', '010', '010',  '000', '001', '010', '001', '011',  '000', '000', '000', '011', '011',
+                     '000', '000', '000', '011', '011',  '000', '001', '000', '001', '110',  '000', '000', '010', '010', '100', 
+                     '000', '001', '000', '010', '011',  '000', '001', '000', '001', '110',  '000', '000', '000', '100', '010', 
+                     '000', '000', '000', '011', '011',  '000', '000', '001', '000', '010'
+    
 ### Decoding process
-To decode now the the embedded <em>secret</em> there must be some adoptions to the <a href="https://github.com/NOGRAPHY/NOGRAPHY/wiki/Decoder"><code>Decoder</code></a> as well. First if the length of font indexes is lower than five times secret message it raises an error. In the next step a <code>CRTCode Object</code> with all previous determined co-prime numbers is initialize again. For the decoding of the bineary representation detected by the CNN we iterate through the given list and select a sub-list of 5 (each block). We transform these values to it's integer representation and clear codeword of the actual <code>CRTCode Object</code> to avoid possible errors. With the decoding to previous correct set basis for every block we get the string representation back.
+To decode now the the embedded <em>secret text</em> some adoptions to the first <a href="https://github.com/NOGRAPHY/NOGRAPHY/wiki/Decoder"><code>Decoder</code></a> version must be done as well. 
+
+First we check if the length of detected font indexes from the neural network is lower than five times _secret text_. The error correction would fail in that chase, so we raises an error (disscused further in chaper limitations). Following we initialize again a <a href="https://github.com/NOGRAPHY/NOGRAPHY/blob/0896cec9a733b9218517bad4f8071d9d4be033cb/error_correction/CRC.py#L61"><code>CRTCode Object</code></a> is initialized with all co-prime numbers below our codebook size of 8 (1, 2, 3, 5, 7) for correct decoding. For the decoding of the given binary representation detected by the neural network we iterate through the list and select at each iteration a subset of 5 values (equivalent to one block). This block is then converted into its integer representation. After clearing the current codeword values, to avoid unwanted occurring errors, we write the these vaules as new codeword into the <a href="https://github.com/NOGRAPHY/NOGRAPHY/blob/0896cec9a733b9218517bad4f8071d9d4be033cb/error_correction/CRC.py#L61"><code>CRTCode Object</code></a>. 
+
+In the next step a empty <a href="https://github.com/NOGRAPHY/NOGRAPHY/blob/0896cec9a733b9218517bad4f8071d9d4be033cb/error_correction/CRC.py#L244"><code>Message Class Object</code></a> is created. It is then filled with the current codeword decoded to the minimal hamming distance between all possibilities (range - as mentioned in the introduction). This process is done iterative for all detected block until we get the correct string representation back. In this example you can see the succesfully recovered _secret text_ from the encoding process above. 
 
     CNN detected binary representation: '000', '000', '000', '010', '010',  '000', '001', '010', '001', '011',  '000', '000', '000', '011', '011',
                                         '000', '000', '000', '011', '011',  '000', '001', '000', '001', '110',  '000', '000', '010', '010', '100', 
                                         '000', '001', '000', '010', '011',  '000', '001', '000', '001', '110',  '000', '000', '000', '100', '010', 
                                         '000', '000', '000', '011', '011',  '000', '000', '001', '000', '010'
-    Decoded secret with error(s): Hello World
+    converted integer representation:   0, 0, 0, 2, 2,  0, 1, 2, 1, 3,  0, 0, 0, 3, 3,
+                                        0, 0, 0, 3, 3,  0, 1, 0, 1, 6,  0, 0, 2, 2, 4,
+                                        0, 1, 0, 2, 3,  0, 1, 0, 1, 6,  0, 0, 0, 4, 2,
+                                        0, 0, 0, 3, 3,  0, 0, 1, 0, 2
+    Decoded secret with error(s): 'Hello World'
+
+Now even if one transmission error in an _secret text_ block occured, we can succesfully recover this letter as shown below. In some special cases our error correction scheme is also able to correct up to two codeword mistakes. 
 
 **Chinese remainder code (CRC) decoding with error correction example for letter A**
 
-    decoded secret text: A <- 0b1000001 <- 65 <- [0, 2, 2, 0, 2]
+    decoded secret text: A <- 0b1000001 <- 65 <- [0, 1, 2, 0, 2]
 
     codeword with transition error on first index: [0, 1, 2, 0, 2] -> [-2, 1, 2, 0, 2]
     error decode message: A <- 0b1000001 <- 65 <- [-2, 1, 2, 0, 2]
 
 ### Improved Error Correction Capability
-To improve the error correction capability furthermore, the paper refers to a concept of maximum likelihood decoding. We are skipping this concept, because this implementation requires the use of the "distance" function (mentioned in paper) to determine the "nearest" glyph on the font manifold. Since we choose to use random perturbed pixels for each glyph we did not have these function available. Furthermore we did not expect many transmission errors, because our implementation only works on digital generated content (not on printed/scanning like in the paper), where error most likely occour from false neural network classification.   
-
-'TODO' Andreas & Mats schreiben
+To improve the error correction capability furthermore, the paper refers to a concept of maximum likelihood decoding. We are skipping this concept, because this implementation requires the use of the "distance" function (mentioned in paper) to determine the "nearest" glyph on the font manifold. Since we choose to use random perturbed pixels for each glyph we did not have these function available. Furthermore we did not expect many transmission errors, because our implementation only works on digital generated content (not on printed/scanning like in the paper), where error most likely occour from false neural network classification.
