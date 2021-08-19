@@ -1,5 +1,5 @@
 <p>
-The <a href="https://github.com/NOGRAPHY/NOGRAPHY/blob/master/expose/app/decoder/decoder.py"><code>Decoder</code></a> converts a binary representation into an UTF-8 string.
+The <a href="https://github.com/NOGRAPHY/NOGRAPHY/blob/bccfd7bc69f63559855cc14ed69ef68d1f5ab8a2/decoder/decoder.py#L1"><code>Decoder</code></a> converts a binary representation into an UTF-8 string.
 
 This algorithm is the reverse operation of the <a href="https://github.com/NOGRAPHY/NOGRAPHY/wiki/Encoder"><code>Encoder</code></a>.
 
