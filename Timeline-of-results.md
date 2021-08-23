@@ -32,7 +32,7 @@ This page consists of the obtained results of nography.
   </tr>
   <tr>
     <td>Result</td>
-    <td><a href="https://raw.githubusercontent.com/NOGRAPHY/NOGRAPHY/master/doc/wiki/demo_embeddings/20210405/20210405_hobbit_hello_world.png"><img src="https://raw.githubusercontent.com/NOGRAPHY/NOGRAPHY/master/doc/wiki/demo_embeddings/20210405/20210405_hobbit_hello_world.png" title="Hobbit & Hello World" width="150" /></a></td>
+    <td><a href="https://raw.githubusercontent.com/NOGRAPHY/NOGRAPHY/master/doc/wiki/Timeline%20of%20results/Architecture%20using%20existing%20fonts/20210405_hobbit_hello_world.png"><img src="https://raw.githubusercontent.com/NOGRAPHY/NOGRAPHY/master/doc/wiki/Timeline%20of%20results/Architecture%20using%20existing%20fonts/20210405_hobbit_hello_world.png" title="Hobbit & Hello World" width="150" /></a></td>
   </tr>
   <tr>
     <td colspan="2">Exposing secret text</td>
@@ -61,7 +61,7 @@ This page consists of the obtained results of nography.
   </tr>
   <tr>
     <td>Result</td>
-    <td><a href="https://raw.githubusercontent.com/NOGRAPHY/NOGRAPHY/master/doc/wiki/demo_embeddings/20210405/20210405_hobbit_htwg_url.png"><img src="https://raw.githubusercontent.com/NOGRAPHY/NOGRAPHY/master/doc/wiki/demo_embeddings/20210405/20210405_hobbit_htwg_url.png" title="Hobbit & HTWG MSI Link" width="150" /></a></td>
+    <td><a href="https://raw.githubusercontent.com/NOGRAPHY/NOGRAPHY/master/doc/wiki/Timeline%20of%20results/Architecture%20using%20existing%20fonts/20210405_hobbit_htwg_url.png"><img src="https://raw.githubusercontent.com/NOGRAPHY/NOGRAPHY/master/doc/wiki/Timeline%20of%20results/Architecture%20using%20existing%20fonts/20210405_hobbit_htwg_url.png" title="Hobbit & HTWG MSI Link" width="150" /></a></td>
   </tr>
   <tr>
     <td colspan="2">Exposing secret text</td>
@@ -93,7 +93,7 @@ See <a href="https://en.wikipedia.org/wiki/Steganography">here</a>.
   </tr>
   <tr>
     <td>Result</td>
-    <td><a href="https://raw.githubusercontent.com/NOGRAPHY/NOGRAPHY/master/doc/wiki/demo_embeddings/20210405/20210405_lorem_wiki-en.png"><img src="https://raw.githubusercontent.com/NOGRAPHY/NOGRAPHY/master/doc/wiki/demo_embeddings/20210405/20210405_lorem_wiki-en.png" title="Lorem Ipsum & Wiki EN" width="150" /></a></td>
+    <td><a href="https://raw.githubusercontent.com/NOGRAPHY/NOGRAPHY/master/doc/wiki/Timeline%20of%20results/Architecture%20using%20existing%20fonts/20210405_lorem_wiki-en.png"><img src="https://raw.githubusercontent.com/NOGRAPHY/NOGRAPHY/master/doc/wiki/Timeline%20of%20results/Architecture%20using%20existing%20fonts/20210405_lorem_wiki-en.png" title="Lorem Ipsum & Wiki EN" width="150" /></a></td>
   </tr>
   <tr>
     <td colspan="2">Exposing secret text</td>
@@ -126,7 +126,7 @@ See <a href="https://en.wikipedia.org/wiki/Steganography">here</a>.
   </tr>
   <tr>
     <td>Result</td>
-    <td><a href="https://raw.githubusercontent.com/NOGRAPHY/NOGRAPHY/master/doc/wiki/demo_embeddings/20210405/20210405_random-de_github.png"><img src="https://raw.githubusercontent.com/NOGRAPHY/NOGRAPHY/master/doc/wiki/demo_embeddings/20210405/20210405_random-de_github.png" title="German dummy text & nography Repository" width="150" /></a></td>
+    <td><a href="https://raw.githubusercontent.com/NOGRAPHY/NOGRAPHY/master/doc/wiki/Timeline%20of%20results/Architecture%20using%20existing%20fonts/20210405_random-de_github.png"><img src="https://raw.githubusercontent.com/NOGRAPHY/NOGRAPHY/master/doc/wiki/Timeline%20of%20results/Architecture%20using%20existing%20fonts/20210405_random-de_github.png" title="German dummy text & nography Repository" width="150" /></a></td>
   </tr>
   <tr>
     <td colspan="2">Exposing secret text</td>
@@ -159,7 +159,7 @@ See <a href="https://en.wikipedia.org/wiki/Steganography">here</a>.
   </tr>
   <tr>
     <td>Result</td>
-    <td><a href="https://raw.githubusercontent.com/NOGRAPHY/NOGRAPHY/master/doc/wiki/demo_embeddings/20210405/20210405_wiki-de_wiki-en.png"><img src="https://raw.githubusercontent.com/NOGRAPHY/NOGRAPHY/master/doc/wiki/demo_embeddings/20210405/20210405_wiki-de_wiki-en.png" title="Wikipedia DE & Wikipedia EN" width="150" /></a></td>
+    <td><a href="https://raw.githubusercontent.com/NOGRAPHY/NOGRAPHY/master/doc/wiki/Timeline%20of%20results/Architecture%20using%20existing%20fonts/20210405_wiki-de_wiki-en.png"><img src="https://raw.githubusercontent.com/NOGRAPHY/NOGRAPHY/master/doc/wiki/Timeline%20of%20results/Architecture%20using%20existing%20fonts/20210405_wiki-de_wiki-en.png" title="Wikipedia DE & Wikipedia EN" width="150" /></a></td>
   </tr>
   <tr>
     <td colspan="2">Exposing secret text</td>
@@ -173,4 +173,31 @@ See <a href="https://en.wikipedia.org/wiki/Steganography">here</a>.
 
 ### Architecture using perturbed glyphs
 
-Lorem Ipsum
+#### Hobbit & Hello World
+
+<table>
+<tbody>
+  <tr>
+    <td colspan="2">Embedding secret text</td>
+  </tr>
+  <tr>
+    <td>Secret text</td>
+    <td><code>Hello World</code></td>
+  </tr>
+  <tr>
+    <td>Dummy text</td>
+    <td><code>In a hole in the ground there lived a hobbit. Not a nasty, dirty, wet hole, filled with the ends of worms and an oozy smell, nor yet a dry, bare, sandy hole with nothing in it to sit down on or to eat: it was a hobbit-hole, and that means comfort.</code></td>
+  </tr>
+  <tr>
+    <td>Result</td>
+    <td><a href=""><img src="" title="Hobbit & Hello World" width="150" /></a></td>
+  </tr>
+  <tr>
+    <td colspan="2">Exposing secret text</td>
+  </tr>
+  <tr>
+    <td>Exposed message</td>
+    <td><code></code></td>
+  </tr>
+</tbody>
+</table>
