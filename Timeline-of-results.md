@@ -1,4 +1,4 @@
-# Overview
+## Overview
 
 This page consists of the obtained results of nography.
 
@@ -9,9 +9,9 @@ This page consists of the obtained results of nography.
   * [German dummy text & nography Repository](#german-dummy-text--nography-repository)
   * [Wikipedia DE & Wikipedia EN](#wikipedia-de--wikipedia-en)
 
-# Timeline
+## Timeline
 
-## Mo 5. Apr 2021
+### Mo 5. Apr 2021
 
 #### Hobbit & Hello World
 
@@ -38,10 +38,6 @@ This page consists of the obtained results of nography.
   <tr>
     <td>Exposed message</td>
     <td><code>Hello World</code></td>
-  </tr>
-  <tr>
-    <td>Confidence of exposed message</td>
-    <td>Median: 100.0%<br>Mean: 98.78%<br>Minimum: 87.67%<br>Maximum: 100.0%</td>
   </tr>
 </tbody>
 </table>
@@ -71,10 +67,6 @@ This page consists of the obtained results of nography.
   <tr>
     <td>Exposed message</td>
     <td><code> (ttps://www.htwg-konstanz.de/master/informatik/uebersicht/</code></td>
-  </tr>
-  <tr>
-    <td>Confidence of exposed message</td>
-    <td>Median: 100.0%<br>Mean: 98.48%<br>Minimum: 57.36%<br>Maximum: 100.0%</td>
   </tr>
 </tbody>
 </table>
@@ -107,10 +99,6 @@ See <a href="https://en.wikipedia.org/wiki/Steganography">here</a>.
   <tr>
     <td>Exposed message</td>
     <td><code>Steganography (/ˌstɛɡəˈnɒɡrəfi/ STEG-ə-NOG-rə-fee) is the practice of concealing a message within another message or a physical object. In computing/electronic contexts, a computer file, message, image, or video is concealed within another file, message, image, or video. The word steganography comes from Greek steganographia, which combines the words steganós (στεγανός), meaning "covered or concealed", and -graphia (γραφή) meaning "</code></td>
-  </tr>
-  <tr>
-    <td>Confidence of exposed message</td>
-    <td>Median: 100.0%<br>Mean: 98.76%<br>Minimum: 67.85%<br>Maximum: 100.0%</td>
   </tr>
 </tbody>
 </table>
@@ -145,10 +133,6 @@ See <a href="https://en.wikipedia.org/wiki/Steganography">here</a>.
     <td>Exposed message</td>
     <td>Not all characters were recognized correctly</td>
   </tr>
-  <tr>
-    <td>Confidence of exposed message</td>
-    <td> - </td>
-  </tr>
 </tbody>
 </table>
 
@@ -181,10 +165,6 @@ See <a href="https://en.wikipedia.org/wiki/Steganography">here</a>.
   <tr>
     <td>Exposed message</td>
     <td>Not all characters were recognized correctly</td>
-  </tr>
-  <tr>
-    <td>Confidence of exposed message</td>
-    <td> - </td>
   </tr>
 </tbody>
 </table>
