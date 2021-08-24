@@ -190,14 +190,76 @@ See <a href="https://en.wikipedia.org/wiki/Steganography">here</a>.
   </tr>
   <tr>
     <td>Result</td>
-    <td><a href=""><img src="" title="Hobbit & Hello World" width="150" /></a></td>
+    <td><a href="images/Timeline_of_results/Architecture_using_perturbed_glyphs/"><img src="images/Timeline_of_results/Architecture_using_perturbed_glyphs/" width="150" /></a></td>
   </tr>
   <tr>
     <td colspan="2">Exposing secret text</td>
   </tr>
   <tr>
     <td>Exposed message</td>
-    <td><code></code></td>
+    <td><code>Hello World</code></td>
+  </tr>
+</tbody>
+</table>
+
+#### Hobbit & HTWG MSI link
+
+
+<table>
+<tbody>
+  <tr>
+    <td colspan="2">Embedding secret text</td>
+  </tr>
+  <tr>
+    <td>Secret text</td>
+    <td><code>https://www.htwg-konstanz.de/master/informatik/uebersicht/</code></td>
+  </tr>
+  <tr>
+    <td>Dummy text</td>
+    <td><code>In a hole in the ground there lived a hobbit. Not a nasty, dirty, wet hole, filled with the ends of worms and an oozy smell, nor yet a dry, bare, sandy hole with nothing in it to sit down on or to eat: it was a hobbit-hole, and that means comfort. It had a perfectly round door like a porthole, painted green, with a shiny yellow brass knob in the exact middle.</code></td>
+  </tr>
+  <tr>
+    <td>Result</td>
+    <td><a href="images/Timeline_of_results/Architecture_using_perturbed_glyphs/hobbit_htwg_url.png"><img src="images/Timeline_of_results/Architecture_using_perturbed_glyphs/hobbit_htwg_url.png" width="150" /></a></td>
+  </tr>
+  <tr>
+    <td colspan="2">Exposing secret text</td>
+  </tr>
+  <tr>
+    <td>Exposed message</td>
+    <td><code>https://www.htwg-konstanz.de/master/informati//uebersic</code></td>
+  </tr>
+</tbody>
+</table>
+
+#### Lorem Ipsum & Wikipedia EN
+
+<table>
+<tbody>
+  <tr>
+    <td colspan="2">Embedding secret text</td>
+  </tr>
+  <tr>
+    <td>Secret text</td>
+    <td><code>Steganography (/ˌstɛɡəˈnɒɡrəfi/ STEG-ə-NOG-rə-fee) is the practice of concealing a message within another message or a physical object. In computing/electronic contexts, a computer file, message, image, or video is concealed within another file, message, image, or video.</code>
+  <br><br>
+  See <a href="https://en.wikipedia.org/wiki/Steganography">here</a>.
+  </td>
+  </tr>
+  <tr>
+    <td>Dummy text</td>
+    <td><code>Lorem Ipsum [...]</code></td>
+  </tr>
+  <tr>
+    <td>Result</td>
+    <td><a href="images/Timeline_of_results/Architecture_using_perturbed_glyphs/lorem_wiki-en.png"><img src="images/Timeline_of_results/Architecture_using_perturbed_glyphs/lorem_wiki-en.png" width="150" /></a></td>
+  </tr>
+  <tr>
+    <td colspan="2">Exposing secret text</td>
+  </tr>
+  <tr>
+    <td>Exposed message</td>
+    <td>Exposing the secret went wrong.</td>
   </tr>
 </tbody>
 </table>
