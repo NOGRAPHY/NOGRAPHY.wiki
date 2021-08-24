@@ -1,6 +1,6 @@
-4## Overview
+## Overview
 
-This page consists of the obtained results of nography.
+This page consists of the obtained results of NOGRAPHY.
 
 * [Architecture using existing fonts](#Architecture-using-existing-fonts)
   * [Hobbit & Hello World](#hobbit--hello-world)
@@ -9,7 +9,9 @@ This page consists of the obtained results of nography.
   * [German dummy text & repository link](#german-dummy-text--repository-link)
   * [Wikipedia DE & Wikipedia EN](#wikipedia-de--wikipedia-en)
 * [Architecture using perturbed glyphs](#Architecture-using-perturbed-glyphs)
-  * Lorem Ipsum
+  * [Hobbit & Hello World](#hobbit--hello-world-1)
+  * [Hobbit & HTWG MSI link](#hobbit--htwg-msi-link-1)
+  * [Lorem Ipsum & Wikipedia EN](#lorem-ipsum--wikipedia-en-1)
 
 ## Timeline
 
@@ -126,7 +128,7 @@ See <a href="https://en.wikipedia.org/wiki/Steganography">here</a>.
   </tr>
   <tr>
     <td>Result</td>
-    <td><a href="images/Timeline_of_results/Architecture_using_existing_fonts/20210405_random-de_github.png"><img src="images/Timeline_of_results/Architecture_using_existing_fonts/20210405_random-de_github.png" title="German dummy text & nography Repository" width="150" /></a></td>
+    <td><a href="images/Timeline_of_results/Architecture_using_existing_fonts/20210405_random-de_github.png"><img src="images/Timeline_of_results/Architecture_using_existing_fonts/20210405_random-de_github.png" width="150" /></a></td>
   </tr>
   <tr>
     <td colspan="2">Exposing secret text</td>
@@ -190,7 +192,7 @@ See <a href="https://en.wikipedia.org/wiki/Steganography">here</a>.
   </tr>
   <tr>
     <td>Result</td>
-    <td><a href="images/Timeline_of_results/Architecture_using_perturbed_glyphs/"><img src="images/Timeline_of_results/Architecture_using_perturbed_glyphs/" width="150" /></a></td>
+    <td><a href="images/Timeline_of_results/Architecture_using_perturbed_glyphs/hobbit_hello_world.png"><img src="images/Timeline_of_results/Architecture_using_perturbed_glyphs/hobbit_htwg_url.png" width="150" /></a></td>
   </tr>
   <tr>
     <td colspan="2">Exposing secret text</td>
