@@ -15,7 +15,7 @@ This page consists of the obtained results of NOGRAPHY.
 
 ## Timeline
 
-### Architecture using existing fonts
+### Milestone I: architecture using existing fonts
 
 #### Hobbit & Hello World
 
