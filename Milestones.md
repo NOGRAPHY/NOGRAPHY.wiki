@@ -173,7 +173,7 @@ See <a href="https://en.wikipedia.org/wiki/Steganography">here</a>.
 </tbody>
 </table>
 
-### Architecture using perturbed glyphs
+### Milestone II: architecture using perturbed glyphs
 
 #### Hobbit & Hello World
 
