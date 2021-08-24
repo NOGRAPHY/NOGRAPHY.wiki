@@ -2,13 +2,13 @@
 
 This page consists of the obtained results of NOGRAPHY.
 
-* [Architecture using existing fonts](#Architecture-using-existing-fonts)
+* [Milestone I: architecture using existing fonts](#Architecture-using-existing-fonts)
   * [Hobbit & Hello World](#hobbit--hello-world)
   * [Hobbit & HTWG MSI link](#hobbit--htwg-msi-link)
   * [Lorem Ipsum & Wikipedia EN](#lorem-ipsum--wikipedia-en)
   * [German dummy text & repository link](#german-dummy-text--repository-link)
   * [Wikipedia DE & Wikipedia EN](#wikipedia-de--wikipedia-en)
-* [Architecture using perturbed glyphs](#Architecture-using-perturbed-glyphs)
+* [Milestone II: architecture using perturbed glyphs](#Architecture-using-perturbed-glyphs)
   * [Hobbit & Hello World](#hobbit--hello-world-1)
   * [Hobbit & HTWG MSI link](#hobbit--htwg-msi-link-1)
   * [Lorem Ipsum & Wikipedia EN](#lorem-ipsum--wikipedia-en-1)
