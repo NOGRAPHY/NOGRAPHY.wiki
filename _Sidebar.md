@@ -28,7 +28,7 @@
         </ul>
     </li>
     <li><a href="https://github.com/NOGRAPHY/NOGRAPHY/wiki/Limitations">Limitations</a></li>
-    <li><a href="https://github.com/NOGRAPHY/NOGRAPHY/wiki/Timeline-of-results">Timeline of results</a></li>
+    <li><a href="https://github.com/NOGRAPHY/NOGRAPHY/wiki/Milestones">Milestones</a></li>
     <li><a href="https://github.com/NOGRAPHY/NOGRAPHY/wiki/Outlook">Outlook</a></li>
     <li><a href="https://github.com/NOGRAPHY/NOGRAPHY/wiki/Acknowledgements">Acknowledgements</a></li>
 </ol>
