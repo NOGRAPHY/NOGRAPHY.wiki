@@ -1,5 +1,5 @@
 <p align="center" id="embedding-diagram">
-<img src="https://raw.githubusercontent.com/NOGRAPHY/NOGRAPHY/master/doc/wiki/Embedding/embedding_diagram.png">
+<img src="images/Embedding/embedding_diagram.png">
 <br>
 Figure 1. The conceptual procedure of embedding a <em>secret text</em> into a <em>dummy text</em>.
 </p>
@@ -18,8 +18,8 @@ The <em>codebook</em> is a lookup table which maps the binary representation of 
 </p>
 
 <p align="center">
-<a href="https://raw.githubusercontent.com/NOGRAPHY/NOGRAPHY/master/doc/wiki/Embedding/Hobbit_HelloWorld_existing_fonts_bw.png">
-<img src="https://raw.githubusercontent.com/NOGRAPHY/NOGRAPHY/master/doc/wiki/Embedding/Hobbit_HelloWorld_existing_fonts_bw.png"/>
+<a href="images/Embedding/Hobbit_HelloWorld_existing_fonts_bw.png">
+<img src="images/Embedding/Hobbit_HelloWorld_existing_fonts_bw.png"/>
 </a>
 <br>
 Figure 2. Resulting image of the embedding procedure.
@@ -32,8 +32,8 @@ Looking at the image in a closer manner this gets obvious. To illustrate where t
 </p>
 
 <p align="center">
-<a href="https://raw.githubusercontent.com/NOGRAPHY/NOGRAPHY/master/doc/wiki/Embedding/Hobbit_HelloWorld_existing_fonts_colored.png">
-<img src="https://raw.githubusercontent.com/NOGRAPHY/NOGRAPHY/master/doc/wiki/Embedding/Hobbit_HelloWorld_existing_fonts_colored.png"/>
+<a href="images/Embedding/Hobbit_HelloWorld_existing_fonts_colored.png">
+<img src="images/Embedding/Hobbit_HelloWorld_existing_fonts_colored.png"/>
 </a>
 <br>
 Figure 3. Resulting image of the embedding procedure, with colored glpyhs, to represent where the <em>secret text</em> is embedded.

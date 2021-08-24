@@ -1,5 +1,5 @@
 <p align="center" id="embedding-diagram">
-<img src="https://raw.githubusercontent.com/NOGRAPHY/NOGRAPHY/master/doc/wiki/Exposing/exposing_diagram.png">
+<img src="images/Exposing/exposing_diagram.png">
 <br>
 Figure 1. The conceptual procedure of exposing a <em>secret text</em> out of an image with an embedded text.
 </p>
@@ -20,14 +20,10 @@ The <code>OCR</code> module takes the <em>embedded text</em> as PNG or PDF and r
 <table>
     <tr>
         <td>
-            <a href="https://raw.githubusercontent.com/NOGRAPHY/NOGRAPHY/master/doc/wiki/Exposing/ocr_boxes.png">
-            <img src="https://raw.githubusercontent.com/NOGRAPHY/NOGRAPHY/master/doc/wiki/Exposing/ocr_boxes.png" width="300" height="300">
-            </a>
+            <img src="images/Exposing/ocr_boxes.png" width="300" height="300">
         </td>
         <td>
-            <a href="https://raw.githubusercontent.com/NOGRAPHY/NOGRAPHY/master/doc/wiki/Exposing/ocr_glyphs.png">
-            <img src="https://raw.githubusercontent.com/NOGRAPHY/NOGRAPHY/master/doc/wiki/Exposing/ocr_glyphs.png" width="300" height="300">
-            </a>
+            <img src="images/Exposing/ocr_glyphs.png" width="300" height="300">
         </td>
     </tr>
 </table>

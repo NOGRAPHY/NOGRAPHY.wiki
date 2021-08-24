@@ -1,4 +1,4 @@
-## Overview
+4## Overview
 
 This page consists of the obtained results of nography.
 
@@ -32,7 +32,7 @@ This page consists of the obtained results of nography.
   </tr>
   <tr>
     <td>Result</td>
-    <td><a href="https://raw.githubusercontent.com/NOGRAPHY/NOGRAPHY/master/doc/wiki/Timeline%20of%20results/Architecture%20using%20existing%20fonts/20210405_hobbit_hello_world.png"><img src="https://raw.githubusercontent.com/NOGRAPHY/NOGRAPHY/master/doc/wiki/Timeline%20of%20results/Architecture%20using%20existing%20fonts/20210405_hobbit_hello_world.png" title="Hobbit & Hello World" width="150" /></a></td>
+    <td><a href="images/Timeline_of_results/Architecture_using_existing_fonts/20210405_hobbit_hello_world.png"><img src="images/Timeline_of_results/Architecture_using_existing_fonts/20210405_hobbit_hello_world.png" title="Hobbit & Hello World" width="150" /></a></td>
   </tr>
   <tr>
     <td colspan="2">Exposing secret text</td>
@@ -61,7 +61,7 @@ This page consists of the obtained results of nography.
   </tr>
   <tr>
     <td>Result</td>
-    <td><a href="https://raw.githubusercontent.com/NOGRAPHY/NOGRAPHY/master/doc/wiki/Timeline%20of%20results/Architecture%20using%20existing%20fonts/20210405_hobbit_htwg_url.png"><img src="https://raw.githubusercontent.com/NOGRAPHY/NOGRAPHY/master/doc/wiki/Timeline%20of%20results/Architecture%20using%20existing%20fonts/20210405_hobbit_htwg_url.png" title="Hobbit & HTWG MSI Link" width="150" /></a></td>
+    <td><a href="images/Timeline_of_results/Architecture_using_existing_fonts/20210405_hobbit_htwg_url.png"><img src="images/Timeline_of_results/Architecture_using_existing_fonts/20210405_hobbit_htwg_url.png" title="Hobbit & HTWG MSI Link" width="150" /></a></td>
   </tr>
   <tr>
     <td colspan="2">Exposing secret text</td>
@@ -93,7 +93,7 @@ See <a href="https://en.wikipedia.org/wiki/Steganography">here</a>.
   </tr>
   <tr>
     <td>Result</td>
-    <td><a href="https://raw.githubusercontent.com/NOGRAPHY/NOGRAPHY/master/doc/wiki/Timeline%20of%20results/Architecture%20using%20existing%20fonts/20210405_lorem_wiki-en.png"><img src="https://raw.githubusercontent.com/NOGRAPHY/NOGRAPHY/master/doc/wiki/Timeline%20of%20results/Architecture%20using%20existing%20fonts/20210405_lorem_wiki-en.png" title="Lorem Ipsum & Wiki EN" width="150" /></a></td>
+    <td><a href="images/Timeline_of_results/Architecture_using_existing_fonts/20210405_lorem_wiki-en.png"><img src="images/Timeline_of_results/Architecture_using_existing_fonts/20210405_lorem_wiki-en.png" title="Lorem Ipsum & Wiki EN" width="150" /></a></td>
   </tr>
   <tr>
     <td colspan="2">Exposing secret text</td>
@@ -126,7 +126,7 @@ See <a href="https://en.wikipedia.org/wiki/Steganography">here</a>.
   </tr>
   <tr>
     <td>Result</td>
-    <td><a href="https://raw.githubusercontent.com/NOGRAPHY/NOGRAPHY/master/doc/wiki/Timeline%20of%20results/Architecture%20using%20existing%20fonts/20210405_random-de_github.png"><img src="https://raw.githubusercontent.com/NOGRAPHY/NOGRAPHY/master/doc/wiki/Timeline%20of%20results/Architecture%20using%20existing%20fonts/20210405_random-de_github.png" title="German dummy text & nography Repository" width="150" /></a></td>
+    <td><a href="images/Timeline_of_results/Architecture_using_existing_fonts/20210405_random-de_github.png"><img src="images/Timeline_of_results/Architecture_using_existing_fonts/20210405_random-de_github.png" title="German dummy text & nography Repository" width="150" /></a></td>
   </tr>
   <tr>
     <td colspan="2">Exposing secret text</td>
@@ -159,7 +159,7 @@ See <a href="https://en.wikipedia.org/wiki/Steganography">here</a>.
   </tr>
   <tr>
     <td>Result</td>
-    <td><a href="https://raw.githubusercontent.com/NOGRAPHY/NOGRAPHY/master/doc/wiki/Timeline%20of%20results/Architecture%20using%20existing%20fonts/20210405_wiki-de_wiki-en.png"><img src="https://raw.githubusercontent.com/NOGRAPHY/NOGRAPHY/master/doc/wiki/Timeline%20of%20results/Architecture%20using%20existing%20fonts/20210405_wiki-de_wiki-en.png" title="Wikipedia DE & Wikipedia EN" width="150" /></a></td>
+    <td><a href="images/Timeline_of_results/Architecture_using_existing_fonts/20210405_wiki-de_wiki-en.png"><img src="images/Timeline_of_results/Architecture_using_existing_fonts/20210405_wiki-de_wiki-en.png" title="Wikipedia DE & Wikipedia EN" width="150" /></a></td>
   </tr>
   <tr>
     <td colspan="2">Exposing secret text</td>

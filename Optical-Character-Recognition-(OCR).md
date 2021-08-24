@@ -10,7 +10,7 @@ The creation of separate images for each letter requires to find the correct pos
 This is also possible with pytesseract but unfortunately some errors occurred. 
 
 <p align="center">
-<img src="https://raw.githubusercontent.com/NOGRAPHY/NOGRAPHY/master/doc/wiki/ocr/pytesseract_error.png">
+<img src="images/OCR/pytesseract_error.png">
 <br>
 Figure 1. First OCR attempt.
 </p>
@@ -21,7 +21,7 @@ Tesserocr is another wrapper for tesseract, but its functions are more convenien
 After some tinkering we were able to create the following picture.
 
 <p align="center">
-<img src="https://raw.githubusercontent.com/NOGRAPHY/NOGRAPHY/master/doc/wiki/ocr/tesserocr_result.png">
+<img src="images/OCR/tesserocr_result.png">
 <br>
 Figure 2. Second OCR attempt.
 </p>
@@ -31,7 +31,7 @@ If this step does not throw an error, we iterate over the boxes and only process
 By default, the whitelist only contains A-Z and a-z, all other symbols are ignored.
 
 <p align="center">
-<img src="https://raw.githubusercontent.com/NOGRAPHY/NOGRAPHY/master/doc/wiki/ocr/OCR_whitelist_example.png">
+<img src="images/OCR/OCR_whitelist_example.png">
 <br>
 Figure 3. Boxes with whitelist.
 </p>

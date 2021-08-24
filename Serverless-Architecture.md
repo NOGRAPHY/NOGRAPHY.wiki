@@ -17,7 +17,7 @@ On the other hand, there are some disadvantages:
 ## How is application is structured?
 
 <p align="center">
-<img src="https://raw.githubusercontent.com/NOGRAPHY/NOGRAPHY/master/doc/wiki/Serverless%20Architecture/serverless_architecture.png">
+<img src="images/Serverless_Architecture/serverless_architecture.png">
 <br>
 Figure 1. The AWS Cloud Services Amplify, API Gateway and Lambda are used to build a serverless backend.
 </p>

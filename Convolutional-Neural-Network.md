@@ -11,7 +11,7 @@ The dataset derives from the tool [`glyph_perturber.py`](https://github.com/NOGR
 Again we use the capabilities of [ImageDataGenerator](https://www.tensorflow.org/api_docs/python/tf/keras/preprocessing/image/ImageDataGenerator) and [imgaug](https://github.com/aleju/imgaug) to augment the dataset and to counter the small dataset size.
 
 <p align="center">
-<img src="https://raw.githubusercontent.com/NOGRAPHY/NOGRAPHY/master/doc/wiki/CNN/pertubed_glphys/augmented_training_data.png" width="250">
+<img src="images/CNN/pertubed_glphys/augmented_training_data.png" width="250">
 <br>
 Figure 1. Excerpt of the augmented training data.
 </p>
@@ -30,7 +30,7 @@ The course shows how to design and train a neural network to distinguish the [MN
 This use case is quite similar to ours, so it seemed adequate for this project.
 
 <p align="center">
-<img src="https://raw.githubusercontent.com/NOGRAPHY/NOGRAPHY/master/doc/wiki/CNN/pertubed_glphys/model_graph.png" width="600">
+<img src="images/CNN/pertubed_glphys/model_graph.png" width="600">
 <br>
 Figure 2. Visualisation of the implemented model. Graph was generated using <a href="https://arxiv.org/abs/1902.04394">Net2Vis</a>.
 </p>
@@ -50,7 +50,7 @@ The model was trained 500 epochs using [Adam](https://keras.io/api/optimizers/ad
 Training the model took about 35 minutes.
 
 <p align="center">
-<img src="https://raw.githubusercontent.com/NOGRAPHY/NOGRAPHY/master/doc/wiki/CNN/pertubed_glphys/confusion_matrix.png">
+<img src="images/CNN/pertubed_glphys/confusion_matrix.png">
 <br>
 Figure 3. Resulting confusion matrix of the trained model evaluated on randomly generated perturbed glyphs.
 </p>

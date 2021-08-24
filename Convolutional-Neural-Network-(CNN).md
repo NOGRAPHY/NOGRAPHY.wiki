@@ -27,7 +27,7 @@ Because of the small dataset size image augmentation is suggested for the traini
 * Gaussian blur whose standard deviation is uniformly distributed between 0 (no blur) and 3px.
 * Gaussian noise with 0 mean and standard deviation 3.
 <p align="center">
-<img src="https://github.com/NOGRAPHY/NOGRAPHY/blob/master/doc/wiki/CNN/existing_fonts/model_per_glyph/single_model_glyph_aug.png"  width="400">
+<img src="images/CNN/existing_fonts/model_per_glyph/augmented_training_data.png" width="400">
 <br>
 Figure 1. Augmentation of images during training preprocess.
 </p>
@@ -46,7 +46,7 @@ max-pooling of 2x2 and a second fully connected neural network with 2 layers. Fo
 * Fully Connected Layer 2 (9 neurons)
 
 <p align="center">
-<img src="https://github.com/NOGRAPHY/NOGRAPHY/blob/master/doc/wiki/CNN/existing_fonts/model_per_glyph/graph.png?raw=true">
+<img src="images/CNN/existing_fonts/model_per_glyph/model_per_glyph_graph.png">
 <br>
 Figure 2. Visualisation of the implemented <em>model per glyph</em> approach. Graph was generated using <a href="https://arxiv.org/abs/1902.04394">Net2Vis</a>.
 </p>
@@ -60,7 +60,7 @@ These images were preprocessed (i.e. randomly augmented) during the training pro
  
 In the next figure the confusion matrix for the letter 'A' is exemplary shown. It shows the true and predicted labels of the single glyphs. A diagonal 'line' similar to an identity matrix would depict a perfect outcome. The ratio from correctly predicted to real glyphs lies here by 500/500 or 100%.
 <p align="center">
-<img src="https://github.com/NOGRAPHY/NOGRAPHY/blob/master/doc/wiki/CNN/existing_fonts/model_per_glyph/single_model_glyph_cm.png?raw=true"  width="600">
+<img src="images/CNN/existing_fonts/model_per_glyph/confusion_matrix.png"  width="600">
 <br>
 Figure 3. Confusion matrix of the letter 'A' evaluated on randomly augmented glyphs.
 </p>
@@ -85,7 +85,7 @@ Similarly to the first approach, the dataset needs to be augmented to counter th
 The used augmentations can be found [here](https://github.com/NOGRAPHY/NOGRAPHY/blob/v0.1/cnn/single_model/training_regimen/train_cnn_single_model.ipynb) under the chapter 'Augmentation'.
 
 <p align="center">
-<img src="https://raw.githubusercontent.com/NOGRAPHY/NOGRAPHY/master/doc/wiki/CNN/existing_fonts/single_model/augmented_training_data.png" width="250">
+<img src="images/CNN/existing_fonts/single_model/augmented_training_data.png" width="250">
 <br>
 Figure 4. Excerpt of the augmented training data.
 </p>
@@ -97,7 +97,7 @@ The architecture here is the same as in the [FontCode paper](https://arxiv.org/a
 However rather than having 12 output-neurons, this model only has 9. This is because we have 8 different fonts in the [codebook](https://github.com/NOGRAPHY/NOGRAPHY/blob/v0.1/embedder/embedder.py#L5) and one default font, which doesn't contain any embedded information.
 
 <p align="center">
-<img src="https://raw.githubusercontent.com/NOGRAPHY/NOGRAPHY/master/doc/wiki/CNN/existing_fonts/single_model/single_model_graph.png" width="600">
+<img src="images/CNN/existing_fonts/single_model/single_model_graph.png" width="600">
 <br>
 Figure 5. Visualisation of the implemented <em>single model</em> approach. Graph was generated using <a href="https://arxiv.org/abs/1902.04394">Net2Vis</a>.
 </p>
@@ -115,7 +115,7 @@ The model was trained 100 epochs using [Adam](https://keras.io/api/optimizers/ad
 Training the model took about 7 minutes.
 
 <p align="center">
-<img src="https://raw.githubusercontent.com/NOGRAPHY/NOGRAPHY/master/doc/wiki/CNN/existing_fonts/single_model/confusion_matrix.png">
+<img src="images/CNN/existing_fonts/single_model/confusion_matrix.png">
 <br>
 Figure 6. Resulting confusion matrix of the trained model evaluated on randomly generated glyphs.
 </p>

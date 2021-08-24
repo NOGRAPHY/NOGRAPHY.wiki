@@ -13,7 +13,7 @@ to tackle the problem of generating perturbed fonts in an easier way.
 ## Structure of glyphs
 
 <p align="center">
-<img src="https://raw.githubusercontent.com/NOGRAPHY/NOGRAPHY/master/doc/wiki/Perturbed%20glyphs/fontforge_glyph_n.png"/>
+<img src="images/Perturbed_glyphs/fontforge_glyph_n.png"/>
 <br>
 Figure 1. The glyph N of the font <a href="https://github.com/liberationfonts/liberation-fonts/releases/tag/2.1.4">Liberation Serif</a> displayed using <a href="https://fontforge.org/">FontForge</a>.
 </p>
@@ -32,7 +32,7 @@ The random number in which the points of the glyphs get moved in its coordinates
 This distribution was selected by testing empirically.
 
 <p align="center">
-<img src="https://raw.githubusercontent.com/NOGRAPHY/NOGRAPHY/master/doc/wiki/Perturbed%20glyphs/pertubed_glyph_n_comparison.png"/>
+<img src="images/Perturbed_glyphs/pertubed_glyph_n_comparison.png"/>
 <br>
 Figure 2. Comparison of four differently perturbed glyphs of the same letter N.
 </p>
@@ -41,7 +41,7 @@ Figure 2 shows a comparison of four differently perturbed glyphs of the same let
 Other than that, it is rather hard to spot the perturbed points of the glyph.
 
 <p align="center">
-<img src="https://raw.githubusercontent.com/NOGRAPHY/NOGRAPHY/master/doc/wiki/Perturbed%20glyphs/perturbing_glyph_n.gif"/>
+<img src="images/Perturbed_glyphs/perturbing_glyph_n.gif"/>
 <br>
 Figure 3. Animated illustration of the perturbed glyphs.
 </p>
@@ -56,7 +56,7 @@ The tool yields for every perturbed font a TrueType-Font file.
 To minimize the effort of generating training data for the CNN for later, this tool also is capable of generating it on runtime.
 
 <p align="center">
-<img src="https://raw.githubusercontent.com/NOGRAPHY/NOGRAPHY/master/doc/wiki/Perturbed%20glyphs/train_data.png" height="350" />
+<img src="images/Perturbed_glyphs/train_data.png" height="350" />
 <br>
 Figure 4. Generated training data images in different resolutions.
 </p>
