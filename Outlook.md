@@ -6,6 +6,5 @@ Our interpretation resulted in an implementation of a web-application to hide an
 * With adoptions to the glyph perturbation, like greater changes to the anchor points printing on paper and retrieving the secret information back could be accomplished. This could be done using specified weights for each perturbed font. Another way could be leveraging font interpolation.
 * At the moment we output our encoded message as text in an image. With some changes it would be possible to instead generate a PDF file. That would solve the compression problem which occurs on pixel-based images and corrupts our detection process. 
 
-
-'TODO' Jeder dem etwas einfällt
-Brainstroming: Verbesserungen Embedder/Exposer (Spreading), Anwendungsmöglichkeit (Unterkapitel), Checksum um korrektheit der secret message zu erkennen
+[comment]: <> ('TODO' Jeder dem etwas einfällt)
+[comment]: <> (Brainstroming: Verbesserungen Embedder/Exposer &#40;Spreading&#41;, Anwendungsmöglichkeit &#40;Unterkapitel&#41;, Checksum um korrektheit der secret message zu erkennen)
