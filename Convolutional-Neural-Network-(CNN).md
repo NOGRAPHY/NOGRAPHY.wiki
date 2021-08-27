@@ -58,7 +58,7 @@ For the network training the image data from [this directory](https://github.com
 
 These images were preprocessed (i.e. randomly augmented) during the training process using the [ImageDataGenerator](https://www.tensorflow.org/api_docs/python/tf/keras/preprocessing/image/ImageDataGenerator) and [imgaug](https://github.com/aleju/imgaug) as mentioned before (shown in figure 1).
  
-In the next figure the confusion matrix for the letter 'A' is exemplary shown. It shows the true and predicted labels of the single glyphs. A diagonal 'line' similar to an identity matrix would depict a perfect outcome. The ratio from correctly predicted to real glyphs lies here by 500/500 or 100%.
+In the next figure the confusion matrix for the letter 'A' is exemplary shown. It shows the true and predicted labels of the single glyphs. A diagonal 'line' similar to an identity matrix would depict a perfect outcome. The ratio from correctly predicted to real glyphs lies here by 500/500 or 100% with a complete training duration of approx. 2-3 minutes per model.
 <p align="center">
 <img src="images/CNN/existing_fonts/model_per_glyph/confusion_matrix.png"  width="600">
 <br>
