@@ -4,12 +4,12 @@ To illustrate the functionality, we'll demonstrate it using the following string
     string:                 Hello World
     binary representation:  01001000 01100101 01101100 01101100 01101111 00100000 01010111 01101111 01110010 01101100 01100100
 
-This figure shows the UTF-8 binary representation of the string <code>"Hello World"</code>.
+This figure shows the UTF-8 binary representation of the string <code>Hello World</code>.
 
 To understand how the <code>Encoder</code> works, we'll need to look into the <a href="https://github.com/NOGRAPHY/NOGRAPHY/blob/v0.1/embedder/embedder.py#L5"><em>codebook</em></a> as well.
 It maps an index to an already existing font, with it's name and an optionally chosen color representation. The <code>Embedder</code> will then take the binary representation and use the <em>codebook</em>-mapping to embed a binary integer into the <em>dummy text</em>.
 
-The binary representation of the string <code>"Hello World"</code> shown above needs to be split into chunks, so that every chunk of a binary number can get embedded into a single glyph of the <em>dummy text</em>.
+The binary representation of the string <code>Hello World</code> shown above needs to be split into chunks, so that every chunk of a binary number can get embedded into a single glyph of the <em>dummy text</em>.
 The size of every chunk is derived from the number of entries in the <em>codebook</em>. The <code>Embedder</code>, using a <em>codebook</em> with ![n](https://render.githubusercontent.com/render/math?math=%5Ccolor%7BOrangeRed%7Dn) entries,
 is capable of embedding binary representation of integers with ![floor(log2(n))](https://render.githubusercontent.com/render/math?math=%5Ccolor%7BOrangeRed%7D%20%5Clfloor%20%5Clog%20_%7B2%7D(n)%20%5Crfloor) digits into a single glyph. Our implemented <a href="https://github.com/NOGRAPHY/NOGRAPHY/blob/v0.1/embedder/embedder.py#L5"><em>codebook</em></a> has 8 entries, which leads to a binary chunk size of 3.
 
