@@ -81,14 +81,13 @@ To decode the embedded <em>secret text</em>, some adoptions to the
 first <a href="https://github.com/NOGRAPHY/NOGRAPHY/wiki/Decoder"><code>Decoder</code></a> version must be done as well.
 
 First we check if the length of detected font indexes from the neural network is lower than five times _secret text_.
-The error correction would fail in that chase, so we raise an error (discussed further in chapter limitations).
+The error correction would fail in that chase, so we raise an error (discussed further in chapter limitations - now fixed by removing these ["uncomplete" block](https://github.com/NOGRAPHY/NOGRAPHY/blob/3eb26361de988391ce303e133b1b9d373040bf28/expose/app/decoder/decoder.py#L11).
 Following we initialize again
 a <a href="https://github.com/NOGRAPHY/NOGRAPHY/blob/0896cec9a733b9218517bad4f8071d9d4be033cb/error_correction/CRC.py#L61"><code>
-CRTCode Object</code></a> is initialized with all co-prime numbers below our codebook size of 8 (1, 2, 3, 5, 7) for
+CRTCode Object</code></a> with all co-prime numbers below our codebook size of 8 (1, 2, 3, 5, 7) for the
 correct decoding. For the decoding of the given binary representation detected by the neural network we iterate through
 the list and select at each iteration a subset of 5 values (equivalent to one block). This block is then converted into
-its integer representation. After clearing the current codeword values, to avoid unwanted occurring errors, we write the
-these values as new codeword into
+its integer representation. After clearing the current codeword values, to avoid unwanted occurring errors, we then write these values as new codeword into
 the <a href="https://github.com/NOGRAPHY/NOGRAPHY/blob/0896cec9a733b9218517bad4f8071d9d4be033cb/error_correction/CRC.py#L61"><code>
 CRTCode Object</code></a>.
 
